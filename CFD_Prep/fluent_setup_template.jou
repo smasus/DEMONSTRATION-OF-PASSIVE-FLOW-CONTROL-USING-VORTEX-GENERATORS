@@ -1,0 +1,48 @@
+; ============================================================================
+; LEGACY TUI REFERENCE - Superseded by Parameterized PyFluent Drivers:
+;   - 3D Periodic Slices: CFD_Prep/fluent_3d_driver.py
+;   - 2D Baseline:        CFD_Prep/fluent_2d_driver.py
+; Match with CFD_Prep/CFD_Preparation_Spec.md & ANSYS_Student_v261_Runbook.md
+; COORDINATE FRAME OF EXPORTED 3D CAD (.x_t / .step):
+;   Chord (LE -> TE) = +Y | Upper Surface (Lift) = +Z | Span = X
+;   Flow at angle alpha: Ux = 0, Uy = U*cos(alpha), Uz = U*sin(alpha)
+; ============================================================================
+
+; 1. Solver & Viscous Model: Pressure-Based Steady + k-omega SST
+/define/models/solver/pressure-based yes
+/define/models/viscous/kw-sst yes
+/define/models/viscous/transition-sst? no
+
+; 2. Air Material Properties (Standard Sea Level; update with lab T, P)
+/define/materials/change-create air air yes constant 1.225 no no yes constant 1.7894e-5 no no no
+
+; 3. Reference Values (c = 0.12 m, U = 25 m/s)
+;    Option A 12 mm periodic slice: Area = 0.120 * 0.012 = 0.00144 m^2
+;    (For full 200 mm wing use 0.024 m^2; for 2D use 0.12 m^2)
+/report/reference-values/area 0.00144
+/report/reference-values/density 1.225
+/report/reference-values/length 0.12
+/report/reference-values/velocity 25.0
+/report/reference-values/viscosity 1.7894e-5
+
+; 4. Example Velocity Inlet for U = 25 m/s at alpha = 14 deg (Y-chord, Z-up frame)
+;    Ux = 0.0, Uy = 25*cos(14 deg) = 24.2574 m/s, Uz = 25*sin(14 deg) = 6.0480 m/s
+;    NOTE (ANSYS Fluent 2026 R1 / v261): TUI prompt order for velocity-inlet and
+;    pressure-outlet changed in v261; assign these values in the Fluent GUI or via PyFluent
+;    instead of running the commented legacy TUI lines below.
+; /define/boundary-conditions/velocity-inlet inlet ...
+; /define/boundary-conditions/pressure-outlet outlet ...
+
+; 6. Solution Methods (Coupled + Second Order Upwind)
+/solve/set/p-v-coupling 24
+/solve/set/discretization-scheme/pressure 12
+/solve/set/discretization-scheme/mom 1
+/solve/set/discretization-scheme/k 1
+/solve/set/discretization-scheme/omega 1
+
+; 7. Convergence Residual Targets (< 1e-5)
+/solve/monitors/residual/convergence-criteria 1e-5 1e-5 1e-5 1e-5 1e-5 1e-5
+
+; 8. Initialize & Run 1500 Iterations
+/solve/initialize/hyb-initialization
+/solve/iterate 1500

@@ -1,0 +1,101 @@
+﻿[Mesh 2D] InitializeWorkflow & Load CAD...
+python.exe : D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\pyfluent_warnings.py:63: 
+FluentDevVersionWarning: ⚠️ Warning: You are using PyFluent with an unreleased or development version of Fluent.
+At line:1 char:896
++ ... timeError"; & $py -u $mpipe --case optiona-2d --cad $cad --out "$mdir ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\ANSYS\ANSYS ...sion of Fluent.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Compatibility is not guaranteed, and unexpected behavior may occur. Please use a released version of Fluent that is 
+officially supported by this version of PyFluent.
+  warnings.warn(
+
+D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\meshes\\_fltmp_adi5mrpu>set PATH=D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/commonfiles/CAD/Siemens/Parasolid36.1.227/winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/commonfiles/Stride/winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/aisol/bin/winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/scdm/Addins/Ansys 26.1;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/Framework/bin/Win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/tp/hdf5/1.12.2/winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/tp/zlib/1.2.13/winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/tp/IntelCompiler/2023.1.0/winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\addons\\afd\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\addons\\afd\\win64;;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\addons\\afd\\win64\\3ddp_host;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\multiport\\mpi_wrapper\\win64\\stub;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\ntbin\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\ntbin\\win64\\opengl;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\multiport\\win64\\net\\shared;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\cortex\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\wave\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\vki\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\KINetics\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\fsi\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\addons\\afd\\win64\\3ddp_host;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\multiport\\mpi_wrapper\\win64\\stub;;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\..\\lib\\win64\\Qt\\bin;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\..\\..\\commonfiles\\CPython\\3_10\\winx64\\Release\\python;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\..\\..\\tp\\IntelCompiler\\2023.1.0\\winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\..\\..\\tp\\IntelMKL\\2024.2.3\\winx64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\..\\..\\tp\\Omniverse\\Connect;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\..\\..\\tp\\boost\\1.71\\winx64\\lib\\Release;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\..\\ntbin\\win64\\hoops;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\addons\\afd\\win64;;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\addons\\afd\\win64\\3ddp_host;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\multiport\\mpi_wrapper\\win64\\stub;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\ntbin\\win64;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\ntbin\\win64\\opengl;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\multiport\\win64\\net\\shared;D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\fluent\\fluent26.1.0\\cortex\\win64;C:/Users/Aman Raj/.gemini/antigravity/bin;C:\\Users\\Aman Raj\\AppData\\Roaming\\Antigravity\\bin;C:\\windows\\system32;C:\\windows;C:\\windows\\System32\\Wbem;C:\\windows\\System32\\WindowsPowerShell\\v1.0\\;C:\\windows\\System32\\OpenSSH\\;C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common;C:\\Program Files\\NVIDIA Corporation\\NVIDIA NvDLISR;C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Program Files\\HP\\OMEN-Broadcast\\Common;C:\\Program Files\\MATLAB\\R2024b\\bin;C:\\WINDOWS\\system32;C:\\WINDOWS;C:\\WINDOWS\\System32\\Wbem;C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\;C:\\WINDOWS\\System32\\OpenSSH\\;C:\\Program Files\\Microsoft SQL Server\\Client SDK\\ODBC\\170\\Tools\\Binn\\;C:\\Program Files (x86)\\Windows Kits\\8.1\\Windows Performance Toolkit\\;C:\\Program Files\\Cloudflare\\Cloudflare WARP\\;C:\\Program Files\\dotnet\\;C:\\Users\\Aman Raj\\AppData\\Local\\Programs\\Python\\Launcher\\;C:\\Users\\Aman Raj\\AppData\\Local\\Microsoft\\WindowsApps;; 
+
+D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\meshes\\_fltmp_adi5mrpu>"D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/aisol/bin/winx64/FMTransmogrifier_XC" "C:\\Users\\AMANRA~1\\AppData\\Local\\Temp/options1796555039.1451927960.xml" 
+D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/aisol/bin/winx64/FMTransmogrifier_XC started, #arguments = 1
+Version 1.5.0 Release build Jan 30 2026 13:58:15 from HEAD d2194b49847f6ccf2c5005c7ad17dda56c7dfa70
+    restored 1 entity from Parasolid file 'D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase2_Baseline/meshes/_fltmp_adi5mrpu/OptionA_2D_CaseA_Baseline_Surface.x_t'
+    using length unit [m]
+    running parasolid multi thread faceter...
+    faceting bodyList (number of 1 bodies) done in 0.0023077 [s]
+    faceting entities done in 0.0001939 [s]
+    processing Parasolid body 50 done in 0.0016966 [s]
+    converting entities done in 0.0018886 [s]
+    saving data to 'D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase2_Baseline/meshes/_fltmp_adi5mrpu/OptionA_2D_CaseA_Baseline_Surface.fmd' ...
+
+D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261/aisol/bin/winx64/FMTransmogrifier_XC succeeded in 0.359193 [s]
+    loading data from 'D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase2_Baseline/meshes/_fltmp_adi5mrpu/OptionA_2D_CaseA_Baseline_Surface.fmd' ...
+    configured Parasolid facet options:
+        SurfaceDeviation = '0.00075 m'
+        SurfaceAngleDeviation = '8 deg'
+        RelativeMaxEdgeWidthFactor = '0.02'
+    
+    configured Parasolid using multithreaded faceter: True
+    using length unit [m]
+    running parasolid multi thread faceter...
+    faceting bodyList (number of 1 bodies) done in 0.0155618 [s]
+    faceting entities done in 0.0002868 [s]
+    processing 10 zones ...
+Initializing geometry association data using 1 thread(s)!
+Writing D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase2_Baseline\meshes\_fltmp_adi5mrpu\FM_LAPTOP-8Q569I9J_7960\initial.pmdat
+writing mesh file D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\meshes\\_fltmp_adi5mrpu\\FM_LAPTOP-8Q569I9J_7960\\initial.pmdat...
+Done
+
+---------------- Import consisting of 1 meshing part(s), complete. 
+ 
+[Mesh 2D] Global Sizing (Min=0.04, Max=20.0, CurvAng=1.5) & 24 only-walls BL layers...
+[Mesh 2D] Generate Surface Mesh & Export .msh.h5...
+Writing D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase2_Baseline\meshes\_fltmp_adi5mrpu\FM_LAPTOP-8Q569I9J_7960\TaskObject7.pmdat
+writing mesh file D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\meshes\\_fltmp_adi5mrpu\\FM_LAPTOP-8Q569I9J_7960\\TaskObject7.pmdat...
+Done
+Computing size field ...
+Processing volumetric curvature size function 1
+Processing volumetric curvature size function 2
+Processing volumetric proximity size function 3
+Successfully activated the size field with ID 1
+size field computation is done in 0 sec.
+writing size field ...
+
+done.
+Generating surface mesh on 1 faces of body0 part ...
+surface mesh done in 1 sec.
+
+---------------- A surface mesh was added to OptionA_2D_CaseA_Baseline_Surface
+
+Translated zones (54) with offsets (0 0 5.011869).
+Created Scoped Prism: ____bl_2d
+
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase2_Baseline\meshes\_fltmp_adi5mrpu\FM_LAPTOP-8Q569I9J_7960\OptionA_2D_CaseA_Baseline_Surface.sf"...
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase2_Baseline\meshes\_fltmp_adi5mrpu\FM_LAPTOP-8Q569I9J_7960\OptionA_2D_CaseA_Baseline_Surface.sf"...
+ANSYS(R) TGLib(TM) 3D, revision 26.1.0
+ Read 66130 vertices
+
+      id                            name                 type    count      tri     quad
+  ______   _____________________________   __________________   ______   ______   ______
+      51                           body0                fluid    77714    57794    19920
+
+------------------------- --------------------- -------------------- ----------
+                     name cells (quality < 0.05)      minimum quality cell count
+------------------------- --------------------- -------------------- ----------
+                    body0                     0           0.15604327      77714
+
+
+Total Number of Cell Zones : 1
+
+[Quality Measure : Orthogonal Quality]
+
+---------------- 2D Meshing completed for OptionA_2D_CaseA_Baseline_Surface in  0.28 minutes
+
+number of boundary nodes = 209801
+number of boundary edges = 1064
+number of boundary faces = 82432
+Writing "D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase2_Baseline/meshes/_fltmp_adi5mrpu/output_mesh.msh.h5" ...
+writing 1 node zones
+writing 2 face zones 
+writing 1 cell zones 
+done.
+---------------- A 2D mesh was written to D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase2_Baseline/meshes/_fltmp_adi5mrpu/output_mesh.msh.h5
+[Mesh Ready] optiona-2d -> D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase2_Baseline\meshes\CaseA_2D_Fine.msh.h5 (1454147 bytes)

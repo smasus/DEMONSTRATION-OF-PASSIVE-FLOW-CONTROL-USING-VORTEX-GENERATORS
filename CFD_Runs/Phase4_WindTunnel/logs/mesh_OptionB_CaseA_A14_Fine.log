@@ -1,0 +1,424 @@
+﻿[Mesh OptB-3D] Import Geometry...
+python.exe : D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\pyfluent_warnings.py:63: 
+FluentDevVersionWarning: ⚠️ Warning: You are using PyFluent with an unreleased or development version of Fluent.
+At D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\scripts\run_p4_meshes.ps1:31 char:5
++     & $py -u $mpipe --case optionb-3d --cad $j.cad --out $outMsh --bo ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\ANSYS\ANSYS ...sion of Fluent.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Compatibility is not guaranteed, and unexpected behavior may occur. Please use a released version of Fluent that is 
+officially supported by this version of PyFluent.
+  warnings.warn(
+
+Importing one geom object per program-controlled and one zone per body ...
+    D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\commonfiles\\CPython\\3_10\\winx64\\Release\\python\\..\\Ansys\\TGrid\\CADReaders.py started by Aman Raj on LAPTOP-8Q569I9J winx64 on Tue Dec  8 02:07:33 2026
+    using Python 3.10.19 (remotes/origin/54ee32c922d15cece27c63aab31ba27b8fb8da4e-dirty:54ee32c9, Dec  2 2) [MSC v.1942 64 bit (AMD64)]
+    
+    using Ansys.Meshing.FieldMesher build Feb  3 2026 15:07:12
+    
+    running ANSYS TGrid CADToTGridConverter ...
+    setting up parameters ...
+    setting up parameters done.
+    running conversion ...
+    converting 1 file(s) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008/out1796675852.60179218008.tgf'
+    converting file 'OptionB_3D_CaseA_Tunnel_A14.x_t' (1 of 1) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008'
+    importing data ...
+    importing meshing model from PartMgr from file 'D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase4_WindTunnel/meshes/_fltmp_4z3_icbw/OptionB_3D_CaseA_Tunnel_A14.x_t' ...
+    setting enclosure and symmetry processing to False
+    setting transfer named selections to True
+    setting named selection prefixes to ''
+    setting mixed import resolution type to 'SolidAndSurface'
+    setting target application to 'FluentMeshing'
+    attaching to assembly ...
+    attaching to assembly done in 2.365 [s]
+    processing assembly 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\OptionB_3D_CaseA_Tunnel_A14.x_t' with ID 1
+    length unit = [m]
+    processing part 'Part 1' with ID 3
+    processing part 'Part 2' with ID 5
+    processing named selection 'Color:228.228.228'
+    processing named selection 'boi_wake_f1'
+    processing named selection 'boi_wake_f2'
+    processing named selection 'boi_wake_f3'
+    processing named selection 'boi_wake_f4'
+    processing named selection 'boi_wake_5'
+    processing named selection 'boi_wake_6'
+    processing named selection 'sym_midspan'
+    processing named selection 'inlet'
+    processing named selection 'wall_tunnel'
+    processing named selection 'outlet'
+    processing named selection 'wall_tunnel_2'
+    processing named selection 'wall_tunnel_3'
+    processing named selection 'wall_airfoil'
+    processing named selection 'wall_airfoil_2'
+    processing named selection 'wall_endplate'
+    processing named selection 'wall_endplate_2'
+    processing named selection 'wall_endplate_3'
+    processing data ...
+    removing named collections of entities ...
+    removed named collections:  'Color:228.228.228'
+    analyzing feature edges ...
+    detecting feature edges, feature angle = 40 [deg] ...
+        Data information
+            Meshing model
+                Attributes:
+                    'LengthUnit': '[mm]'
+                Entity summary:
+                    Collection: 17
+                    Component : 3
+                    Body      : 2
+                    Shell     : 2
+                    Face      : 17
+                    Loop      : 20
+                    Edge      : 32
+                    Vertex    : 20
+                    Surface   : 17
+                    Curve     : 32
+                Tessellation summary:
+                    Face facets  : 206
+                    Edge segments: 116
+                Bounding box:
+                    (-110, -600, -150) x (150, 1200, 150)
+                Assembly component hierarchy:
+                    'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\OptionB_3D_CaseA_Tunnel_A14.x_t'
+                      'Part 1'
+                      'Part 2'
+                NamedCollections:
+                    'boi_wake_f1'
+                    'boi_wake_f2'
+                    'boi_wake_f3'
+                    'boi_wake_f4'
+                    'boi_wake_5'
+                    'boi_wake_6'
+                    'sym_midspan'
+                    'inlet'
+                    'wall_tunnel'
+                    'outlet'
+                    'wall_tunnel_2'
+                    'wall_tunnel_3'
+                    'wall_airfoil'
+                    'wall_airfoil_2'
+                    'wall_endplate'
+                    'wall_endplate_2'
+                    [... 1 more ...]
+    
+    
+    exporting FLTG data to file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008\\out1796675852.60179218008.tgf' ...
+    writing face-based mesh file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008\\out1796675852.60179218008.tgf' ...
+    ======== Exported Data ========
+    Entity summary:
+        Object       : 2
+        Object region: 19
+        Zone         : 48
+    
+    running conversion done.
+    running ANSYS TGrid CADToTGridConverter done.
+    ran ANSYS TGrid CADToTGridConverter in 2.514 [s]
+
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008/out1796675852.60179218008.tgf"...
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008/out1796675852.60179218008.tgf"...
+nodes: 213
+edges: 116
+faces: 206
+cells: 0
+analyzing boundary connectivity...done.
+
+---------------- Import of OptionB_3D_CaseA_Tunnel_A14, consisting of 2 parts/objects, complete. 
+ 
+
+---------------- Import complete in  0.12 minutes.
+[Mesh OptB-3D] Add Local Sizing (BOI + airfoil + endplate)...
+
+>>> 
+---------------- A Body of Influence with a target size of 2.5 was added to: region2
+
+---------------- A Body of Influence with a target size of 2.5 was added to: region2
+
+---------------- A Body of Influence with a target size of 2.5 was added to: region2
+
+---------------- A Body of Influence with a target size of 2.5 was added to: region2
+
+---------------- A Body of Influence with a target size of 2.5 was added to: region2
+
+---------------- A Body of Influence with a target size of 2.5 was added to: region2
+  Added BOI (2.5 mm) on 6 boi_wake* labels
+
+---------------- A local size of 1.1 was added to airfoil_sz
+  Added airfoil_sz (1.1 mm) on 2 labels
+
+---------------- A local size of 2.5 was added to endplate_sz
+  Added endplate_sz (2.5 mm) on 3 labels
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\TaskObject3.msh.h5" ...
+writing 1 node zones
+writing 31 edge zones 
+writing 17 face zones 
+writing node curvature data
+done.    processing size functions/scoped sizing to create Size Field...
+
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\OptionB_3D_CaseA_Tunnel_A14.sf"...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\OptionB_3D_CaseA_Tunnel_A14.sf"...
+Done.
+
+
+Importing one mesh object per program-controlled and one zone per body ...
+    D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\commonfiles\\CPython\\3_10\\winx64\\Release\\python\\..\\Ansys\\TGrid\\CADReaders.py started by Aman Raj on LAPTOP-8Q569I9J winx64 on Tue Dec  8 02:07:49 2026
+    using Python 3.10.19 (remotes/origin/54ee32c922d15cece27c63aab31ba27b8fb8da4e-dirty:54ee32c9, Dec  2 2) [MSC v.1942 64 bit (AMD64)]
+    
+    using Ansys.Meshing.FieldMesher build Feb  3 2026 15:07:12
+    
+    running ANSYS TGrid CADToTGridConverter ...
+    setting up parameters ...
+    setting up parameters done.
+    running conversion ...
+    converting 1 file(s) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008/out1796675868.25148618008.tgf'
+    converting file 'OptionB_3D_CaseA_Tunnel_A14.x_t.pmdb' (1 of 1) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008'
+    importing data ...
+    importing meshing model from PartMgr from file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008\\\\OptionB_3D_CaseA_Tunnel_A14.x_t.pmdb' ...
+    setting enclosure and symmetry processing to False
+    setting transfer named selections to True
+    setting named selection prefixes to ''
+    setting mixed import resolution type to 'SolidAndSurface'
+    setting target application to 'FluentMeshing'
+    initializing part manager from file ...
+    processing assembly 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\OptionB_3D_CaseA_Tunnel_A14.x_t' with ID 1
+    length unit = [m]
+    processing part 'Part 1' with ID 3
+    processing part 'Part 2' with ID 5
+    processing named selection 'Color:228.228.228'
+    processing named selection 'boi_wake_f1'
+    processing named selection 'boi_wake_f2'
+    processing named selection 'boi_wake_f3'
+    processing named selection 'boi_wake_f4'
+    processing named selection 'boi_wake_5'
+    processing named selection 'boi_wake_6'
+    processing named selection 'sym_midspan'
+    processing named selection 'inlet'
+    processing named selection 'wall_tunnel'
+    processing named selection 'outlet'
+    processing named selection 'wall_tunnel_2'
+    processing named selection 'wall_tunnel_3'
+    processing named selection 'wall_airfoil'
+    processing named selection 'wall_airfoil_2'
+    processing named selection 'wall_endplate'
+    processing named selection 'wall_endplate_2'
+    processing named selection 'wall_endplate_3'
+    processing data ...
+    loading size function background grid from file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008\\\\OptionB_3D_CaseA_Tunnel_A14.sf' ...
+    reading size function background grid file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008\\\\OptionB_3D_CaseA_Tunnel_A14.sf' ...
+     Read 124797 vertices
+    initializing size function background grid done in 0.08799999999999999 [s]
+    tessellating 17 faces done in 46.791 [s]
+    removing named collections of entities ...
+    removed named collections:  'Color:228.228.228'
+    analyzing feature edges ...
+    detecting feature edges, feature angle = 40 [deg], secondary feature angle = 5 [deg] ...
+        Data information
+            Meshing model
+                Attributes:
+                    'LengthUnit': '[mm]'
+                Entity summary:
+                    Collection: 17
+                    Component : 3
+                    Body      : 2
+                    Shell     : 2
+                    Face      : 17
+                    Loop      : 20
+                    Edge      : 32
+                    Vertex    : 20
+                    Surface   : 17
+                    Curve     : 32
+                Tessellation summary:
+                    Face facets  : 170780
+                    Edge segments: 2810
+                Bounding box:
+                    (-110, -600, -150) x (150, 1200, 150)
+                Assembly component hierarchy:
+                    'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\OptionB_3D_CaseA_Tunnel_A14.x_t'
+                      'Part 1'
+                      'Part 2'
+                NamedCollections:
+                    'boi_wake_f1'
+                    'boi_wake_f2'
+                    'boi_wake_f3'
+                    'boi_wake_f4'
+                    'boi_wake_5'
+                    'boi_wake_6'
+                    'sym_midspan'
+                    'inlet'
+                    'wall_tunnel'
+                    'outlet'
+                    'wall_tunnel_2'
+                    'wall_tunnel_3'
+                    'wall_airfoil'
+                    'wall_airfoil_2'
+                    'wall_endplate'
+                    'wall_endplate_2'
+                    [... 1 more ...]
+    
+    
+    exporting FLTG data to file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008\\out1796675868.25148618008.tgf' ...
+    writing face-based mesh file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\_fltmp_4z3_icbw\\FM_LAPTOP-8Q569I9J_18008\\out1796675868.25148618008.tgf' ...
+    ======== Exported Data ========
+    Entity summary:
+        Object       : 2
+        Object region: 19
+        Zone         : 48
+    
+    running conversion done.
+    running ANSYS TGrid CADToTGridConverter done.
+    ran ANSYS TGrid CADToTGridConverter in 47.347 [s]
+
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008/out1796675868.25148618008.tgf"...
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008/out1796675868.25148618008.tgf"...
+nodes: 88194
+edges: 2810
+faces: 170780
+cells: 0
+appending mesh...
+done.
+
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\\OptionB_3D_CaseA_Tunnel_A14.sf"...
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\\OptionB_3D_CaseA_Tunnel_A14.sf"...
+ Read 124797 vertices
+removed 11072 faces.
+removed 11166 faces.
+removed 22281 faces.
+removed 8959 faces.
+removed 22059 faces.
+Warning: Deleting empty objects (object2)
+
+removed 9005 faces.
+0 faces marked.
+
+    computing regions...done
+Deleting import_curvature_0
+Deleting import_proximity_0
+    processing size functions/scoped sizing to create Size Field...
+
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\OptionB_3D_CaseA_Tunnel_A14.sf"...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\OptionB_3D_CaseA_Tunnel_A14.sf"...
+Done.
+
+
+remeshing...
+
+
+------------------------- --------------------- -------------------- ---------------- ----------
+                     name skewed-cells (> 0.80)    averaged-skewness maximum-skewness face count
+------------------------- --------------------- -------------------- ---------------- ----------
+
+                 region55                     0          0.022154553       0.55137955      87770
+------------------------- --------------------- -------------------- ---------------- ----------
+                     name skewed-cells (> 0.80)    averaged-skewness maximum-skewness face count
+------------------------- --------------------- -------------------- ---------------- ----------
+
+                 object55                     0          0.022154553       0.55137955      87770
+
+---------------- After Surface mesh, the model consists of 1 fluid/solid regions and 0 voids.
+
+---------------- Surface Meshing of OptionB_3D_CaseA_Tunnel_A14 complete in  0.95 minutes, with a maximum skewness of  0.55. 
+
+
+---------------- Velocity-inlet zone type was automatically assigned to zones containing the string '*inlet*'.
+
+---------------- Pressure-outlet zone type was automatically assigned to zones containing the string '*outlet*'.
+
+---------------- Describe Geometry task complete in  0.00 minutes.
+
+---------------- Boundary Conditions Updated
+[Mesh OptB-3D] Add Boundary Layers...
+
+---------------- Regions Updated
+
+Created Scoped Prism: bl_airfoil
+
+---------------- Inflation control added to object55
+  Added bl_airfoil (16 layers, 0.0117 mm)
+
+Created Scoped Prism: bl_endplate
+
+---------------- Inflation control added to object55
+  Added bl_endplate (5 layers, 0.08 mm)
+[Mesh OptB-3D] Generate Volume Mesh (poly-hexcore)...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\TaskObject11.msh.h5" ...
+writing 3 node zones
+writing 62 edge zones 
+writing 28 face zones 
+writing node curvature data
+done.    processing size functions/scoped sizing to create Size Field...
+
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\OptionB_3D_CaseA_Tunnel_A14.sf"...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\_fltmp_4z3_icbw\FM_LAPTOP-8Q569I9J_18008\OptionB_3D_CaseA_Tunnel_A14.sf"...
+Done.
+
+
+    updating regions...
+    done.
+checking object "object55"...
+    skipping validating regions of mesh object "object55"...done.
+auto meshing object object55...
+
+validating scoped-prisms for object "object55"...done.
+processing scoped prisms...
+    starting orientation...
+done.
+    setting prism growth...done.
+done.
+Identifying Topology...
+
+The octree hexcore cells will be refined using the computed Size Field.
+Generating Prisms...
+
+Generating initial mesh...
+
+Refining mesh...
+
+Create polyhedra ...
+
+delete virtual and dead zones.
+
+Merging zones...
+
+Cleaning up dead entities...
+
+
+Merging Domains...
+done.
+
+                     name       id cells (quality < 0.05)  minimum quality cell count
+------------------------- -------- ---------------------- ---------------- ----------
+                 region55      733                      0        0.1310609     835353
+
+                     name       id cells (quality < 0.05)  minimum quality cell count
+------------------------- -------- ---------------------- ---------------- ----------
+          Overall Summary     none                      0        0.1310609     835353
+
+Total Number of Cell Zones : 1
+
+[Quality Measure : Orthogonal Quality]
+
+---------------- Volume mesh creation completed in :  0.84 minutes
+
+---------------- 835353 cells were created in :  0.85 minutes
+
+---------------- The mesh has a minimum Orthogonal Quality of:  0.13 
+
+---------------- The volume meshing of object55 is complete.
+
+number of interior nodes = 1837651
+number of interior faces = 3453126
+number of interior cells = 835353
+number of boundary nodes = 95721
+number of boundary edges = 2810
+number of boundary faces = 49275
+Writing "output_mesh.msh.h5" ...
+writing 3 node zones
+writing 31 edge zones 
+writing 12 face zones 
+writing 1 cell zones 
+writing boundary layer flags
+writing node curvature data
+done.Copying the required intermediate mesh files into output_mesh_workflow_files
+Done.
+[Mesh Ready] optionb-3d -> D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\meshes\OptionB_CaseA_A14_Fine.msh.h5 (76797656 bytes)

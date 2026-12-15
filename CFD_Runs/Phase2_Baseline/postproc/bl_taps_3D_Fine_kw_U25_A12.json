@@ -1,0 +1,120 @@
+{
+  "case": "D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\results_3d_polar\\optiona_kw-sst-gpu_U25_A12.cas.h5",
+  "u_inf": 25.0,
+  "dim": 3,
+  "bl_profiles": {
+    "x/c=0.15": {
+      "wall_mm": [
+        17.204,
+        9.29
+      ],
+      "u_edge_ms": 41.7998,
+      "delta_99_mm": 0.8057,
+      "h_vg_over_delta": 2.979
+    },
+    "x/c=0.20": {
+      "wall_mm": [
+        23.315,
+        10.451
+      ],
+      "u_edge_ms": 40.2905,
+      "delta_99_mm": 1.0092,
+      "h_vg_over_delta": 2.378
+    },
+    "x/c=0.30": {
+      "wall_mm": [
+        35.64,
+        11.693
+      ],
+      "u_edge_ms": 37.5927,
+      "delta_99_mm": 1.4703,
+      "h_vg_over_delta": 1.632
+    }
+  },
+  "taps_cp": [
+    {
+      "tap": "U1",
+      "surface": "upper",
+      "x/c": 0.025,
+      "cp": -3.3407
+    },
+    {
+      "tap": "U2",
+      "surface": "upper",
+      "x/c": 0.06,
+      "cp": -2.4953
+    },
+    {
+      "tap": "U3",
+      "surface": "upper",
+      "x/c": 0.1,
+      "cp": -2.1211
+    },
+    {
+      "tap": "U4",
+      "surface": "upper",
+      "x/c": 0.15,
+      "cp": -1.8378
+    },
+    {
+      "tap": "U5",
+      "surface": "upper",
+      "x/c": 0.25,
+      "cp": -1.4556
+    },
+    {
+      "tap": "U6",
+      "surface": "upper",
+      "x/c": 0.35,
+      "cp": -1.1215
+    },
+    {
+      "tap": "U7",
+      "surface": "upper",
+      "x/c": 0.5,
+      "cp": -0.6567
+    },
+    {
+      "tap": "U8",
+      "surface": "upper",
+      "x/c": 0.65,
+      "cp": -0.3479
+    },
+    {
+      "tap": "U9",
+      "surface": "upper",
+      "x/c": 0.8,
+      "cp": -0.2168
+    },
+    {
+      "tap": "U10",
+      "surface": "upper",
+      "x/c": 0.92,
+      "cp": -0.1695
+    },
+    {
+      "tap": "L1",
+      "surface": "lower",
+      "x/c": 0.05,
+      "cp": 0.8506
+    },
+    {
+      "tap": "L2",
+      "surface": "lower",
+      "x/c": 0.2,
+      "cp": 0.5021
+    },
+    {
+      "tap": "L3",
+      "surface": "lower",
+      "x/c": 0.45,
+      "cp": 0.3526
+    },
+    {
+      "tap": "L4",
+      "surface": "lower",
+      "x/c": 0.75,
+      "cp": 0.2224
+    }
+  ]
+}

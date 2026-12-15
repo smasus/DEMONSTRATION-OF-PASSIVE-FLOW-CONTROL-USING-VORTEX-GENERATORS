@@ -1,0 +1,37 @@
+{
+  "case_tag": "optiona_transition-sst-t4_U25_A14_CaseB_MedTrans",
+  "mesh": "D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\CaseB_3D_Medium.msh.h5",
+  "config": "option-a",
+  "u_inf": 25.0,
+  "alpha_deg": 14.0,
+  "mode": "transition-sst-t4",
+  "unsteady": false,
+  "wall_faces": 11485,
+  "yplus": {
+    "field": "y-plus",
+    "min": 0.015883086249232292,
+    "mean": 0.4406026086949385,
+    "max": 1.9225640296936035,
+    "n_faces": 13867
+  },
+  "forces": {
+    "samples": 161,
+    "final": {
+      "Iteration": 1704.0,
+      "cl-mon": 1.561748755133606,
+      "cd-mon": 0.08323404562152326,
+      "cm-mon": 0.05944975270669893
+    },
+    "tail_mean": {
+      "Iteration": 1624.0,
+      "cl-mon": 1.5282837368493747,
+      "cd-mon": 0.08391662197784801,
+      "cm-mon": 0.06250754031461708
+    },
+    "tail_band_pct": {
+      "cl-mon": 21.03868423277814,
+      "cd-mon": 36.621921309323035,
+      "cm-mon": 36.73090995394573
+    }
+  }
+}

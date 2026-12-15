@@ -1,0 +1,27 @@
+# Heavy ANSYS Fluent Binary Meshes & Solutions (>100 MB GitHub Limit)
+*.cas.h5
+*.dat.h5
+*.msh.h5
+*.trn
+*.cxa
+*.hsf
+
+# Vendored Local Python Tools / FFmpeg Binaries (>100 MB)
+CFD_Prep/_libs/
+_libs/
+
+# Temporary Staging & Bytecode
+_tmp/
+_tmp*/
+__pycache__/
+*.pyc
+*.pyo
+.Rhistory
+
+# CAD Lock & Recovery Files
+~$*.SLD*
+~$*.sld*
+swxJRNL.*
+*.swb
+.DS_Store
+Thumbs.db

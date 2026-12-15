@@ -1,0 +1,582 @@
+﻿python.exe : D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\pyfluent_warnings.py:63: 
+FluentDevVersionWarning: ⚠️ Warning: You are using PyFluent with an unreleased or development version of Fluent.
+At D:\MANSOOR ALAM\Vortex_Generator_NACA4412 
+final\CFD_Runs\Phase3_PassiveControl\scripts\run_p3_step5_trans_urans.ps1:16 char:5
++     & $py -u $drv @ArgsList 2>&1 | Out-File "$ldir\$LogName" -Encodin ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\ANSYS\ANSYS ...sion of Fluent.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Compatibility is not guaranteed, and unexpected behavior may occur. Please use a released version of Fluent that is 
+officially supported by this version of PyFluent.
+  warnings.warn(
+Fast-loading "D:\ANSYS\ANSYS Inc\ANSYS Student\v261\fluent\fluent26.1.0\\addons\afd\lib\hdfio.bin"
+Done.
+
+Reading from LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\CaseD_3D_Medium.msh.h5" in NODE0 mode ...
+  Reading mesh ...
+      461737 cells,     1 cell zone  ...
+         461737 mixed cells,  zone id: 2917
+     2319765 faces,    49 face zones ...
+          11061 polygonal wall faces,  zone id: 357
+            472 polygonal wall faces,  zone id: 359
+            483 polygonal wall faces,  zone id: 382
+            483 polygonal wall faces,  zone id: 360
+            472 polygonal wall faces,  zone id: 381
+             91 polygonal wall faces,  zone id: 380
+            637 polygonal wall faces,  zone id: 358
+             39 polygonal wall faces,  zone id: 397
+             92 polygonal wall faces,  zone id: 362
+             39 polygonal wall faces,  zone id: 394
+             90 polygonal wall faces,  zone id: 374
+             88 polygonal wall faces,  zone id: 398
+             82 polygonal wall faces,  zone id: 395
+             41 polygonal wall faces,  zone id: 393
+             38 polygonal wall faces,  zone id: 378
+             43 polygonal wall faces,  zone id: 367
+             38 polygonal wall faces,  zone id: 375
+             82 polygonal wall faces,  zone id: 377
+             40 polygonal wall faces,  zone id: 376
+             40 polygonal wall faces,  zone id: 373
+             40 polygonal wall faces,  zone id: 396
+             45 polygonal wall faces,  zone id: 365
+             37 polygonal wall faces,  zone id: 384
+             37 polygonal wall faces,  zone id: 371
+             43 polygonal wall faces,  zone id: 369
+             43 polygonal wall faces,  zone id: 388
+             45 polygonal wall faces,  zone id: 390
+             31 polygonal wall faces,  zone id: 383
+             26 polygonal wall faces,  zone id: 361
+             26 polygonal wall faces,  zone id: 379
+             34 polygonal wall faces,  zone id: 385
+             42 polygonal wall faces,  zone id: 386
+             33 polygonal wall faces,  zone id: 387
+             33 polygonal wall faces,  zone id: 370
+             31 polygonal wall faces,  zone id: 372
+             26 polygonal wall faces,  zone id: 364
+             27 polygonal wall faces,  zone id: 391
+             33 polygonal wall faces,  zone id: 368
+             33 polygonal wall faces,  zone id: 366
+             29 polygonal wall faces,  zone id: 392
+             28 polygonal wall faces,  zone id: 363
+             33 polygonal wall faces,  zone id: 389
+           4503 polygonal pressure-outlet faces,  zone id: 356
+           2910 polygonal pressure-outlet faces,  zone id: 355
+           4505 polygonal velocity-inlet faces,  zone id: 354
+           2904 polygonal velocity-inlet faces,  zone id: 353
+          43841 polygonal symmetry faces,  zone id: 352
+          43774 polygonal symmetry faces,  zone id: 351
+        2202122 mixed interior faces,  zone id: 2919
+     1578031 nodes,     3 node zones ...
+
+Building...
+     mesh
+	distributing mesh
+		parts....,
+		faces....,
+		nodes....,
+		cells....,
+        bandwidth reduction using Reverse Cuthill-McKee: 138439/5430 = 25.4952
+  Reading boundary layer flags ...
+  Done.
+
+     materials,
+     interface,
+     domains,
+     zones,
+	Skipping thread 202 of domain 1 (not referenced by grid).
+	Skipping thread 203 of domain 1 (not referenced by grid).
+	Skipping thread 204 of domain 1 (not referenced by grid).
+	Skipping thread 205 of domain 1 (not referenced by grid).
+	Skipping thread 206 of domain 1 (not referenced by grid).
+	Skipping thread 207 of domain 1 (not referenced by grid).
+	Skipping thread 208 of domain 1 (not referenced by grid).
+	Skipping thread 209 of domain 1 (not referenced by grid).
+	Skipping thread 210 of domain 1 (not referenced by grid).
+	Skipping thread 211 of domain 1 (not referenced by grid).
+	Skipping thread 212 of domain 1 (not referenced by grid).
+	Skipping thread 213 of domain 1 (not referenced by grid).
+	Skipping thread 214 of domain 1 (not referenced by grid).
+	Skipping thread 215 of domain 1 (not referenced by grid).
+	Skipping thread 216 of domain 1 (not referenced by grid).
+	Skipping thread 217 of domain 1 (not referenced by grid).
+	Skipping thread 218 of domain 1 (not referenced by grid).
+	Skipping thread 219 of domain 1 (not referenced by grid).
+	Skipping thread 220 of domain 1 (not referenced by grid).
+	Skipping thread 221 of domain 1 (not referenced by grid).
+	Skipping thread 222 of domain 1 (not referenced by grid).
+	Skipping thread 223 of domain 1 (not referenced by grid).
+	Skipping thread 224 of domain 1 (not referenced by grid).
+	Skipping thread 225 of domain 1 (not referenced by grid).
+	Skipping thread 226 of domain 1 (not referenced by grid).
+	Skipping thread 227 of domain 1 (not referenced by grid).
+	Skipping thread 228 of domain 1 (not referenced by grid).
+	Skipping thread 229 of domain 1 (not referenced by grid).
+	Skipping thread 230 of domain 1 (not referenced by grid).
+	Skipping thread 231 of domain 1 (not referenced by grid).
+	Skipping thread 232 of domain 1 (not referenced by grid).
+	Skipping thread 233 of domain 1 (not referenced by grid).
+	Skipping thread 234 of domain 1 (not referenced by grid).
+	Skipping thread 235 of domain 1 (not referenced by grid).
+	Skipping thread 236 of domain 1 (not referenced by grid).
+	Skipping thread 237 of domain 1 (not referenced by grid).
+	Skipping thread 238 of domain 1 (not referenced by grid).
+	Skipping thread 239 of domain 1 (not referenced by grid).
+	Skipping thread 240 of domain 1 (not referenced by grid).
+	Skipping thread 241 of domain 1 (not referenced by grid).
+	Skipping thread 242 of domain 1 (not referenced by grid).
+	Skipping thread 243 of domain 1 (not referenced by grid).
+	Skipping thread 244 of domain 1 (not referenced by grid).
+	Skipping thread 245 of domain 1 (not referenced by grid).
+	Skipping thread 246 of domain 1 (not referenced by grid).
+	Skipping thread 247 of domain 1 (not referenced by grid).
+	Skipping thread 248 of domain 1 (not referenced by grid).
+	Skipping thread 249 of domain 1 (not referenced by grid).
+	Skipping thread 250 of domain 1 (not referenced by grid).
+	Skipping thread 251 of domain 1 (not referenced by grid).
+	Skipping thread 252 of domain 1 (not referenced by grid).
+	Skipping thread 253 of domain 1 (not referenced by grid).
+	Skipping thread 254 of domain 1 (not referenced by grid).
+	Skipping thread 255 of domain 1 (not referenced by grid).
+	Skipping thread 256 of domain 1 (not referenced by grid).
+	Skipping thread 257 of domain 1 (not referenced by grid).
+	Skipping thread 258 of domain 1 (not referenced by grid).
+	Skipping thread 259 of domain 1 (not referenced by grid).
+	Skipping thread 260 of domain 1 (not referenced by grid).
+	Skipping thread 261 of domain 1 (not referenced by grid).
+	Skipping thread 262 of domain 1 (not referenced by grid).
+	Skipping thread 263 of domain 1 (not referenced by grid).
+	Skipping thread 264 of domain 1 (not referenced by grid).
+	Skipping thread 265 of domain 1 (not referenced by grid).
+	Skipping thread 266 of domain 1 (not referenced by grid).
+	Skipping thread 267 of domain 1 (not referenced by grid).
+	Skipping thread 268 of domain 1 (not referenced by grid).
+	Skipping thread 269 of domain 1 (not referenced by grid).
+	Skipping thread 270 of domain 1 (not referenced by grid).
+	Skipping thread 271 of domain 1 (not referenced by grid).
+	Skipping thread 272 of domain 1 (not referenced by grid).
+	Skipping thread 273 of domain 1 (not referenced by grid).
+	Skipping thread 274 of domain 1 (not referenced by grid).
+	Skipping thread 275 of domain 1 (not referenced by grid).
+	Skipping thread 276 of domain 1 (not referenced by grid).
+	Skipping thread 277 of domain 1 (not referenced by grid).
+	Skipping thread 278 of domain 1 (not referenced by grid).
+	Skipping thread 279 of domain 1 (not referenced by grid).
+	Skipping thread 280 of domain 1 (not referenced by grid).
+	Skipping thread 281 of domain 1 (not referenced by grid).
+	Skipping thread 282 of domain 1 (not referenced by grid).
+	Skipping thread 283 of domain 1 (not referenced by grid).
+	Skipping thread 284 of domain 1 (not referenced by grid).
+	Skipping thread 285 of domain 1 (not referenced by grid).
+	Skipping thread 286 of domain 1 (not referenced by grid).
+	Skipping thread 287 of domain 1 (not referenced by grid).
+	Skipping thread 288 of domain 1 (not referenced by grid).
+	Skipping thread 289 of domain 1 (not referenced by grid).
+	Skipping thread 290 of domain 1 (not referenced by grid).
+	Skipping thread 291 of domain 1 (not referenced by grid).
+	Skipping thread 292 of domain 1 (not referenced by grid).
+	Skipping thread 293 of domain 1 (not referenced by grid).
+	Skipping thread 294 of domain 1 (not referenced by grid).
+	Skipping thread 295 of domain 1 (not referenced by grid).
+	Skipping thread 296 of domain 1 (not referenced by grid).
+	Skipping thread 297 of domain 1 (not referenced by grid).
+	Skipping thread 298 of domain 1 (not referenced by grid).
+	Skipping thread 299 of domain 1 (not referenced by grid).
+	Skipping thread 300 of domain 1 (not referenced by grid).
+	Skipping thread 301 of domain 1 (not referenced by grid).
+	Skipping thread 302 of domain 1 (not referenced by grid).
+	Skipping thread 303 of domain 1 (not referenced by grid).
+	Skipping thread 304 of domain 1 (not referenced by grid).
+	Skipping thread 305 of domain 1 (not referenced by grid).
+	Skipping thread 306 of domain 1 (not referenced by grid).
+	Skipping thread 307 of domain 1 (not referenced by grid).
+	Skipping thread 308 of domain 1 (not referenced by grid).
+	Skipping thread 309 of domain 1 (not referenced by grid).
+	Skipping thread 310 of domain 1 (not referenced by grid).
+	Skipping thread 311 of domain 1 (not referenced by grid).
+	Skipping thread 312 of domain 1 (not referenced by grid).
+	Skipping thread 313 of domain 1 (not referenced by grid).
+	Skipping thread 314 of domain 1 (not referenced by grid).
+	Skipping thread 315 of domain 1 (not referenced by grid).
+	Skipping thread 316 of domain 1 (not referenced by grid).
+	Skipping thread 317 of domain 1 (not referenced by grid).
+	Skipping thread 318 of domain 1 (not referenced by grid).
+	Skipping thread 319 of domain 1 (not referenced by grid).
+	Skipping thread 320 of domain 1 (not referenced by grid).
+	Skipping thread 321 of domain 1 (not referenced by grid).
+	Skipping thread 322 of domain 1 (not referenced by grid).
+	Skipping thread 323 of domain 1 (not referenced by grid).
+	Skipping thread 324 of domain 1 (not referenced by grid).
+	Skipping thread 325 of domain 1 (not referenced by grid).
+	Skipping thread 326 of domain 1 (not referenced by grid).
+	Skipping thread 327 of domain 1 (not referenced by grid).
+	Skipping thread 328 of domain 1 (not referenced by grid).
+	Skipping thread 329 of domain 1 (not referenced by grid).
+	Skipping thread 330 of domain 1 (not referenced by grid).
+	Skipping thread 331 of domain 1 (not referenced by grid).
+	Skipping thread 332 of domain 1 (not referenced by grid).
+	Skipping thread 333 of domain 1 (not referenced by grid).
+	Skipping thread 334 of domain 1 (not referenced by grid).
+	Skipping thread 335 of domain 1 (not referenced by grid).
+	Skipping thread 336 of domain 1 (not referenced by grid).
+	Skipping thread 337 of domain 1 (not referenced by grid).
+	Skipping thread 338 of domain 1 (not referenced by grid).
+	Skipping thread 339 of domain 1 (not referenced by grid).
+	Skipping thread 340 of domain 1 (not referenced by grid).
+	Skipping thread 341 of domain 1 (not referenced by grid).
+	Skipping thread 342 of domain 1 (not referenced by grid).
+	Skipping thread 343 of domain 1 (not referenced by grid).
+	Skipping thread 344 of domain 1 (not referenced by grid).
+	wall_airfoil
+	wall_vg
+	wall_vg_18
+	wall_vg_2
+	wall_vg_17
+	wall_vg_16
+	wall_airfoil_2
+	wall_slot_11
+	wall_vg_4
+	wall_slot_8
+	wall_slot_2
+	wall_slot_12
+	wall_slot_9
+	wall_slot_7
+	wall_slot_6
+	wall_vg_9
+	wall_slot_3
+	wall_slot_5
+	wall_slot_4
+	wall_slot
+	wall_slot_10
+	wall_vg_7
+	wall_vg_20
+	wall_vg_13
+	wall_vg_11
+	wall_vg_24
+	wall_vg_26
+	wall_vg_19
+	wall_vg_3
+	wall_vg_15
+	wall_vg_21
+	wall_vg_22
+	wall_vg_23
+	wall_vg_12
+	wall_vg_14
+	wall_vg_6
+	wall_vg_27
+	wall_vg_10
+	wall_vg_8
+	wall_vg_28
+	wall_vg_5
+	wall_vg_25
+	top
+	outlet
+	bottom
+	inlet
+	sym_left
+	sym_right
+	interior--region55
+	region55
+     parallel,
+Done.
+Mesh is now scaled to meters.
+Re-partitioning the mesh as its not evenly distributed.
+/parallel/partition/method metis ,
+>> Dividing domain into 4 partitions using Metis.
+   Time = 0.398 seconds.
+   Done.
+
+>> 4 Stored Partitions:
+   ----------------------------------------------------------------------
+   Collective Partition Statistics:        Minimum   Maximum   Total     
+   ----------------------------------------------------------------------
+   Cell count                              109823    127340    461737    
+   Mean cell count deviation               -4.9%     10.3%     
+   Partition boundary cell count           1517      1991      7291      
+   Partition boundary cell count ratio     1.3%      1.8%      1.6%      
+
+   Face count                              562045    595397    2319765   
+   Mean face count deviation               -3.5%     2.3%      
+   Partition boundary face count           3793      5265      9401      
+   Partition boundary face count ratio     0.6%      0.9%      0.4%      
+
+   Cell weights                            1e+06     1e+06     5e+06     
+   Mean cell weight deviation              -4.9%     10.3%     
+
+   Partition neighbor count                2         3         
+   ----------------------------------------------------------------------
+   Partition Method                        Metis                                
+   Stored Partition Count                  4                                    
+Done.
+
+   Smoothing partition boundaries.../parallel/partition/use-stored
+Migrating partitions to compute-nodes.
+>> 4 Active Partitions:
+    P   Cells I-Cells Cell Ratio   Faces I-Faces Face Ratio Neighbors Load  Ext Cells
+    0  111592    1935      0.017  581097    5060      0.009         3    1       1959
+    1  112982    1517      0.013  590627    3793      0.006         2    1       1525
+    2  109823    1991      0.018  595397    5265      0.009         3    1       2005
+    3  127340    1848      0.015  562045    4684      0.008         2    1       1847
+
+   ----------------------------------------------------------------------
+   Collective Partition Statistics:        Minimum   Maximum   Total     
+   ----------------------------------------------------------------------
+   Cell count                              109823    127340    461737    
+   Mean cell count deviation               -4.9%     10.3%     
+   Partition boundary cell count           1517      1991      7291      
+   Partition boundary cell count ratio     1.3%      1.8%      1.6%      
+
+   Face count                              562045    595397    2319765   
+   Mean face count deviation               -3.5%     2.3%      
+   Partition boundary face count           3793      5265      9401      
+   Partition boundary face count ratio     0.6%      0.9%      0.4%      
+
+   Partition neighbor count                2         3         
+   ----------------------------------------------------------------------
+   Partition Method                        Metis                                
+   Stored Partition Count                  4                                    
+Done.
+
+Initialize using the hybrid initialization method.
+
+Checking case topology... 
+-This case has both inlets & outlets 
+-Pressure information is not available at the boundaries.
+ Case will be initialized with constant pressure
+
+	iter		scalar-0
+
+	1		1.000000e+00
+	2		9.392534e-04
+	3		2.215853e-04
+	4		2.789773e-04
+	5		8.337841e-05
+	6		1.651260e-04
+	7		4.714020e-05
+	8		9.791199e-05
+	9		2.967470e-05
+	10		6.084415e-05
+
+Hybrid initialization is done.
+during Hybrid Initialization.
+
+Reading from LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_cased\optiona_kw-sst-gpu_U25_A14_CaseD_Med.dat.h5" in NODE0 mode ...
+  Done.
+
+  Reading results.
+Parallel variables...
+Done.
+[Warm-Init] Loaded data from D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_cased\optiona_kw-sst-gpu_U25_A14_CaseD_Med.dat.h5
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3700  6.0589e-06  1.9963e-05  9.6648e-06  2.2763e-06  3.1392e-06  7.8966e-08  0.0000e+00  0.0000e+00  0:00:00  160
+  3701  2.7759e-02  2.4190e-05  3.2536e-06  2.8390e-06  6.6461e-03  3.3438e-03  7.2705e-04  5.8744e+02  0:12:00  159
+  3702  2.3964e-02  3.0920e-05  2.8678e-06  2.5907e-06  4.5793e-03  1.3678e-03  6.2409e-04  2.5628e-01  0:12:08  158
+  3703  4.3302e-02  2.1611e-05  1.7528e-06  1.5314e-06  3.3078e-03  1.1432e-03  1.2816e-04  5.6886e-02  0:12:07  157
+  3704  1.4497e-02  1.1871e-05  1.1809e-06  9.2351e-07  2.4664e-03  1.5728e-03  7.0769e-05  1.5297e-02  0:12:05  156
+  3705  5.7706e-03  6.5519e-06  9.0484e-07  6.0547e-07  1.9163e-03  1.8387e-03  4.2683e-05  4.3334e-03  0:12:19  155
+  3706  4.5065e-03  3.5771e-06  7.7083e-07  4.5999e-07  1.5306e-03  2.1191e-03  3.0583e-05  1.2814e-03  0:12:18  154
+  3707  3.8079e-03  1.9390e-06  7.1081e-07  4.0033e-07  1.3221e-03  2.2242e-03  2.2056e-05  4.3391e-04  0:12:43  153
+  3708  2.9548e-03  1.0484e-06  6.8896e-07  3.7653e-07  1.1743e-03  2.1548e-03  1.6361e-05  1.9799e-04  0:12:55  152
+  3709  2.1687e-03  5.7969e-07  6.8761e-07  3.6741e-07  1.0651e-03  2.0709e-03  1.2015e-05  1.2716e-04  0:13:10  151
+  3710  1.5671e-03  3.4057e-07  6.9958e-07  3.7060e-07  9.7976e-04  2.0253e-03  9.8164e-06  1.0014e-04  0:13:17  150
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3711  1.1439e-03  2.2249e-07  7.2225e-07  3.8516e-07  9.1282e-04  1.9709e-03  9.5322e-06  8.4529e-05  0:13:27  149
+  3712  8.8310e-04  1.6332e-07  7.5352e-07  4.1315e-07  8.8138e-04  1.9419e-03  1.0761e-05  7.3006e-05  0:13:21  148
+  3713  7.3657e-04  1.3404e-07  7.8494e-07  4.4794e-07  8.5499e-04  1.9009e-03  1.1284e-05  6.3995e-05  0:13:22  147
+  3714  6.5726e-04  1.1828e-07  8.1116e-07  4.8164e-07  8.3955e-04  1.8627e-03  1.1988e-05  5.7062e-05  0:13:24  146
+  3715  6.1351e-04  1.0921e-07  8.2674e-07  5.0896e-07  8.1310e-04  1.9378e-03  1.0434e-05  5.2423e-05  0:13:26  145
+  3716  5.8892e-04  1.0405e-07  8.4736e-07  5.3732e-07  7.9276e-04  2.0558e-03  1.0406e-05  4.9377e-05  0:13:15  144
+  3717  5.7350e-04  1.0222e-07  8.7784e-07  5.7537e-07  7.9968e-04  2.3288e-03  9.5318e-06  4.7917e-05  0:13:38  143
+  3718  5.7759e-04  1.0767e-07  9.2955e-07  6.3440e-07  7.7900e-04  2.4003e-03  9.7562e-06  4.6871e-05  0:13:50  142
+  3719  5.8789e-04  1.1499e-07  9.8885e-07  6.9430e-07  7.5642e-04  2.4832e-03  1.0552e-05  4.6198e-05  0:13:59  141
+  3720  6.1503e-04  1.2846e-07  1.0707e-06  7.6874e-07  7.4549e-04  2.5777e-03  1.1611e-05  4.5856e-05  0:14:34  140
+  3721  6.4009e-04  1.4904e-07  1.1646e-06  8.4373e-07  7.6793e-04  2.6914e-03  1.1488e-05  4.6006e-05  0:14:45  139
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3722  6.7653e-04  1.8414e-07  1.2854e-06  9.2323e-07  8.6634e-04  2.8461e-03  1.2050e-05  4.7653e-05  0:14:47  138
+  3723  7.3546e-04  2.3998e-07  1.4500e-06  1.0149e-06  1.1066e-03  3.1352e-03  1.4713e-05  5.3198e-05  0:14:46  137
+  3724  8.3758e-04  3.1478e-07  1.6939e-06  1.1363e-06  1.5362e-03  3.4370e-03  1.8347e-05  6.3703e-05  0:15:02  136
+  3725  1.0031e-03  4.0898e-07  2.0321e-06  1.3004e-06  2.2096e-03  3.5438e-03  2.3135e-05  7.8252e-05  0:14:53  135
+  3726  1.2266e-03  4.9966e-07  2.4228e-06  1.4934e-06  3.1886e-03  3.5167e-03  2.4074e-05  9.5484e-05  0:14:35  134
+  3727  1.4641e-03  5.7725e-07  2.7939e-06  1.6860e-06  4.1594e-03  3.4185e-03  2.1009e-05  1.0944e-04  0:14:03  133
+  3728  1.6506e-03  6.2075e-07  3.0684e-06  1.8480e-06  4.5203e-03  3.2234e-03  1.8820e-05  1.2353e-04  0:13:31  132
+  3729  1.8135e-03  6.3935e-07  3.3103e-06  1.9983e-06  4.8267e-03  3.0983e-03  1.6902e-05  1.3856e-04  0:13:10  131
+  3730  1.9649e-03  6.6113e-07  3.5405e-06  2.1515e-06  5.0188e-03  2.9960e-03  1.6391e-05  1.5439e-04  0:12:59  130
+  3731  2.1123e-03  6.8315e-07  3.7722e-06  2.3096e-06  5.1081e-03  2.9211e-03  1.6033e-05  1.7168e-04  0:12:50  129
+  3732  2.2556e-03  7.1500e-07  4.0064e-06  2.4691e-06  5.2252e-03  2.9056e-03  1.5773e-05  1.9190e-04  0:12:29  128
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3733  2.4121e-03  7.5904e-07  4.2516e-06  2.6365e-06  5.4150e-03  2.8510e-03  1.5210e-05  2.1358e-04  0:12:18  127
+  3734  2.5628e-03  8.0051e-07  4.5200e-06  2.8081e-06  5.5175e-03  2.6728e-03  1.4967e-05  2.3767e-04  0:12:06  126
+  3735  2.7145e-03  8.1971e-07  4.7819e-06  2.9706e-06  5.5001e-03  2.5238e-03  1.5084e-05  2.6370e-04  0:11:55  125
+  3736  2.8447e-03  8.1772e-07  5.0129e-06  3.1090e-06  5.3529e-03  2.5091e-03  1.3926e-05  2.8885e-04  0:11:48  124
+  3737  2.9354e-03  7.9868e-07  5.1818e-06  3.2122e-06  5.0445e-03  2.4898e-03  1.3633e-05  3.1458e-04  0:11:46  123
+  3738  2.9830e-03  7.6977e-07  5.3102e-06  3.2917e-06  4.7441e-03  2.5122e-03  1.3692e-05  3.3961e-04  0:11:46  122
+  3739  2.9876e-03  7.3743e-07  5.4026e-06  3.3540e-06  4.4127e-03  2.5891e-03  1.3473e-05  3.6368e-04  0:11:34  121
+  3740  2.9614e-03  7.0561e-07  5.4547e-06  3.4047e-06  4.1427e-03  2.6496e-03  1.5230e-05  3.8507e-04  0:11:22  120
+  3741  2.8932e-03  6.8241e-07  5.4736e-06  3.4354e-06  3.8801e-03  2.7013e-03  1.6038e-05  4.0249e-04  0:11:08  119
+  3742  2.7610e-03  6.5492e-07  5.4415e-06  3.4136e-06  3.6107e-03  2.5886e-03  1.5879e-05  4.1694e-04  0:11:03  118
+  3743  2.5574e-03  6.1595e-07  5.3378e-06  3.3313e-06  3.3251e-03  2.3700e-03  1.4556e-05  4.2706e-04  0:11:33  117
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3744  2.2880e-03  5.5572e-07  5.1621e-06  3.2198e-06  3.1635e-03  2.2735e-03  1.5721e-05  4.3433e-04  0:11:38  116
+  3745  1.9882e-03  5.0537e-07  4.9772e-06  3.1041e-06  3.1782e-03  2.2857e-03  1.6735e-05  4.4117e-04  0:11:33  115
+  3746  1.6938e-03  4.7621e-07  4.7858e-06  2.9749e-06  3.2314e-03  2.2332e-03  1.4144e-05  4.4562e-04  0:11:42  114
+  3747  1.4298e-03  4.4584e-07  4.5674e-06  2.8256e-06  3.0893e-03  2.1608e-03  1.2857e-05  4.4678e-04  0:11:46  113
+  3748  1.2216e-03  4.3304e-07  4.3586e-06  2.6909e-06  3.0451e-03  2.1120e-03  1.3295e-05  4.4658e-04  0:11:57  112
+  3749  1.0785e-03  4.3274e-07  4.1393e-06  2.5597e-06  2.9431e-03  2.0666e-03  1.3323e-05  4.4526e-04  0:11:48  111
+  3750  9.9049e-04  4.2932e-07  3.9114e-06  2.4348e-06  2.8853e-03  1.9903e-03  1.2152e-05  4.4168e-04  0:11:38  110
+  3751  9.3150e-04  4.1043e-07  3.6822e-06  2.3250e-06  2.6820e-03  1.9289e-03  1.1434e-05  4.3749e-04  0:11:35  109
+  3752  8.9399e-04  3.8939e-07  3.4643e-06  2.2247e-06  2.5142e-03  1.9690e-03  1.1292e-05  4.3114e-04  0:11:22  108
+  3753  8.6950e-04  3.7231e-07  3.2744e-06  2.1299e-06  2.3550e-03  2.0296e-03  1.1636e-05  4.2289e-04  0:11:08  107
+  3754  8.4909e-04  3.5965e-07  3.0962e-06  2.0422e-06  2.1587e-03  2.1137e-03  1.2293e-05  4.1220e-04  0:10:50  106
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3755  8.3481e-04  3.5212e-07  2.9469e-06  1.9574e-06  1.9732e-03  2.1978e-03  1.2583e-05  3.9917e-04  0:10:36  105
+  3756  8.1959e-04  3.5070e-07  2.8358e-06  1.8803e-06  1.8544e-03  2.2751e-03  1.2726e-05  3.8548e-04  0:10:24  104
+  3757  8.1270e-04  3.5367e-07  2.7662e-06  1.8240e-06  1.8274e-03  2.3772e-03  1.3769e-05  3.7208e-04  0:10:14  103
+  3758  8.4837e-04  3.7612e-07  2.7554e-06  1.8007e-06  1.8823e-03  2.4736e-03  1.4629e-05  3.5887e-04  0:10:07  102
+  3759  9.3548e-04  4.0502e-07  2.8094e-06  1.8048e-06  2.0057e-03  2.4848e-03  1.5579e-05  3.4682e-04  0:10:06  101
+  3760  1.0802e-03  4.3537e-07  2.9174e-06  1.8370e-06  2.1605e-03  2.3750e-03  1.6456e-05  3.3185e-04  0:09:56  100
+  3761  1.2208e-03  4.5777e-07  3.0067e-06  1.8688e-06  2.2947e-03  2.2925e-03  1.6912e-05  3.1580e-04  0:09:41   99
+  3762  1.3643e-03  4.8309e-07  3.1362e-06  1.9344e-06  2.4431e-03  2.2979e-03  1.6515e-05  3.0138e-04  0:09:40   98
+  3763  1.5069e-03  5.2009e-07  3.3067e-06  2.0085e-06  2.5200e-03  2.2945e-03  1.6582e-05  2.8758e-04  0:09:27   97
+  3764  1.6220e-03  5.4927e-07  3.4847e-06  2.0749e-06  2.5760e-03  2.3063e-03  1.6688e-05  2.7302e-04  0:09:17   96
+  3765  1.7047e-03  5.5959e-07  3.6253e-06  2.1123e-06  2.5925e-03  2.3062e-03  1.6206e-05  2.5853e-04  0:09:08   95
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3766  1.7411e-03  5.5031e-07  3.7113e-06  2.1381e-06  2.5755e-03  2.3116e-03  1.6945e-05  2.4356e-04  0:09:07   94
+  3767  1.7276e-03  5.3403e-07  3.7376e-06  2.1554e-06  2.6829e-03  2.3963e-03  1.8221e-05  2.2829e-04  0:08:56   93
+  3768  1.6621e-03  5.2292e-07  3.7080e-06  2.1449e-06  2.8476e-03  2.4779e-03  1.8097e-05  2.1370e-04  0:08:52   92
+  3769  1.5487e-03  5.1115e-07  3.6357e-06  2.1008e-06  2.8677e-03  2.5299e-03  1.5763e-05  2.0034e-04  0:08:47   91
+  3770  1.4106e-03  4.9286e-07  3.5518e-06  2.0321e-06  2.8779e-03  2.4921e-03  1.3902e-05  1.8805e-04  0:08:42   90
+  3771  1.2695e-03  4.6139e-07  3.4575e-06  1.9474e-06  2.8095e-03  2.4600e-03  1.3300e-05  1.7737e-04  0:08:25   89
+  3772  1.1457e-03  4.3461e-07  3.3490e-06  1.8686e-06  2.8413e-03  2.6564e-03  1.3900e-05  1.6897e-04  0:08:21   88
+  3773  1.0508e-03  4.3432e-07  3.2665e-06  1.8142e-06  2.9511e-03  2.9168e-03  1.4886e-05  1.6347e-04  0:08:14   87
+  3774  9.8607e-04  4.5085e-07  3.2291e-06  1.7775e-06  2.9551e-03  3.0433e-03  1.5195e-05  1.6222e-04  0:08:04   86
+  3775  9.5483e-04  4.7319e-07  3.1873e-06  1.7611e-06  2.8342e-03  3.1984e-03  1.5419e-05  1.6902e-04  0:08:09   85
+  3776  1.0250e-03  5.2861e-07  3.1295e-06  1.7862e-06  2.7308e-03  3.2669e-03  1.6567e-05  1.8339e-04  0:08:14   84
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3777  1.2156e-03  5.8969e-07  3.1136e-06  1.8495e-06  2.7132e-03  3.0428e-03  1.5932e-05  2.0177e-04  0:08:13   83
+  3778  1.4270e-03  6.2465e-07  3.1809e-06  1.9476e-06  2.6903e-03  2.6299e-03  1.6192e-05  2.1696e-04  0:07:56   82
+  3779  1.5895e-03  6.2737e-07  3.2441e-06  2.0469e-06  2.8242e-03  2.4924e-03  2.0970e-05  2.2960e-04  0:07:49   81
+  3780  1.7038e-03  6.3513e-07  3.3654e-06  2.1779e-06  3.0345e-03  2.4605e-03  2.3755e-05  2.3582e-04  0:07:46   80
+  3781  1.7551e-03  6.2898e-07  3.4709e-06  2.2835e-06  3.3141e-03  2.4178e-03  2.1075e-05  2.3588e-04  0:07:44   79
+  3782  1.7279e-03  6.0031e-07  3.4764e-06  2.3078e-06  3.2824e-03  2.2926e-03  1.8097e-05  2.3163e-04  0:07:30   78
+  3783  1.6315e-03  5.5256e-07  3.3862e-06  2.2465e-06  3.1563e-03  2.1555e-03  1.6431e-05  2.2186e-04  0:07:22   77
+  3784  1.4770e-03  4.8833e-07  3.2465e-06  2.1289e-06  2.9380e-03  2.0820e-03  1.4866e-05  2.0928e-04  0:07:11   76
+  3785  1.2877e-03  4.2311e-07  3.0731e-06  1.9800e-06  2.6663e-03  2.0991e-03  1.3731e-05  1.9555e-04  0:07:01   75
+  3786  1.1028e-03  3.7111e-07  2.8951e-06  1.8325e-06  2.4417e-03  2.1132e-03  1.3237e-05  1.8189e-04  0:06:53   74
+  3787  9.4650e-04  3.4697e-07  2.7315e-06  1.6968e-06  2.2518e-03  2.1297e-03  1.3133e-05  1.6752e-04  0:06:47   73
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3788  8.3658e-04  3.3610e-07  2.5876e-06  1.5625e-06  2.1496e-03  2.1115e-03  1.3162e-05  1.5402e-04  0:06:39   72
+  3789  7.6922e-04  3.2912e-07  2.4646e-06  1.4455e-06  2.1224e-03  2.1383e-03  1.3377e-05  1.4190e-04  0:06:31   71
+  3790  7.4536e-04  3.2992e-07  2.3786e-06  1.3680e-06  2.2474e-03  2.3025e-03  1.4359e-05  1.3260e-04  0:06:28   70
+  3791  7.6326e-04  3.5249e-07  2.3434e-06  1.3282e-06  2.2370e-03  2.4779e-03  1.3420e-05  1.2573e-04  0:06:29   69
+  3792  8.0661e-04  3.7113e-07  2.3097e-06  1.3024e-06  2.2546e-03  2.4419e-03  1.3408e-05  1.2073e-04  0:06:32   68
+  3793  8.4733e-04  3.7654e-07  2.2507e-06  1.2762e-06  2.1420e-03  2.2660e-03  1.2780e-05  1.1795e-04  0:06:28   67
+  3794  8.7623e-04  3.7372e-07  2.1848e-06  1.2695e-06  1.9899e-03  2.1506e-03  1.1724e-05  1.1706e-04  0:06:25   66
+  3795  9.0169e-04  3.7185e-07  2.1424e-06  1.2940e-06  1.8753e-03  2.1276e-03  1.1591e-05  1.1730e-04  0:06:18   65
+  3796  9.3491e-04  3.8253e-07  2.1295e-06  1.3370e-06  1.7910e-03  2.1900e-03  1.1865e-05  1.1982e-04  0:06:10   64
+  3797  9.7453e-04  3.9350e-07  2.1428e-06  1.3865e-06  1.8051e-03  2.1805e-03  1.3808e-05  1.2421e-04  0:06:03   63
+  3798  1.0240e-03  4.0123e-07  2.1724e-06  1.4399e-06  1.9085e-03  2.1804e-03  1.3315e-05  1.2954e-04  0:05:55   62
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3799  1.0988e-03  4.1079e-07  2.2296e-06  1.5040e-06  2.0429e-03  2.1609e-03  1.2628e-05  1.3481e-04  0:05:52   61
+  3800  1.1736e-03  4.2776e-07  2.3214e-06  1.5756e-06  2.1069e-03  2.1662e-03  1.2555e-05  1.3864e-04  0:05:48   60
+  3801  1.2459e-03  4.5447e-07  2.4208e-06  1.6402e-06  2.1883e-03  2.1983e-03  1.2814e-05  1.4057e-04  0:05:37   59
+  3802  1.2838e-03  4.7026e-07  2.5170e-06  1.6861e-06  2.2131e-03  2.2722e-03  1.3444e-05  1.4047e-04  0:05:27   58
+  3803  1.2959e-03  4.7126e-07  2.5861e-06  1.7107e-06  2.2122e-03  2.3725e-03  1.3193e-05  1.3868e-04  0:05:23   57
+  3804  1.2776e-03  4.5455e-07  2.6063e-06  1.7015e-06  2.1161e-03  2.2935e-03  1.2422e-05  1.3526e-04  0:05:17   56
+  3805  1.2175e-03  4.2228e-07  2.5608e-06  1.6448e-06  1.9949e-03  2.0698e-03  1.0987e-05  1.3059e-04  0:05:10   55
+  3806  1.1163e-03  3.8479e-07  2.4741e-06  1.5630e-06  1.8708e-03  1.9732e-03  9.9228e-06  1.2581e-04  0:05:00   54
+  3807  1.0112e-03  3.6011e-07  2.4002e-06  1.5008e-06  1.7532e-03  2.0830e-03  1.0750e-05  1.2111e-04  0:04:55   53
+  3808  9.3276e-04  3.6169e-07  2.3635e-06  1.4708e-06  1.6739e-03  2.2299e-03  1.2362e-05  1.1729e-04  0:04:53   52
+  3809  8.8946e-04  3.7728e-07  2.3541e-06  1.4561e-06  1.6661e-03  2.2908e-03  1.3493e-05  1.1496e-04  0:04:48   51
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3810  8.8151e-04  3.8142e-07  2.3221e-06  1.4287e-06  1.6837e-03  2.2573e-03  1.3949e-05  1.1441e-04  0:04:43   50
+  3811  9.0207e-04  3.7487e-07  2.2649e-06  1.3942e-06  1.6889e-03  2.1704e-03  1.3503e-05  1.1614e-04  0:04:37   49
+  3812  9.3461e-04  3.7734e-07  2.2116e-06  1.3815e-06  1.6847e-03  2.0849e-03  1.2574e-05  1.1956e-04  0:04:36   48
+  3813  9.5797e-04  3.8284e-07  2.1668e-06  1.3764e-06  1.6841e-03  2.0849e-03  1.2223e-05  1.2407e-04  0:04:28   47
+  3814  9.5533e-04  3.8307e-07  2.1453e-06  1.3694e-06  1.6810e-03  2.2048e-03  1.2300e-05  1.2842e-04  0:04:19   46
+  3815  9.2813e-04  3.7916e-07  2.1383e-06  1.3539e-06  1.6691e-03  2.3475e-03  1.3712e-05  1.3104e-04  0:04:14   45
+  3816  8.6843e-04  3.6492e-07  2.1268e-06  1.3240e-06  1.6639e-03  2.4571e-03  1.4579e-05  1.3347e-04  0:04:05   44
+  3817  7.7853e-04  3.3829e-07  2.0723e-06  1.2826e-06  1.6870e-03  2.3966e-03  1.4544e-05  1.3747e-04  0:04:00   43
+  3818  6.8254e-04  3.3547e-07  2.0036e-06  1.2479e-06  1.7496e-03  2.2191e-03  1.3353e-05  1.4536e-04  0:04:02   42
+  3819  7.0043e-04  3.6419e-07  1.9800e-06  1.2463e-06  1.7756e-03  2.1076e-03  1.2160e-05  1.5489e-04  0:04:00   41
+  3820  8.3023e-04  4.0225e-07  2.0342e-06  1.2802e-06  1.8261e-03  2.3001e-03  1.1756e-05  1.6024e-04  0:03:53   40
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3821  9.4257e-04  4.3196e-07  2.1334e-06  1.3481e-06  1.8453e-03  2.4233e-03  1.2463e-05  1.6196e-04  0:03:42   39
+  3822  9.9876e-04  4.3650e-07  2.2022e-06  1.3975e-06  1.8754e-03  2.3643e-03  1.4233e-05  1.5943e-04  0:03:35   38
+  3823  9.8820e-04  4.2286e-07  2.1897e-06  1.4028e-06  1.8985e-03  2.2021e-03  1.5260e-05  1.5369e-04  0:03:28   37
+  3824  9.2564e-04  3.8487e-07  2.1199e-06  1.3639e-06  1.9558e-03  2.0688e-03  1.4619e-05  1.4640e-04  0:03:24   36
+  3825  8.3328e-04  3.4589e-07  2.0164e-06  1.2966e-06  1.9601e-03  2.1426e-03  1.3694e-05  1.3806e-04  0:03:19   35
+  3826  7.4062e-04  3.3015e-07  1.9258e-06  1.2348e-06  1.9344e-03  2.2390e-03  1.4000e-05  1.2985e-04  0:03:13   34
+  3827  6.7714e-04  3.3389e-07  1.8417e-06  1.1669e-06  1.8886e-03  2.3527e-03  1.4605e-05  1.2120e-04  0:03:04   33
+  3828  6.4831e-04  3.4264e-07  1.7902e-06  1.1021e-06  1.8416e-03  2.5006e-03  1.4892e-05  1.1096e-04  0:03:00   32
+  3829  6.3523e-04  3.5867e-07  1.7946e-06  1.0589e-06  1.8970e-03  2.7446e-03  1.5479e-05  1.0070e-04  0:02:54   31
+  3830  6.4781e-04  3.7798e-07  1.8597e-06  1.0603e-06  2.1277e-03  2.9422e-03  1.5389e-05  9.4825e-05  0:02:52   30
+  3831  7.3802e-04  4.0887e-07  1.9469e-06  1.1025e-06  2.3742e-03  2.8810e-03  1.4802e-05  9.3991e-05  0:02:49   29
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3832  8.8865e-04  4.5499e-07  2.0548e-06  1.1674e-06  2.5197e-03  2.6265e-03  1.3428e-05  9.6349e-05  0:02:46   28
+  3833  1.0581e-03  4.9544e-07  2.1942e-06  1.2637e-06  2.4843e-03  2.4524e-03  1.2545e-05  9.7997e-05  0:02:39   27
+  3834  1.1875e-03  5.0137e-07  2.2871e-06  1.3299e-06  2.4004e-03  2.3120e-03  1.2419e-05  1.0035e-04  0:02:34   26
+  3835  1.2678e-03  4.8989e-07  2.3946e-06  1.3784e-06  2.2426e-03  2.3191e-03  1.3196e-05  1.0104e-04  0:02:26   25
+  3836  1.2867e-03  4.7396e-07  2.4196e-06  1.3939e-06  2.0479e-03  2.2680e-03  1.3316e-05  9.9838e-05  0:02:27   24
+  3837  1.2533e-03  4.5755e-07  2.4339e-06  1.4011e-06  1.8717e-03  2.2824e-03  1.3940e-05  9.7773e-05  0:02:19   23
+  3838  1.1814e-03  4.2195e-07  2.3912e-06  1.3719e-06  1.7763e-03  2.2149e-03  1.3729e-05  9.5581e-05  0:02:19   22
+  3839  1.0702e-03  3.8217e-07  2.3146e-06  1.3308e-06  1.6765e-03  2.1511e-03  1.2137e-05  9.4389e-05  0:02:12   21
+  3840  9.5011e-04  3.5108e-07  2.2176e-06  1.2892e-06  1.5702e-03  2.1210e-03  1.1738e-05  9.4349e-05  0:02:04   20
+  3841  8.4494e-04  3.3320e-07  2.1168e-06  1.2493e-06  1.4808e-03  2.1248e-03  1.2057e-05  9.5158e-05  0:01:57   19
+  3842  7.5753e-04  3.3351e-07  2.0225e-06  1.2023e-06  1.3976e-03  2.2013e-03  1.2584e-05  9.6158e-05  0:01:49   18
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3843  6.8798e-04  3.4266e-07  1.9382e-06  1.1597e-06  1.3090e-03  2.2220e-03  1.3399e-05  9.7778e-05  0:01:45   17
+  3844  6.4421e-04  3.4673e-07  1.8949e-06  1.1414e-06  1.3020e-03  2.0929e-03  1.3481e-05  9.9327e-05  0:01:44   16
+  3845  6.2406e-04  3.3563e-07  1.8452e-06  1.1019e-06  1.3375e-03  2.0129e-03  1.2325e-05  1.0057e-04  0:01:38   15
+  3846  6.1550e-04  3.2024e-07  1.7739e-06  1.0473e-06  1.3863e-03  2.0817e-03  1.1825e-05  1.0130e-04  0:01:32   14
+  3847  6.0687e-04  3.1341e-07  1.7005e-06  1.0145e-06  1.4369e-03  2.1198e-03  1.2240e-05  1.0178e-04  0:01:27   13
+  3848  6.0210e-04  3.0935e-07  1.6444e-06  9.9267e-07  1.4423e-03  2.1018e-03  1.3224e-05  1.0139e-04  0:01:20   12
+  3849  5.9881e-04  3.0972e-07  1.5947e-06  9.6593e-07  1.4515e-03  2.1248e-03  1.3477e-05  1.0064e-04  0:01:13   11
+  3850  5.7693e-04  3.1327e-07  1.5702e-06  9.4092e-07  1.4977e-03  2.1297e-03  1.3491e-05  9.9711e-05  0:01:04   10
+  3851  5.3403e-04  3.2154e-07  1.5816e-06  9.5182e-07  1.5563e-03  2.0939e-03  1.2939e-05  1.0077e-04  0:00:57    9
+  3852  5.4261e-04  3.3313e-07  1.5898e-06  9.6626e-07  1.6045e-03  2.0744e-03  1.1350e-05  1.0547e-04  0:00:51    8
+  3853  6.3012e-04  3.4676e-07  1.6134e-06  9.9824e-07  1.5579e-03  2.0168e-03  1.0585e-05  1.0788e-04  0:00:43    7
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega    intermit     retheta     time/iter
+  3854  7.1144e-04  3.4502e-07  1.6274e-06  1.0321e-06  1.5115e-03  1.9545e-03  1.0152e-05  1.0769e-04  0:00:36    6
+  3855  7.6396e-04  3.3838e-07  1.6368e-06  1.0527e-06  1.3947e-03  1.9805e-03  1.0062e-05  1.0411e-04  0:00:29    5
+  3856  7.7553e-04  3.3019e-07  1.6406e-06  1.0617e-06  1.2854e-03  2.0838e-03  1.0640e-05  9.8492e-05  0:00:24    4
+  3857  7.4050e-04  3.2090e-07  1.6434e-06  1.0595e-06  1.2254e-03  2.1885e-03  1.0889e-05  9.1752e-05  0:00:18    3
+  3858  6.7860e-04  3.1211e-07  1.6407e-06  1.0399e-06  1.2490e-03  2.2640e-03  1.1494e-05  8.5089e-05  0:00:12    2
+  3859  6.0238e-04  3.2039e-07  1.6339e-06  1.0153e-06  1.3493e-03  2.3667e-03  1.2509e-05  8.0215e-05  0:00:06    1
+  3860  5.6679e-04  3.4617e-07  1.6306e-06  9.9066e-07  1.4642e-03  2.3674e-03  1.2483e-05  7.5525e-05  0:00:00    0
+
+Writing to LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_cased\optiona_transition-sst-t4_U25_A14_CaseD_MedTrans.cas.h5" in NODE0 mode and compression level 1 ...
+Grouping cells for Laplace smoothing ...
+      461737 cells,     1 zone  ...
+     2319765 faces,    49 zones ...
+     1578031 nodes,     1 zone  ...
+  Done.
+
+  Writing boundary layer flags ...
+  Done.
+Done.
+
+Writing to LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_cased\optiona_transition-sst-t4_U25_A14_CaseD_MedTrans.dat.h5" in NODE0 mode and compression level 1 ...
+  Writing results.
+Done.
+D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\services\field_data.py:223: 
+PyFluentDeprecationWarning: This usage is deprecated and will be removed in a future release. Please use 
+'field_data.scalar_fields()' instead
+  warnings.warn(
+[3D Done] optiona_transition-sst-t4_U25_A14_CaseD_MedTrans: CL=1.4278 CD=0.0851 y+max=1.94 (n=11698)

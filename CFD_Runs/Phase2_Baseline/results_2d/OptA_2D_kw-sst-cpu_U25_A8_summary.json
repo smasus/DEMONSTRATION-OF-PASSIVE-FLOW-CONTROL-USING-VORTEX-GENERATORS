@@ -1,0 +1,35 @@
+{
+  "case_tag": "OptA_2D_kw-sst-cpu_U25_A8",
+  "mesh": "D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\meshes\\CaseA_2D_Medium.msh.h5",
+  "u_inf": 25.0,
+  "alpha_deg": 8.0,
+  "mode": "kw-sst-cpu",
+  "wall_faces": 155,
+  "yplus": {
+    "field": "y-plus",
+    "min": 0.05946078896522522,
+    "mean": 0.7008115330050069,
+    "max": 1.8088164329528809,
+    "n_faces": 155
+  },
+  "forces": {
+    "samples": 750,
+    "final": {
+      "Iteration": 750.0,
+      "cl-mon": 1.073752251534892,
+      "cd-mon": 0.03127106248158958,
+      "cm-mon": 0.06334419647346534
+    },
+    "tail_mean": {
+      "Iteration": 650.5,
+      "cl-mon": 1.0737475146735562,
+      "cd-mon": 0.03127113010207755,
+      "cm-mon": 0.06335248228210794
+    },
+    "tail_band_pct": {
+      "cl-mon": 0.0008823045549859015,
+      "cd-mon": 0.00043247878251411164,
+      "cm-mon": 0.02615780287468115
+    }
+  }
+}

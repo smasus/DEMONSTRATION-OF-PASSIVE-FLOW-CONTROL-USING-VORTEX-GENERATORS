@@ -1,0 +1,35 @@
+{
+  "case_tag": "OptA_2D_transition-sst-t4_U25_A14",
+  "mesh": "D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\meshes\\CaseA_2D_Medium.msh.h5",
+  "u_inf": 25.0,
+  "alpha_deg": 14.0,
+  "mode": "transition-sst-t4",
+  "wall_faces": 155,
+  "yplus": {
+    "field": "y-plus",
+    "min": 0.05489681661128998,
+    "mean": 0.7270167537994923,
+    "max": 2.267778158187866,
+    "n_faces": 155
+  },
+  "forces": {
+    "samples": 1000,
+    "final": {
+      "Iteration": 1000.0,
+      "cl-mon": 1.482378161781689,
+      "cd-mon": 0.07706953737907306,
+      "cm-mon": 0.05355305895525034
+    },
+    "tail_mean": {
+      "Iteration": 900.5,
+      "cl-mon": 1.1639558225533129,
+      "cd-mon": 0.1357477671916788,
+      "cm-mon": 0.08416069518173941
+    },
+    "tail_band_pct": {
+      "cl-mon": 111.40342759838009,
+      "cd-mon": 177.41009694349407,
+      "cm-mon": 211.68296321136188
+    }
+  }
+}

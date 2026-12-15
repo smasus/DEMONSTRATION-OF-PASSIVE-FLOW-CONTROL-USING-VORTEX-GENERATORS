@@ -1,0 +1,37 @@
+{
+  "case_tag": "optiona_kw-sst-gpu_U20_A14_CaseD_Med",
+  "mesh": "D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\CaseD_3D_Medium.msh.h5",
+  "config": "option-a",
+  "u_inf": 20.0,
+  "alpha_deg": 14.0,
+  "mode": "kw-sst-gpu",
+  "unsteady": false,
+  "wall_faces": 11698,
+  "yplus": {
+    "field": "y-plus",
+    "min": 0.01857886277139187,
+    "mean": 0.38623967149477306,
+    "max": 1.7134956121444702,
+    "n_faces": 15206
+  },
+  "forces": {
+    "samples": 656,
+    "final": {
+      "Iteration": 4356.0,
+      "cl-mon": 1.510561472971331,
+      "cd-mon": 0.08191959588633083,
+      "cm-mon": 0.06217228196094836
+    },
+    "tail_mean": {
+      "Iteration": 4256.5,
+      "cl-mon": 1.5149383657282822,
+      "cd-mon": 0.08162680358858815,
+      "cm-mon": 0.06235098631612246
+    },
+    "tail_band_pct": {
+      "cl-mon": 0.6733176631194713,
+      "cd-mon": 0.8670151219312003,
+      "cm-mon": 0.6017035091251735
+    }
+  }
+}

@@ -1,0 +1,504 @@
+﻿[Mesh OptA-3D] Import Geometry...
+python.exe : D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\pyfluent_warnings.py:63: 
+FluentDevVersionWarning: ⚠️ Warning: You are using PyFluent with an unreleased or development version of Fluent.
+At D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\scripts\run_p3_meshes.ps1:31 char:5
++     & $py -u $mpipe --case optiona-3d --cad "$domains\$CadFile" --out ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\ANSYS\ANSYS ...sion of Fluent.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Compatibility is not guaranteed, and unexpected behavior may occur. Please use a released version of Fluent that is 
+officially supported by this version of PyFluent.
+  warnings.warn(
+
+Importing one geom object per program-controlled and one zone per body ...
+    D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\commonfiles\\CPython\\3_10\\winx64\\Release\\python\\..\\Ansys\\TGrid\\CADReaders.py started by Aman Raj on LAPTOP-8Q569I9J winx64 on Mon Dec  7 16:30:28 2026
+    using Python 3.10.19 (remotes/origin/54ee32c922d15cece27c63aab31ba27b8fb8da4e-dirty:54ee32c9, Dec  2 2) [MSC v.1942 64 bit (AMD64)]
+    
+    using Ansys.Meshing.FieldMesher build Feb  3 2026 15:07:12
+    
+    running ANSYS TGrid CADToTGridConverter ...
+    setting up parameters ...
+    setting up parameters done.
+    running conversion ...
+    converting 1 file(s) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664/out1796641227.71845423664.tgf'
+    converting file 'OptionA_3D_CaseD_HybridVG_Domain.x_t' (1 of 1) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664'
+    importing data ...
+    importing meshing model from PartMgr from file 'D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase3_PassiveControl/meshes/_fltmp_1fk2vy09/OptionA_3D_CaseD_HybridVG_Domain.x_t' ...
+    setting enclosure and symmetry processing to False
+    setting transfer named selections to True
+    setting named selection prefixes to ''
+    setting mixed import resolution type to 'SolidAndSurface'
+    setting target application to 'FluentMeshing'
+    attaching to assembly ...
+    attaching to assembly done in 2.354 [s]
+    processing assembly 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\OptionA_3D_CaseD_HybridVG_Domain.x_t' with ID 1
+    length unit = [m]
+    processing part 'Part 1' with ID 3
+    processing part 'Part 2' with ID 5
+    processing named selection 'Color:228.228.228'
+    processing named selection 'boi_wake_f1'
+    processing named selection 'boi_wake_f2'
+    processing named selection 'boi_wake_f3'
+    processing named selection 'boi_wake_f4'
+    processing named selection 'boi_wake_5'
+    processing named selection 'boi_wake_6'
+    processing named selection 'sym_right'
+    processing named selection 'sym_left'
+    processing named selection 'inlet'
+    processing named selection 'bottom'
+    processing named selection 'outlet'
+    processing named selection 'top'
+    processing named selection 'wall_airfoil'
+    processing named selection 'wall_airfoil_2'
+    processing named selection 'wall_vg'
+    processing named selection 'wall_vg_2'
+    processing named selection 'wall_vg_3'
+    processing named selection 'wall_vg_4'
+    processing named selection 'wall_vg_5'
+    processing named selection 'wall_vg_6'
+    processing named selection 'wall_vg_7'
+    processing named selection 'wall_vg_8'
+    processing named selection 'wall_vg_9'
+    processing named selection 'wall_vg_10'
+    processing named selection 'wall_vg_11'
+    processing named selection 'wall_vg_12'
+    processing named selection 'wall_vg_13'
+    processing named selection 'wall_vg_14'
+    processing named selection 'wall_slot'
+    processing named selection 'wall_slot_2'
+    processing named selection 'wall_slot_3'
+    processing named selection 'wall_slot_4'
+    processing named selection 'wall_slot_5'
+    processing named selection 'wall_slot_6'
+    processing named selection 'wall_vg_15'
+    processing named selection 'wall_vg_16'
+    processing named selection 'wall_vg_17'
+    processing named selection 'wall_vg_18'
+    processing named selection 'wall_vg_19'
+    processing named selection 'wall_vg_20'
+    processing named selection 'wall_vg_21'
+    processing named selection 'wall_vg_22'
+    processing named selection 'wall_vg_23'
+    processing named selection 'wall_vg_24'
+    processing named selection 'wall_vg_25'
+    processing named selection 'wall_vg_26'
+    processing named selection 'wall_vg_27'
+    processing named selection 'wall_vg_28'
+    processing named selection 'wall_slot_7'
+    processing named selection 'wall_slot_8'
+    processing named selection 'wall_slot_9'
+    processing named selection 'wall_slot_10'
+    processing named selection 'wall_slot_11'
+    processing named selection 'wall_slot_12'
+    processing data ...
+    removing named collections of entities ...
+    removed named collections:  'Color:228.228.228'
+    analyzing feature edges ...
+    detecting feature edges, feature angle = 40 [deg] ...
+        Data information
+            Meshing model
+                Attributes:
+                    'LengthUnit': '[mm]'
+                Entity summary:
+                    Collection: 54
+                    Component : 3
+                    Body      : 2
+                    Shell     : 2
+                    Face      : 54
+                    Loop      : 62
+                    Edge      : 144
+                    Vertex    : 96
+                    Surface   : 54
+                    Curve     : 144
+                Tessellation summary:
+                    Face facets  : 276
+                    Edge segments: 242
+                Bounding box:
+                    (-8, -1200, -1200) x (8, 2520, 1200)
+                Assembly component hierarchy:
+                    'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\OptionA_3D_CaseD_HybridVG_Domain.x_t'
+                      'Part 1'
+                      'Part 2'
+                NamedCollections:
+                    'boi_wake_f1'
+                    'boi_wake_f2'
+                    'boi_wake_f3'
+                    'boi_wake_f4'
+                    'boi_wake_5'
+                    'boi_wake_6'
+                    'sym_right'
+                    'sym_left'
+                    'inlet'
+                    'bottom'
+                    'outlet'
+                    'top'
+                    'wall_airfoil'
+                    'wall_airfoil_2'
+                    'wall_vg'
+                    'wall_vg_2'
+                    [... 38 more ...]
+    
+    
+    exporting FLTG data to file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664\\out1796641227.71845423664.tgf' ...
+    writing face-based mesh file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664\\out1796641227.71845423664.tgf' ...
+    ======== Exported Data ========
+    Entity summary:
+        Object       : 2
+        Object region: 56
+        Zone         : 197
+    
+    running conversion done.
+    running ANSYS TGrid CADToTGridConverter done.
+    ran ANSYS TGrid CADToTGridConverter in 2.501 [s]
+
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664/out1796641227.71845423664.tgf"...
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664/out1796641227.71845423664.tgf"...
+nodes: 332
+edges: 242
+faces: 276
+cells: 0
+analyzing boundary connectivity...done.
+
+---------------- Import of OptionA_3D_CaseD_HybridVG_Domain, consisting of 2 parts/objects, complete. 
+ 
+
+---------------- Import complete in  0.12 minutes.
+[Mesh OptA-3D] Add Local Sizing (BOI + VG/slot + airfoil)...
+
+>>> 
+---------------- A Body of Influence with a target size of 1.12 was added to: region2
+
+---------------- A Body of Influence with a target size of 1.12 was added to: region2
+
+---------------- A Body of Influence with a target size of 1.12 was added to: region2
+
+---------------- A Body of Influence with a target size of 1.12 was added to: region2
+
+---------------- A Body of Influence with a target size of 1.12 was added to: region2
+
+---------------- A Body of Influence with a target size of 1.12 was added to: region2
+  Added BOI (1.12 mm) on 6 boi_wake* labels
+
+---------------- The Global Min size was adjusted to 0.12 
+
+---------------- A local size of 0.12 was added to vg_slot_sz
+  Added vg_slot_sz (0.12 mm) on 40 labels
+
+---------------- A local size of 0.48 was added to airfoil_sz
+  Added airfoil_sz (0.48 mm) on 2 labels
+[Mesh OptA-3D] Generate Surface Mesh...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\TaskObject3.msh.h5" ...
+writing 1 node zones
+writing 143 edge zones 
+writing 54 face zones 
+writing node curvature data
+done.
+---------------- The Global Min size was adjusted to 0.065 
+    processing size functions/scoped sizing to create Size Field...
+
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+Done.
+
+
+Importing one mesh object per program-controlled and one zone per body ...
+    D:\\ANSYS\\ANSYS Inc\\ANSYS Student\\v261\\commonfiles\\CPython\\3_10\\winx64\\Release\\python\\..\\Ansys\\TGrid\\CADReaders.py started by Aman Raj on LAPTOP-8Q569I9J winx64 on Mon Dec  7 16:30:45 2026
+    using Python 3.10.19 (remotes/origin/54ee32c922d15cece27c63aab31ba27b8fb8da4e-dirty:54ee32c9, Dec  2 2) [MSC v.1942 64 bit (AMD64)]
+    
+    using Ansys.Meshing.FieldMesher build Feb  3 2026 15:07:12
+    
+    running ANSYS TGrid CADToTGridConverter ...
+    setting up parameters ...
+    setting up parameters done.
+    running conversion ...
+    converting 1 file(s) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664/out1796641245.00068423664.tgf'
+    converting file 'OptionA_3D_CaseD_HybridVG_Domain.x_t.pmdb' (1 of 1) from Workbench to FLTG using output path 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664'
+    importing data ...
+    importing meshing model from PartMgr from file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664\\\\OptionA_3D_CaseD_HybridVG_Domain.x_t.pmdb' ...
+    setting enclosure and symmetry processing to False
+    setting transfer named selections to True
+    setting named selection prefixes to ''
+    setting mixed import resolution type to 'SolidAndSurface'
+    setting target application to 'FluentMeshing'
+    initializing part manager from file ...
+    processing assembly 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\OptionA_3D_CaseD_HybridVG_Domain.x_t' with ID 1
+    length unit = [m]
+    processing part 'Part 1' with ID 3
+    processing part 'Part 2' with ID 5
+    processing named selection 'Color:228.228.228'
+    processing named selection 'boi_wake_f1'
+    processing named selection 'boi_wake_f2'
+    processing named selection 'boi_wake_f3'
+    processing named selection 'boi_wake_f4'
+    processing named selection 'boi_wake_5'
+    processing named selection 'boi_wake_6'
+    processing named selection 'sym_right'
+    processing named selection 'sym_left'
+    processing named selection 'inlet'
+    processing named selection 'bottom'
+    processing named selection 'outlet'
+    processing named selection 'top'
+    processing named selection 'wall_airfoil'
+    processing named selection 'wall_airfoil_2'
+    processing named selection 'wall_vg'
+    processing named selection 'wall_vg_2'
+    processing named selection 'wall_vg_3'
+    processing named selection 'wall_vg_4'
+    processing named selection 'wall_vg_5'
+    processing named selection 'wall_vg_6'
+    processing named selection 'wall_vg_7'
+    processing named selection 'wall_vg_8'
+    processing named selection 'wall_vg_9'
+    processing named selection 'wall_vg_10'
+    processing named selection 'wall_vg_11'
+    processing named selection 'wall_vg_12'
+    processing named selection 'wall_vg_13'
+    processing named selection 'wall_vg_14'
+    processing named selection 'wall_slot'
+    processing named selection 'wall_slot_2'
+    processing named selection 'wall_slot_3'
+    processing named selection 'wall_slot_4'
+    processing named selection 'wall_slot_5'
+    processing named selection 'wall_slot_6'
+    processing named selection 'wall_vg_15'
+    processing named selection 'wall_vg_16'
+    processing named selection 'wall_vg_17'
+    processing named selection 'wall_vg_18'
+    processing named selection 'wall_vg_19'
+    processing named selection 'wall_vg_20'
+    processing named selection 'wall_vg_21'
+    processing named selection 'wall_vg_22'
+    processing named selection 'wall_vg_23'
+    processing named selection 'wall_vg_24'
+    processing named selection 'wall_vg_25'
+    processing named selection 'wall_vg_26'
+    processing named selection 'wall_vg_27'
+    processing named selection 'wall_vg_28'
+    processing named selection 'wall_slot_7'
+    processing named selection 'wall_slot_8'
+    processing named selection 'wall_slot_9'
+    processing named selection 'wall_slot_10'
+    processing named selection 'wall_slot_11'
+    processing named selection 'wall_slot_12'
+    processing data ...
+    loading size function background grid from file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664\\\\OptionA_3D_CaseD_HybridVG_Domain.sf' ...
+    reading size function background grid file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664\\\\OptionA_3D_CaseD_HybridVG_Domain.sf' ...
+     Read 252761 vertices
+    initializing size function background grid done in 0.165 [s]
+    tessellating 54 faces done in 21.533 [s]
+    removing named collections of entities ...
+    removed named collections:  'Color:228.228.228'
+    analyzing feature edges ...
+    detecting feature edges, feature angle = 40 [deg], secondary feature angle = 5 [deg] ...
+        Data information
+            Meshing model
+                Attributes:
+                    'LengthUnit': '[mm]'
+                Entity summary:
+                    Collection: 54
+                    Component : 3
+                    Body      : 2
+                    Shell     : 2
+                    Face      : 54
+                    Loop      : 62
+                    Edge      : 144
+                    Vertex    : 96
+                    Surface   : 54
+                    Curve     : 144
+                Tessellation summary:
+                    Face facets  : 365800
+                    Edge segments: 9388
+                Bounding box:
+                    (-8, -1200, -1200) x (8, 2520, 1200)
+                Assembly component hierarchy:
+                    'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\OptionA_3D_CaseD_HybridVG_Domain.x_t'
+                      'Part 1'
+                      'Part 2'
+                NamedCollections:
+                    'boi_wake_f1'
+                    'boi_wake_f2'
+                    'boi_wake_f3'
+                    'boi_wake_f4'
+                    'boi_wake_5'
+                    'boi_wake_6'
+                    'sym_right'
+                    'sym_left'
+                    'inlet'
+                    'bottom'
+                    'outlet'
+                    'top'
+                    'wall_airfoil'
+                    'wall_airfoil_2'
+                    'wall_vg'
+                    'wall_vg_2'
+                    [... 38 more ...]
+    
+    
+    exporting FLTG data to file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664\\out1796641245.00068423664.tgf' ...
+    writing face-based mesh file 'D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase3_PassiveControl\\meshes\\_fltmp_1fk2vy09\\FM_LAPTOP-8Q569I9J_23664\\out1796641245.00068423664.tgf' ...
+    ======== Exported Data ========
+    Entity summary:
+        Object       : 2
+        Object region: 56
+        Zone         : 197
+    
+    running conversion done.
+    running ANSYS TGrid CADToTGridConverter done.
+    ran ANSYS TGrid CADToTGridConverter in 22.734 [s]
+
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664/out1796641245.00068423664.tgf"...
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664/out1796641245.00068423664.tgf"...
+nodes: 192238
+edges: 9388
+faces: 365800
+cells: 0
+appending mesh...
+done.
+
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+Reading "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+ Read 252761 vertices
+removed 44302 faces.
+removed 44293 faces.
+removed 8019 faces.
+removed 2564 faces.
+removed 7766 faces.
+Warning: Deleting empty objects (object2)
+
+removed 2738 faces.
+0 faces marked.
+
+    computing regions...done
+Deleting import_curvature_0
+Deleting import_proximity_0
+    processing size functions/scoped sizing to create Size Field...
+
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+Done.
+
+
+remeshing...
+
+
+------------------------- --------------------- -------------------- ---------------- ----------
+                     name skewed-cells (> 0.80)    averaged-skewness maximum-skewness face count
+------------------------- --------------------- -------------------- ---------------- ----------
+
+                 region55                     0           0.02828568       0.56476785     234792
+------------------------- --------------------- -------------------- ---------------- ----------
+                     name skewed-cells (> 0.80)    averaged-skewness maximum-skewness face count
+------------------------- --------------------- -------------------- ---------------- ----------
+
+                 object55                     0           0.02828568       0.56476785     234792
+
+---------------- After Surface mesh, the model consists of 1 fluid/solid regions and 0 voids.
+
+---------------- Surface Meshing of OptionA_3D_CaseD_HybridVG_Domain complete in  0.74 minutes, with a maximum skewness of  0.56. 
+
+[Mesh OptA-3D] Describe Geometry & Update Boundaries...
+
+---------------- Velocity-inlet zone type was automatically assigned to zones containing the string '*inlet*'.
+
+---------------- Pressure-outlet zone type was automatically assigned to zones containing the string '*outlet*'.
+
+---------------- Describe Geometry task complete in  0.01 minutes.
+
+---------------- Boundary Conditions Updated
+[Mesh OptA-3D] Add Boundary Layers...
+
+---------------- Regions Updated
+
+Created Scoped Prism: bl_airfoil
+
+---------------- Inflation control added to object55
+  Added bl_airfoil (20 layers, 0.01 mm)
+
+Created Scoped Prism: bl_vg_slot
+
+---------------- Inflation control added to object55
+  Added bl_vg_slot (6 layers, 0.01 mm)
+[Mesh OptA-3D] Generate Volume Mesh (poly-hexcore)...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\TaskObject11.msh.h5" ...
+writing 3 node zones
+writing 286 edge zones 
+writing 102 face zones 
+writing node curvature data
+done.    processing size functions/scoped sizing to create Size Field...
+
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+Writing "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\_fltmp_1fk2vy09\FM_LAPTOP-8Q569I9J_23664\OptionA_3D_CaseD_HybridVG_Domain.sf"...
+Done.
+
+
+    updating regions...
+    done.
+checking object "object55"...
+    skipping validating regions of mesh object "object55"...done.
+auto meshing object object55...
+
+validating scoped-prisms for object "object55"...done.
+processing scoped prisms...
+    starting orientation...
+done.
+    setting prism growth...done.
+done.
+Identifying Topology...
+
+The octree hexcore cells will be refined using the computed Size Field.
+Generating Prisms...
+
+Generating initial mesh...
+
+Refining mesh...
+
+Create polyhedra ...
+
+delete virtual and dead zones.
+
+Merging zones...
+
+Cleaning up dead entities...
+
+
+Merging Domains...
+done.
+
+                     name       id cells (quality < 0.05)  minimum quality cell count
+------------------------- -------- ---------------------- ---------------- ----------
+                 region55     3114                      0       0.14159537     675979
+
+                     name       id cells (quality < 0.05)  minimum quality cell count
+------------------------- -------- ---------------------- ---------------- ----------
+          Overall Summary     none                      0       0.14159537     675979
+
+Total Number of Cell Zones : 1
+
+[Quality Measure : Orthogonal Quality]
+
+---------------- Volume mesh creation completed in :  1.05 minutes
+
+---------------- 675979 cells were created in :  1.06 minutes
+
+---------------- The mesh has a minimum Orthogonal Quality of:  0.14 
+
+---------------- The volume meshing of object55 is complete.
+
+number of interior nodes = 1847098
+number of interior faces = 3106046
+number of interior cells = 675979
+number of boundary nodes = 267452
+number of boundary edges = 9388
+number of boundary faces = 143536
+Writing "output_mesh.msh.h5" ...
+writing 3 node zones
+writing 143 edge zones 
+writing 49 face zones 
+writing 1 cell zones 
+writing boundary layer flags
+writing node curvature data
+done.Copying the required intermediate mesh files into output_mesh_workflow_files
+Done.
+[Mesh Ready] optiona-3d -> D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\CaseD_3D_Fine.msh.h5 (84888655 bytes)

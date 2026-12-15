@@ -1,0 +1,2096 @@
+﻿python.exe : D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\pyfluent_warnings.py:63: 
+FluentDevVersionWarning: ⚠️ Warning: You are using PyFluent with an unreleased or development version of Fluent.
+At D:\MANSOOR ALAM\Vortex_Generator_NACA4412 
+final\CFD_Runs\Phase3_PassiveControl\scripts\run_p3_step5_trans_urans.ps1:16 char:5
++     & $py -u $drv @ArgsList 2>&1 | Out-File "$ldir\$LogName" -Encodin ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (D:\ANSYS\ANSYS ...sion of Fluent.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+Compatibility is not guaranteed, and unexpected behavior may occur. Please use a released version of Fluent that is 
+officially supported by this version of PyFluent.
+  warnings.warn(
+Fast-loading "D:\ANSYS\ANSYS Inc\ANSYS Student\v261\fluent\fluent26.1.0\\addons\afd\lib\hdfio.bin"
+Done.
+
+Reading from LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\meshes\CaseC_3D_Medium.msh.h5" in NODE0 mode ...
+  Reading mesh ...
+      451184 cells,     1 cell zone  ...
+         451184 mixed cells,  zone id: 2569
+     2271690 faces,    37 face zones ...
+          10889 polygonal wall faces,  zone id: 273
+            409 polygonal wall faces,  zone id: 277
+            417 polygonal wall faces,  zone id: 292
+            407 polygonal wall faces,  zone id: 291
+            422 polygonal wall faces,  zone id: 278
+             91 polygonal wall faces,  zone id: 290
+            631 polygonal wall faces,  zone id: 274
+             90 polygonal wall faces,  zone id: 276
+             37 polygonal wall faces,  zone id: 287
+             37 polygonal wall faces,  zone id: 294
+             32 polygonal wall faces,  zone id: 288
+             45 polygonal wall faces,  zone id: 281
+             43 polygonal wall faces,  zone id: 285
+             44 polygonal wall faces,  zone id: 283
+             43 polygonal wall faces,  zone id: 298
+             45 polygonal wall faces,  zone id: 300
+             31 polygonal wall faces,  zone id: 293
+             26 polygonal wall faces,  zone id: 275
+             26 polygonal wall faces,  zone id: 289
+             34 polygonal wall faces,  zone id: 295
+             42 polygonal wall faces,  zone id: 296
+             33 polygonal wall faces,  zone id: 297
+             33 polygonal wall faces,  zone id: 286
+             26 polygonal wall faces,  zone id: 280
+             27 polygonal wall faces,  zone id: 301
+             33 polygonal wall faces,  zone id: 284
+             33 polygonal wall faces,  zone id: 282
+             29 polygonal wall faces,  zone id: 302
+             28 polygonal wall faces,  zone id: 279
+             33 polygonal wall faces,  zone id: 299
+           4499 polygonal pressure-outlet faces,  zone id: 272
+           2900 polygonal pressure-outlet faces,  zone id: 271
+           4515 polygonal velocity-inlet faces,  zone id: 270
+           2903 polygonal velocity-inlet faces,  zone id: 269
+          43808 polygonal symmetry faces,  zone id: 268
+          43875 polygonal symmetry faces,  zone id: 267
+        2155074 mixed interior faces,  zone id: 2571
+     1548650 nodes,     3 node zones ...
+
+Building...
+     mesh
+  Reading boundary layer flags ...
+  Done.
+
+     materials,
+     interface,
+     domains,
+     zones,
+	Skipping thread 154 of domain 1 (not referenced by grid).
+	Skipping thread 155 of domain 1 (not referenced by grid).
+	Skipping thread 156 of domain 1 (not referenced by grid).
+	Skipping thread 157 of domain 1 (not referenced by grid).
+	Skipping thread 158 of domain 1 (not referenced by grid).
+	Skipping thread 159 of domain 1 (not referenced by grid).
+	Skipping thread 160 of domain 1 (not referenced by grid).
+	Skipping thread 161 of domain 1 (not referenced by grid).
+	Skipping thread 162 of domain 1 (not referenced by grid).
+	Skipping thread 163 of domain 1 (not referenced by grid).
+	Skipping thread 164 of domain 1 (not referenced by grid).
+	Skipping thread 165 of domain 1 (not referenced by grid).
+	Skipping thread 166 of domain 1 (not referenced by grid).
+	Skipping thread 167 of domain 1 (not referenced by grid).
+	Skipping thread 168 of domain 1 (not referenced by grid).
+	Skipping thread 169 of domain 1 (not referenced by grid).
+	Skipping thread 170 of domain 1 (not referenced by grid).
+	Skipping thread 171 of domain 1 (not referenced by grid).
+	Skipping thread 172 of domain 1 (not referenced by grid).
+	Skipping thread 173 of domain 1 (not referenced by grid).
+	Skipping thread 174 of domain 1 (not referenced by grid).
+	Skipping thread 175 of domain 1 (not referenced by grid).
+	Skipping thread 176 of domain 1 (not referenced by grid).
+	Skipping thread 177 of domain 1 (not referenced by grid).
+	Skipping thread 178 of domain 1 (not referenced by grid).
+	Skipping thread 179 of domain 1 (not referenced by grid).
+	Skipping thread 180 of domain 1 (not referenced by grid).
+	Skipping thread 181 of domain 1 (not referenced by grid).
+	Skipping thread 182 of domain 1 (not referenced by grid).
+	Skipping thread 183 of domain 1 (not referenced by grid).
+	Skipping thread 184 of domain 1 (not referenced by grid).
+	Skipping thread 185 of domain 1 (not referenced by grid).
+	Skipping thread 186 of domain 1 (not referenced by grid).
+	Skipping thread 187 of domain 1 (not referenced by grid).
+	Skipping thread 188 of domain 1 (not referenced by grid).
+	Skipping thread 189 of domain 1 (not referenced by grid).
+	Skipping thread 190 of domain 1 (not referenced by grid).
+	Skipping thread 191 of domain 1 (not referenced by grid).
+	Skipping thread 192 of domain 1 (not referenced by grid).
+	Skipping thread 193 of domain 1 (not referenced by grid).
+	Skipping thread 194 of domain 1 (not referenced by grid).
+	Skipping thread 195 of domain 1 (not referenced by grid).
+	Skipping thread 196 of domain 1 (not referenced by grid).
+	Skipping thread 197 of domain 1 (not referenced by grid).
+	Skipping thread 198 of domain 1 (not referenced by grid).
+	Skipping thread 199 of domain 1 (not referenced by grid).
+	Skipping thread 200 of domain 1 (not referenced by grid).
+	Skipping thread 201 of domain 1 (not referenced by grid).
+	Skipping thread 202 of domain 1 (not referenced by grid).
+	Skipping thread 203 of domain 1 (not referenced by grid).
+	Skipping thread 204 of domain 1 (not referenced by grid).
+	Skipping thread 205 of domain 1 (not referenced by grid).
+	Skipping thread 206 of domain 1 (not referenced by grid).
+	Skipping thread 207 of domain 1 (not referenced by grid).
+	Skipping thread 208 of domain 1 (not referenced by grid).
+	Skipping thread 209 of domain 1 (not referenced by grid).
+	Skipping thread 210 of domain 1 (not referenced by grid).
+	Skipping thread 211 of domain 1 (not referenced by grid).
+	Skipping thread 212 of domain 1 (not referenced by grid).
+	Skipping thread 213 of domain 1 (not referenced by grid).
+	Skipping thread 214 of domain 1 (not referenced by grid).
+	Skipping thread 215 of domain 1 (not referenced by grid).
+	Skipping thread 216 of domain 1 (not referenced by grid).
+	Skipping thread 217 of domain 1 (not referenced by grid).
+	Skipping thread 218 of domain 1 (not referenced by grid).
+	Skipping thread 219 of domain 1 (not referenced by grid).
+	Skipping thread 220 of domain 1 (not referenced by grid).
+	Skipping thread 221 of domain 1 (not referenced by grid).
+	Skipping thread 222 of domain 1 (not referenced by grid).
+	Skipping thread 223 of domain 1 (not referenced by grid).
+	Skipping thread 224 of domain 1 (not referenced by grid).
+	Skipping thread 225 of domain 1 (not referenced by grid).
+	Skipping thread 226 of domain 1 (not referenced by grid).
+	Skipping thread 227 of domain 1 (not referenced by grid).
+	Skipping thread 228 of domain 1 (not referenced by grid).
+	Skipping thread 229 of domain 1 (not referenced by grid).
+	Skipping thread 230 of domain 1 (not referenced by grid).
+	Skipping thread 231 of domain 1 (not referenced by grid).
+	Skipping thread 232 of domain 1 (not referenced by grid).
+	Skipping thread 233 of domain 1 (not referenced by grid).
+	Skipping thread 234 of domain 1 (not referenced by grid).
+	Skipping thread 235 of domain 1 (not referenced by grid).
+	Skipping thread 236 of domain 1 (not referenced by grid).
+	Skipping thread 237 of domain 1 (not referenced by grid).
+	Skipping thread 238 of domain 1 (not referenced by grid).
+	Skipping thread 239 of domain 1 (not referenced by grid).
+	Skipping thread 240 of domain 1 (not referenced by grid).
+	Skipping thread 241 of domain 1 (not referenced by grid).
+	Skipping thread 242 of domain 1 (not referenced by grid).
+	Skipping thread 243 of domain 1 (not referenced by grid).
+	Skipping thread 244 of domain 1 (not referenced by grid).
+	Skipping thread 245 of domain 1 (not referenced by grid).
+	Skipping thread 246 of domain 1 (not referenced by grid).
+	Skipping thread 247 of domain 1 (not referenced by grid).
+	Skipping thread 248 of domain 1 (not referenced by grid).
+	Skipping thread 249 of domain 1 (not referenced by grid).
+	Skipping thread 250 of domain 1 (not referenced by grid).
+	Skipping thread 251 of domain 1 (not referenced by grid).
+	Skipping thread 252 of domain 1 (not referenced by grid).
+	Skipping thread 253 of domain 1 (not referenced by grid).
+	Skipping thread 254 of domain 1 (not referenced by grid).
+	Skipping thread 255 of domain 1 (not referenced by grid).
+	Skipping thread 256 of domain 1 (not referenced by grid).
+	Skipping thread 257 of domain 1 (not referenced by grid).
+	Skipping thread 258 of domain 1 (not referenced by grid).
+	Skipping thread 259 of domain 1 (not referenced by grid).
+	Skipping thread 260 of domain 1 (not referenced by grid).
+	wall_airfoil
+	wall_vg_3
+	wall_vg_18
+	wall_vg_17
+	wall_vg_4
+	wall_vg_16
+	wall_airfoil_2
+	wall_vg_2
+	wall_vg_13
+	wall_vg_20
+	wall_vg_14
+	wall_vg_7
+	wall_vg_11
+	wall_vg_9
+	wall_vg_24
+	wall_vg_26
+	wall_vg_19
+	wall_vg
+	wall_vg_15
+	wall_vg_21
+	wall_vg_22
+	wall_vg_23
+	wall_vg_12
+	wall_vg_6
+	wall_vg_27
+	wall_vg_10
+	wall_vg_8
+	wall_vg_28
+	wall_vg_5
+	wall_vg_25
+	top
+	outlet
+	bottom
+	inlet
+	sym_left
+	sym_right
+	interior--region55
+	region55
+     parallel,
+Done.
+Mesh is now scaled to meters.
+
+GPU solver defaults are activated for the following unsupported settings (1)
+====================================================
+Area    Settings                         From  To   
+----------------------------------------------------
+solver  warped face gradient correction  on    off  
+
+Preparing GPU solver, please wait ...
+---------------------------------------------------------------------------------------------------------------------------------
+Rank  PID   Core  OS     Host             Device  Name                                Version  Memory(GB)   Bandwidth  Cores     
+---------------------------------------------------------------------------------------------------------------------------------
+0     1148  1/12  win64  LAPTOP-8Q569I9J  0/1     NVIDIA GeForce RTX 4050 Laptop GPU  8.9      5.997/4.941  183.128    20x128    
+---------------------------------------------------------------------------------------------------------------------------------
+Done
+
+Reading from LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_casec\optiona_kw-sst-gpu_U25_A16_CaseC_Med.dat.h5" in NODE0 mode ...
+Warning: reading 4 partition grid onto 1 compute node machine.
+         Combining every 4 partitions.
+  Done.
+
+  Reading results.
+Parallel variables...
+Done.
+[Warm-Init] Loaded data from D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_casec\optiona_kw-sst-gpu_U25_A16_CaseC_Med.dat.h5
+A newer syntax is available to perform the last operation:
+solver.settings.solution.run_calculation.parameters.time_step_size = 0.0001
+
+Execute the following code to suppress future warnings like the above:
+
+>>> import warnings
+>>> warnings.filterwarnings("ignore", category=DeprecatedSettingWarning)
+A newer syntax is available to perform the last operation:
+solver.settings.solution.run_calculation.parameters.max_iter_per_time_step = 10
+A newer syntax is available to perform the last operation:
+solver.settings.solution.run_calculation.parameters.time_step_count = 6
+Upload restart solution data ...
+Apply restart data ... 
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4401  6.9845e-05  1.5366e-05  2.5699e-05  4.7320e-06  4.6525e-05  1.9685e-07  0:00:01    9
+  4402  4.5075e-05  3.7062e-05  5.7509e-05  4.0800e-05  3.9783e-05  2.3466e-07  0:00:01    8
+  4403  3.1387e-05  3.0952e-05  5.9222e-05  4.5539e-05  3.1787e-05  2.3995e-07  0:00:01    7
+  4404  2.2234e-05  2.2291e-05  4.7662e-05  3.2715e-05  2.4796e-05  1.8139e-07  0:00:01    6
+  4405  1.5944e-05  1.7638e-05  4.2645e-05  2.5800e-05  1.9553e-05  1.2506e-07  0:00:01    5
+  4406  1.1548e-05  1.4426e-05  3.5055e-05  1.9295e-05  1.5835e-05  9.9806e-08  0:00:01    4
+  4407  8.6287e-06  1.3091e-05  2.7752e-05  1.5857e-05  1.3147e-05  7.7753e-08  0:00:00    3
+  4408  6.5055e-06  1.1750e-05  2.2487e-05  1.3675e-05  1.1423e-05  7.5952e-08  0:00:00    2
+  4409  5.1530e-06  1.1130e-05  1.8815e-05  1.1381e-05  9.8273e-06  6.8761e-08  0:00:00    1
+  4410  4.2211e-06  1.0391e-05  1.5194e-05  9.9960e-06  8.8235e-06  6.5208e-08  0:00:00    0
+Flow time = 0.0001s, time step = 1
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4411  1.4726e-05  2.7030e-05  5.5363e-05  5.4996e-05  4.6852e-05  7.6112e-08  0:00:01    9
+  4412  1.0700e-05  1.6802e-05  3.4661e-05  2.9399e-05  2.6816e-05  1.0252e-07  0:00:01    8
+  4413  7.7311e-06  1.3913e-05  2.4189e-05  2.1836e-05  1.8092e-05  1.3146e-07  0:00:01    7
+  4414  5.7888e-06  1.2189e-05  2.0791e-05  2.0221e-05  1.4058e-05  1.3707e-07  0:00:01    6
+  4415  4.5466e-06  1.1243e-05  2.0347e-05  1.8117e-05  1.1899e-05  1.2264e-07  0:00:01    5
+  4416  3.8352e-06  1.0556e-05  1.9427e-05  1.5535e-05  1.0480e-05  9.8391e-08  0:00:01    4
+  4417  3.3772e-06  1.0304e-05  1.7628e-05  1.2917e-05  9.1936e-06  7.5973e-08  0:00:00    3
+  4418  3.1503e-06  1.0030e-05  1.5395e-05  1.0919e-05  8.1392e-06  5.9232e-08  0:00:00    2
+  4419  2.9978e-06  9.9304e-06  1.3206e-05  9.4476e-06  7.2299e-06  5.0912e-08  0:00:00    1
+  4420  2.9223e-06  9.8331e-06  1.1399e-05  8.2344e-06  6.6844e-06  5.2363e-08  0:00:00    0
+Flow time = 0.0002s, time step = 2
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4421  4.3261e-06  1.5345e-05  3.1965e-05  1.8286e-05  3.4003e-05  6.6358e-08  0:00:01    9
+  4422  3.7300e-06  1.2836e-05  2.3673e-05  1.4253e-05  2.0004e-05  5.3060e-08  0:00:01    8
+  4423  3.3197e-06  1.1647e-05  1.8991e-05  1.1506e-05  1.4477e-05  4.9071e-08  0:00:01    7
+  4424  3.1186e-06  1.0931e-05  1.6072e-05  9.4620e-06  1.1450e-05  4.3758e-08  0:00:01    6
+  4425  2.9565e-06  1.0495e-05  1.3221e-05  8.0514e-06  9.6218e-06  3.6734e-08  0:00:01    5
+  4426  2.8909e-06  1.0231e-05  1.1229e-05  6.9063e-06  8.2806e-06  3.8505e-08  0:00:01    4
+  4427  2.8718e-06  1.0069e-05  9.4697e-06  5.9091e-06  7.0949e-06  3.9309e-08  0:00:00    3
+  4428  2.8275e-06  1.0003e-05  7.9872e-06  5.0521e-06  6.1612e-06  3.9058e-08  0:00:00    2
+  4429  2.8178e-06  9.8445e-06  6.7575e-06  4.2965e-06  5.2711e-06  3.8370e-08  0:00:00    1
+! 4429 solution is converged
+Flow time = 0.0003s, time step = 3
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4430  3.0833e-06  1.4191e-05  2.9852e-05  1.3215e-05  3.0088e-05  4.7341e-08  0:00:01    9
+  4431  2.9429e-06  1.2450e-05  2.2257e-05  9.4504e-06  1.8724e-05  4.2944e-08  0:00:01    8
+  4432  2.8681e-06  1.1300e-05  1.7478e-05  7.1533e-06  1.3321e-05  3.7063e-08  0:00:01    7
+  4433  2.8351e-06  1.0748e-05  1.3787e-05  5.6288e-06  9.9591e-06  3.9561e-08  0:00:01    6
+  4434  2.8007e-06  1.0372e-05  1.0941e-05  4.6797e-06  7.6393e-06  3.9201e-08  0:00:01    5
+  4435  2.7878e-06  1.0105e-05  8.7239e-06  4.0801e-06  5.9866e-06  3.9057e-08  0:00:01    4
+  4436  2.7681e-06  9.9349e-06  7.0395e-06  3.5504e-06  4.7877e-06  3.7702e-08  0:00:00    3
+! 4436 solution is converged
+Flow time = 0.0004s, time step = 4
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4437  2.8601e-06  1.3793e-05  2.9430e-05  1.0571e-05  2.8807e-05  4.7063e-08  0:00:01    9
+  4438  2.8399e-06  1.2248e-05  2.1394e-05  7.1349e-06  1.7706e-05  5.2440e-08  0:00:01    8
+  4439  2.7738e-06  1.1240e-05  1.6137e-05  5.2358e-06  1.1902e-05  4.6155e-08  0:00:01    7
+  4440  2.7544e-06  1.0590e-05  1.2343e-05  4.1325e-06  8.3228e-06  3.6754e-08  0:00:01    6
+  4441  2.7293e-06  1.0223e-05  9.4575e-06  3.5670e-06  6.0597e-06  3.3112e-08  0:00:01    5
+  4442  2.7308e-06  1.0020e-05  7.4294e-06  3.1221e-06  4.6800e-06  3.3892e-08  0:00:01    4
+  4443  2.7484e-06  9.8859e-06  5.9508e-06  2.6850e-06  3.7530e-06  3.3328e-08  0:00:00    3
+! 4443 solution is converged
+Flow time = 0.0005s, time step = 5
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4444  2.7874e-06  1.3645e-05  2.9137e-05  9.1589e-06  2.8674e-05  4.3084e-08  0:00:01    9
+  4445  2.7378e-06  1.2097e-05  2.0662e-05  6.2110e-06  1.7342e-05  4.8772e-08  0:00:01    8
+  4446  2.7309e-06  1.1015e-05  1.5180e-05  4.5469e-06  1.1367e-05  3.3220e-08  0:00:01    7
+  4447  2.6930e-06  1.0501e-05  1.1401e-05  3.5164e-06  7.8348e-06  2.8647e-08  0:00:01    6
+  4448  2.7089e-06  1.0141e-05  8.7286e-06  2.8440e-06  5.7454e-06  2.9906e-08  0:00:01    5
+  4449  2.7263e-06  9.9731e-06  6.8168e-06  2.3570e-06  4.3936e-06  2.9872e-08  0:00:01    4
+! 4449 solution is converged
+Flow time = 0.0006s, time step = 6
+Done
+  4449  2.7263e-06  9.9731e-06  6.8168e-06  2.3570e-06  4.3936e-06  2.9872e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4450  2.7506e-06  1.3493e-05  2.9089e-05  8.3354e-06  2.9547e-05  3.1652e-08  0:00:02    9
+  4451  2.7503e-06  1.1985e-05  2.0407e-05  5.5951e-06  1.7570e-05  3.1126e-08  0:00:02    8
+  4452  2.7424e-06  1.1109e-05  1.4840e-05  4.0170e-06  1.1319e-05  3.0752e-08  0:00:01    7
+  4453  2.7372e-06  1.0537e-05  1.1064e-05  3.0221e-06  7.6814e-06  3.0426e-08  0:00:01    6
+  4454  2.7321e-06  1.0174e-05  8.4405e-06  2.3564e-06  5.6417e-06  3.0729e-08  0:00:01    5
+  4455  2.7300e-06  9.9518e-06  6.5987e-06  1.8829e-06  4.4020e-06  3.0768e-08  0:00:01    4
+! 4455 solution is converged
+Flow time = 0.0007s, time step = 7
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4456  2.7475e-06  1.3282e-05  2.9119e-05  7.6846e-06  3.0247e-05  3.1803e-08  0:00:01    9
+  4457  2.7456e-06  1.1837e-05  2.0282e-05  5.0061e-06  1.7616e-05  3.0974e-08  0:00:01    8
+  4458  2.7421e-06  1.0973e-05  1.4668e-05  3.4912e-06  1.1069e-05  3.0778e-08  0:00:01    7
+  4459  2.7365e-06  1.0452e-05  1.0906e-05  2.5701e-06  7.3451e-06  3.0456e-08  0:00:01    6
+  4460  2.7311e-06  1.0105e-05  8.3103e-06  1.9827e-06  5.3009e-06  3.0984e-08  0:00:01    5
+  4461  2.7303e-06  9.9083e-06  6.4996e-06  1.5854e-06  4.0735e-06  3.1046e-08  0:00:01    4
+! 4461 solution is converged
+Flow time = 0.0008s, time step = 8
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4462  2.7410e-06  1.3101e-05  2.9199e-05  7.1328e-06  3.0344e-05  3.1646e-08  0:00:01    9
+  4463  2.7401e-06  1.1690e-05  2.0230e-05  4.5539e-06  1.7294e-05  3.0403e-08  0:00:01    8
+  4464  2.7360e-06  1.0857e-05  1.4572e-05  3.1567e-06  1.0689e-05  3.0326e-08  0:00:01    7
+  4465  2.7306e-06  1.0372e-05  1.0813e-05  2.3338e-06  7.0893e-06  2.9922e-08  0:00:01    6
+  4466  2.7257e-06  1.0043e-05  8.2315e-06  1.8153e-06  5.1987e-06  2.2141e-08  0:00:01    5
+  4467  2.6903e-06  9.8344e-06  6.4245e-06  1.4629e-06  4.0659e-06  2.1973e-08  0:00:01    4
+! 4467 solution is converged
+Flow time = 0.0009s, time step = 9
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4468  2.7183e-06  1.2861e-05  2.9293e-05  6.7343e-06  3.0273e-05  3.1063e-08  0:00:01    9
+  4469  2.7216e-06  1.1514e-05  2.0206e-05  4.2987e-06  1.7003e-05  2.8800e-08  0:00:01    8
+  4470  2.7225e-06  1.0742e-05  1.4511e-05  3.0094e-06  1.0445e-05  2.9432e-08  0:00:01    7
+  4471  2.7229e-06  1.0285e-05  1.0749e-05  2.2512e-06  6.9829e-06  2.9049e-08  0:00:01    6
+  4472  2.7180e-06  9.9917e-06  8.1782e-06  1.7637e-06  5.2012e-06  2.9582e-08  0:00:01    5
+! 4472 solution is converged
+Flow time = 0.001s, time step = 10
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4473  2.7256e-06  1.2683e-05  2.9385e-05  6.4560e-06  3.0236e-05  2.9823e-08  0:00:01    9
+  4474  2.7243e-06  1.1439e-05  2.0207e-05  4.1658e-06  1.6862e-05  2.9805e-08  0:00:01    8
+  4475  2.7465e-06  1.0699e-05  1.4484e-05  2.9521e-06  1.0360e-05  2.8989e-08  0:00:01    7
+  4476  2.7274e-06  1.0292e-05  1.0717e-05  2.2274e-06  6.9915e-06  2.9529e-08  0:00:01    6
+  4477  2.7333e-06  9.9839e-06  8.1542e-06  1.7489e-06  5.2344e-06  2.9197e-08  0:00:01    5
+! 4477 solution is converged
+Flow time = 0.0011s, time step = 11
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4478  2.7284e-06  1.2578e-05  2.9462e-05  6.2786e-06  3.0328e-05  3.0194e-08  0:00:01    9
+  4479  2.7132e-06  1.1356e-05  2.0209e-05  4.0810e-06  1.6831e-05  2.9237e-08  0:00:01    8
+  4480  2.7239e-06  1.0568e-05  1.4456e-05  2.9078e-06  1.0354e-05  2.9296e-08  0:00:01    7
+  4481  2.7106e-06  1.0181e-05  1.0689e-05  2.1984e-06  6.9956e-06  2.8867e-08  0:00:01    6
+  4482  2.7153e-06  9.8754e-06  8.1209e-06  1.7283e-06  5.2751e-06  2.9467e-08  0:00:01    5
+! 4482 solution is converged
+Flow time = 0.0012s, time step = 12
+Done
+  4482  2.7153e-06  9.8754e-06  8.1209e-06  1.7283e-06  5.2751e-06  2.9467e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4483  2.7160e-06  1.2424e-05  2.9531e-05  6.1475e-06  3.0462e-05  2.9571e-08  0:00:02    9
+  4484  2.7179e-06  1.1237e-05  2.0204e-05  4.0108e-06  1.6844e-05  2.9703e-08  0:00:02    8
+  4485  2.7380e-06  1.0553e-05  1.4435e-05  2.8653e-06  1.0338e-05  2.8778e-08  0:00:02    7
+  4486  2.7218e-06  1.0178e-05  1.0659e-05  2.1683e-06  7.0016e-06  2.9369e-08  0:00:01    6
+  4487  2.7272e-06  9.8969e-06  8.1028e-06  1.7051e-06  5.2725e-06  2.8972e-08  0:00:01    5
+! 4487 solution is converged
+Flow time = 0.0013s, time step = 13
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4488  2.7223e-06  1.2344e-05  2.9581e-05  6.0500e-06  3.0594e-05  3.0083e-08  0:00:01    9
+  4489  2.7054e-06  1.1179e-05  2.0195e-05  3.9574e-06  1.6841e-05  2.9198e-08  0:00:01    8
+  4490  2.7177e-06  1.0438e-05  1.4398e-05  2.8316e-06  1.0317e-05  2.9227e-08  0:00:01    7
+  4491  2.7038e-06  1.0079e-05  1.0628e-05  2.1441e-06  7.1418e-06  2.1157e-08  0:00:01    6
+  4492  2.6933e-06  9.7871e-06  8.0543e-06  1.6783e-06  5.3610e-06  2.1726e-08  0:00:01    5
+! 4492 solution is converged
+Flow time = 0.0014s, time step = 14
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4493  2.6999e-06  1.2192e-05  2.9607e-05  5.9831e-06  3.0719e-05  2.9581e-08  0:00:01    9
+  4494  2.7029e-06  1.1052e-05  2.0164e-05  3.9234e-06  1.6841e-05  2.8739e-08  0:00:01    8
+  4495  2.7303e-06  1.0427e-05  1.4361e-05  2.8099e-06  1.0285e-05  2.8365e-08  0:00:01    7
+  4496  2.7133e-06  1.0099e-05  1.0589e-05  2.1253e-06  7.1277e-06  2.1476e-08  0:00:01    6
+  4497  2.6875e-06  9.7974e-06  8.0292e-06  1.6618e-06  5.3418e-06  2.1155e-08  0:00:01    5
+! 4497 solution is converged
+Flow time = 0.0015s, time step = 15
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4498  2.7011e-06  1.2098e-05  2.9607e-05  5.9348e-06  3.0842e-05  2.9702e-08  0:00:01    9
+  4499  2.6875e-06  1.0998e-05  2.0124e-05  3.8999e-06  1.6831e-05  2.8003e-08  0:00:01    8
+  4500  2.7052e-06  1.0329e-05  1.4308e-05  2.7919e-06  1.0253e-05  2.8497e-08  0:00:01    7
+  4501  2.6973e-06  9.9899e-06  1.0544e-05  2.1102e-06  7.0827e-06  2.8160e-08  0:00:01    6
+  4502  2.7043e-06  9.7568e-06  8.0019e-06  1.6529e-06  5.3186e-06  2.1274e-08  0:00:01    5
+! 4502 solution is converged
+Flow time = 0.0016s, time step = 16
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4503  2.6692e-06  1.2027e-05  2.9582e-05  5.8918e-06  3.0952e-05  2.1896e-08  0:00:01    9
+  4504  2.6921e-06  1.0894e-05  2.0061e-05  3.8796e-06  1.6810e-05  2.9567e-08  0:00:01    8
+  4505  2.7167e-06  1.0304e-05  1.4254e-05  2.7791e-06  1.0204e-05  2.7563e-08  0:00:01    7
+  4506  2.7076e-06  1.0025e-05  1.0499e-05  2.0960e-06  7.0293e-06  2.8439e-08  0:00:01    6
+  4507  2.7169e-06  9.7681e-06  7.9695e-06  1.6410e-06  5.2530e-06  2.8306e-08  0:00:01    5
+! 4507 solution is converged
+Flow time = 0.0017s, time step = 17
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4508  2.7131e-06  1.2033e-05  2.9537e-05  5.8773e-06  3.1029e-05  2.9179e-08  0:00:01    9
+  4509  2.6940e-06  1.0934e-05  1.9997e-05  3.8634e-06  1.6755e-05  2.8701e-08  0:00:01    8
+  4510  2.7097e-06  1.0270e-05  1.4186e-05  2.7609e-06  1.0120e-05  2.8587e-08  0:00:01    7
+  4511  2.6956e-06  9.9444e-06  1.0444e-05  2.0828e-06  6.9406e-06  2.8361e-08  0:00:01    6
+  4512  2.7056e-06  9.7108e-06  7.9266e-06  1.6267e-06  5.1693e-06  2.2738e-08  0:00:01    5
+! 4512 solution is converged
+Flow time = 0.0018s, time step = 18
+Done
+  4512  2.7056e-06  9.7108e-06  7.9266e-06  1.6267e-06  5.1693e-06  2.2738e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4513  2.6721e-06  1.1899e-05  2.9453e-05  5.8495e-06  3.1055e-05  2.3679e-08  0:00:02    9
+  4514  2.6949e-06  1.0808e-05  1.9901e-05  3.8453e-06  1.6665e-05  2.9432e-08  0:00:02    8
+  4515  2.7180e-06  1.0250e-05  1.4109e-05  2.7485e-06  1.0008e-05  2.7913e-08  0:00:02    7
+  4516  2.7087e-06  9.9828e-06  1.0386e-05  2.0680e-06  6.8286e-06  2.8497e-08  0:00:01    6
+  4517  2.7159e-06  9.7337e-06  7.8848e-06  1.6169e-06  5.0588e-06  2.2416e-08  0:00:01    5
+! 4517 solution is converged
+Flow time = 0.0019s, time step = 19
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4518  2.6986e-06  1.1903e-05  2.9349e-05  5.8310e-06  3.1033e-05  2.3884e-08  0:00:01    9
+  4519  2.6876e-06  1.0830e-05  1.9798e-05  3.8303e-06  1.6546e-05  2.9210e-08  0:00:01    8
+  4520  2.7029e-06  1.0197e-05  1.4020e-05  2.7311e-06  9.8743e-06  2.8056e-08  0:00:01    7
+  4521  2.6942e-06  9.8957e-06  1.0314e-05  2.0556e-06  6.6970e-06  2.8224e-08  0:00:01    6
+  4522  2.7021e-06  9.6845e-06  7.8320e-06  1.6025e-06  4.9354e-06  2.2603e-08  0:00:01    5
+! 4522 solution is converged
+Flow time = 0.002s, time step = 20
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4523  2.6706e-06  1.1799e-05  2.9219e-05  5.8102e-06  3.0964e-05  2.3610e-08  0:00:01    9
+  4524  2.6917e-06  1.0741e-05  1.9675e-05  3.8112e-06  1.6398e-05  2.9211e-08  0:00:01    8
+  4525  2.7158e-06  1.0195e-05  1.3922e-05  2.7170e-06  9.7190e-06  2.7866e-08  0:00:01    7
+  4526  2.7065e-06  9.9461e-06  1.0242e-05  2.0401e-06  6.5557e-06  2.2505e-08  0:00:01    6
+  4527  2.6872e-06  9.6701e-06  7.7682e-06  1.5885e-06  4.7933e-06  2.2737e-08  0:00:01    5
+! 4527 solution is converged
+Flow time = 0.0021s, time step = 21
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4528  2.7009e-06  1.1781e-05  2.9070e-05  5.7920e-06  3.0850e-05  2.9046e-08  0:00:01    9
+  4529  2.6820e-06  1.0761e-05  1.9542e-05  3.7945e-06  1.6224e-05  2.7967e-08  0:00:01    8
+  4530  2.7014e-06  1.0155e-05  1.3812e-05  2.6971e-06  9.5494e-06  2.8212e-08  0:00:01    7
+  4531  2.6918e-06  9.8563e-06  1.0154e-05  2.0261e-06  6.3982e-06  2.2233e-08  0:00:01    6
+  4532  2.6874e-06  9.6376e-06  7.7034e-06  1.5728e-06  4.6534e-06  2.2863e-08  0:00:01    5
+! 4532 solution is converged
+Flow time = 0.0022s, time step = 22
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4533  2.6922e-06  1.1731e-05  2.8897e-05  5.7631e-06  3.0697e-05  2.8865e-08  0:00:01    9
+  4534  2.6936e-06  1.0734e-05  1.9392e-05  3.7706e-06  1.6028e-05  2.7985e-08  0:00:01    8
+  4535  2.7197e-06  1.0173e-05  1.3693e-05  2.6799e-06  9.3637e-06  2.8111e-08  0:00:01    7
+  4536  2.7065e-06  9.9237e-06  1.0067e-05  2.0081e-06  6.2376e-06  2.2412e-08  0:00:01    6
+  4537  2.6872e-06  9.6532e-06  7.6361e-06  1.5617e-06  4.5069e-06  2.2774e-08  0:00:01    5
+! 4537 solution is converged
+Flow time = 0.0023s, time step = 23
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4538  2.7004e-06  1.1708e-05  2.8707e-05  5.7297e-06  3.0507e-05  2.8892e-08  0:00:01    9
+  4539  2.6809e-06  1.0712e-05  1.9230e-05  3.7470e-06  1.5815e-05  2.7823e-08  0:00:01    8
+  4540  2.7003e-06  1.0116e-05  1.3564e-05  2.6569e-06  9.1757e-06  2.8067e-08  0:00:01    7
+  4541  2.6914e-06  9.8297e-06  9.9637e-06  1.9915e-06  6.0705e-06  2.2223e-08  0:00:01    6
+! 4541 solution is converged
+Flow time = 0.0024s, time step = 24
+Done
+  4541  2.6914e-06  9.8297e-06  9.9637e-06  1.9915e-06  6.0705e-06  2.2223e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4542  2.6913e-06  1.1744e-05  2.8489e-05  5.6789e-06  3.0210e-05  2.3463e-08  0:00:02    9
+  4543  2.6941e-06  1.0689e-05  1.9063e-05  3.7203e-06  1.5565e-05  2.8755e-08  0:00:02    8
+  4544  2.6978e-06  1.0131e-05  1.3444e-05  2.6398e-06  8.9813e-06  2.7724e-08  0:00:02    7
+  4545  2.6986e-06  9.8245e-06  9.8728e-06  1.9775e-06  5.9160e-06  2.2259e-08  0:00:01    6
+! 4545 solution is converged
+Flow time = 0.0025s, time step = 25
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4546  2.6908e-06  1.1739e-05  2.8258e-05  5.6444e-06  2.9895e-05  2.3417e-08  0:00:01    9
+  4547  2.6971e-06  1.0680e-05  1.8888e-05  3.6960e-06  1.5311e-05  2.8715e-08  0:00:01    8
+  4548  2.6977e-06  1.0130e-05  1.3315e-05  2.6208e-06  8.7899e-06  2.7705e-08  0:00:01    7
+  4549  2.6999e-06  9.8198e-06  9.7774e-06  1.9615e-06  5.7671e-06  2.2267e-08  0:00:01    6
+! 4549 solution is converged
+Flow time = 0.0026s, time step = 26
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4550  2.6910e-06  1.1725e-05  2.8021e-05  5.6061e-06  2.9573e-05  2.3378e-08  0:00:01    9
+  4551  2.6979e-06  1.0671e-05  1.8708e-05  3.6688e-06  1.5056e-05  2.8683e-08  0:00:01    8
+  4552  2.6979e-06  1.0127e-05  1.3181e-05  2.5993e-06  8.5969e-06  2.7689e-08  0:00:01    7
+  4553  2.7007e-06  9.8168e-06  9.6774e-06  1.9437e-06  5.6194e-06  2.2268e-08  0:00:01    6
+! 4553 solution is converged
+Flow time = 0.0027s, time step = 27
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4554  2.6914e-06  1.1713e-05  2.7781e-05  5.5640e-06  2.9244e-05  2.3336e-08  0:00:01    9
+  4555  2.6988e-06  1.0667e-05  1.8524e-05  3.6390e-06  1.4804e-05  2.8651e-08  0:00:01    8
+  4556  2.6985e-06  1.0125e-05  1.3043e-05  2.5759e-06  8.4111e-06  2.7671e-08  0:00:01    7
+  4557  2.7019e-06  9.8162e-06  9.5741e-06  1.9243e-06  5.4785e-06  2.2266e-08  0:00:01    6
+! 4557 solution is converged
+Flow time = 0.0028s, time step = 28
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4558  2.6920e-06  1.1704e-05  2.7538e-05  5.5176e-06  2.8916e-05  2.3292e-08  0:00:01    9
+  4559  2.7000e-06  1.0665e-05  1.8337e-05  3.6063e-06  1.4557e-05  2.8611e-08  0:00:01    8
+  4560  2.6992e-06  1.0125e-05  1.2902e-05  2.5505e-06  8.2311e-06  2.7640e-08  0:00:01    7
+  4561  2.7033e-06  9.8172e-06  9.4681e-06  1.9035e-06  5.3441e-06  2.2255e-08  0:00:01    6
+! 4561 solution is converged
+Flow time = 0.0029s, time step = 29
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4562  2.6928e-06  1.1698e-05  2.7295e-05  5.4677e-06  2.8595e-05  2.3242e-08  0:00:01    9
+  4563  2.7014e-06  1.0665e-05  1.8149e-05  3.5714e-06  1.4323e-05  2.8566e-08  0:00:01    8
+  4564  2.7000e-06  1.0127e-05  1.2760e-05  2.5237e-06  8.0639e-06  2.7603e-08  0:00:01    7
+  4565  2.7047e-06  9.8197e-06  9.3611e-06  1.8816e-06  5.2201e-06  2.2242e-08  0:00:01    6
+! 4565 solution is converged
+Flow time = 0.003s, time step = 30
+Done
+  4565  2.7047e-06  9.8197e-06  9.3611e-06  1.8816e-06  5.2201e-06  2.2242e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4566  2.6937e-06  1.1694e-05  2.7054e-05  5.4147e-06  2.8289e-05  2.3188e-08  0:00:02    9
+  4567  2.7028e-06  1.0668e-05  1.7963e-05  3.5343e-06  1.4099e-05  2.8516e-08  0:00:02    8
+  4568  2.7010e-06  1.0131e-05  1.2618e-05  2.4954e-06  7.9035e-06  2.7558e-08  0:00:01    7
+  4569  2.7061e-06  9.8235e-06  9.2533e-06  1.8588e-06  5.1017e-06  2.1036e-08  0:00:01    6
+! 4569 solution is converged
+Flow time = 0.0031s, time step = 31
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4570  2.6912e-06  1.1697e-05  2.6815e-05  5.3559e-06  2.7996e-05  2.1708e-08  0:00:01    9
+  4571  2.7010e-06  1.0669e-05  1.7776e-05  3.4957e-06  1.3890e-05  2.8501e-08  0:00:01    8
+  4572  2.6999e-06  1.0126e-05  1.2476e-05  2.4662e-06  7.7564e-06  2.7280e-08  0:00:01    7
+  4573  2.7070e-06  9.8279e-06  9.1456e-06  1.8353e-06  4.9925e-06  2.2112e-08  0:00:01    6
+! 4573 solution is converged
+Flow time = 0.0032s, time step = 32
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4574  2.6950e-06  1.1697e-05  2.6584e-05  5.3002e-06  2.7724e-05  2.3012e-08  0:00:01    9
+  4575  2.7055e-06  1.0681e-05  1.7595e-05  3.4542e-06  1.3694e-05  2.8367e-08  0:00:01    8
+  4576  2.7027e-06  1.0143e-05  1.2337e-05  2.4352e-06  7.6167e-06  2.1831e-08  0:00:01    7
+  4577  2.6840e-06  9.8099e-06  9.0320e-06  1.8057e-06  4.8871e-06  1.9636e-08  0:00:01    6
+! 4577 solution is converged
+Flow time = 0.0033s, time step = 33
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4578  2.6882e-06  1.1655e-05  2.6355e-05  5.2404e-06  2.7469e-05  2.3375e-08  0:00:01    9
+  4579  2.7017e-06  1.0668e-05  1.7417e-05  3.4125e-06  1.3513e-05  2.7832e-08  0:00:01    8
+  4580  2.7009e-06  1.0146e-05  1.2201e-05  2.4037e-06  7.4892e-06  2.1687e-08  0:00:01    7
+  4581  2.6849e-06  9.8103e-06  8.9273e-06  1.7805e-06  4.7946e-06  1.9509e-08  0:00:01    6
+! 4581 solution is converged
+Flow time = 0.0034s, time step = 34
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4582  2.6883e-06  1.1665e-05  2.6141e-05  5.1778e-06  2.7237e-05  2.3256e-08  0:00:01    9
+  4583  2.7028e-06  1.0677e-05  1.7246e-05  3.3688e-06  1.3350e-05  2.7749e-08  0:00:01    8
+  4584  2.7015e-06  1.0155e-05  1.2070e-05  2.3711e-06  7.3762e-06  2.1594e-08  0:00:01    7
+  4585  2.6859e-06  9.8170e-06  8.8265e-06  1.7550e-06  4.7123e-06  1.9444e-08  0:00:01    6
+! 4585 solution is converged
+Flow time = 0.0035s, time step = 35
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4586  2.6891e-06  1.1676e-05  2.5937e-05  5.1135e-06  2.7033e-05  2.3187e-08  0:00:01    9
+  4587  2.7039e-06  1.0689e-05  1.7084e-05  3.3241e-06  1.3207e-05  2.7707e-08  0:00:01    8
+  4588  2.7025e-06  1.0164e-05  1.1945e-05  2.3382e-06  7.2767e-06  2.1538e-08  0:00:01    7
+  4589  2.6869e-06  9.8245e-06  8.7302e-06  1.7293e-06  4.6385e-06  1.9404e-08  0:00:01    6
+! 4589 solution is converged
+Flow time = 0.0036s, time step = 36
+Done
+  4589  2.6869e-06  9.8245e-06  8.7302e-06  1.7293e-06  4.6385e-06  1.9404e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4590  2.6901e-06  1.1688e-05  2.5745e-05  5.0479e-06  2.6856e-05  1.9724e-08  0:00:02    9
+  4591  2.6830e-06  1.0688e-05  1.6932e-05  3.2784e-06  1.3086e-05  2.2451e-08  0:00:02    8
+  4592  2.6956e-06  1.0130e-05  1.1818e-05  2.3040e-06  7.1919e-06  2.1698e-08  0:00:01    7
+  4593  2.6832e-06  9.8090e-06  8.6355e-06  1.7024e-06  4.5760e-06  1.9231e-08  0:00:01    6
+! 4593 solution is converged
+Flow time = 0.0037s, time step = 37
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4594  2.6883e-06  1.1698e-05  2.5567e-05  4.9815e-06  2.6712e-05  1.9585e-08  0:00:01    9
+  4595  2.6835e-06  1.0696e-05  1.6787e-05  3.2321e-06  1.2988e-05  2.2322e-08  0:00:01    8
+  4596  2.6955e-06  1.0143e-05  1.1707e-05  2.2698e-06  7.1252e-06  2.1582e-08  0:00:01    7
+  4597  2.6840e-06  9.8152e-06  8.5489e-06  1.6760e-06  4.5261e-06  1.9141e-08  0:00:01    6
+! 4597 solution is converged
+Flow time = 0.0038s, time step = 38
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4598  2.6888e-06  1.1716e-05  2.5404e-05  4.9147e-06  2.6601e-05  1.9507e-08  0:00:01    9
+  4599  2.6842e-06  1.0711e-05  1.6654e-05  3.1854e-06  1.2915e-05  2.2257e-08  0:00:01    8
+  4600  2.6960e-06  1.0153e-05  1.1603e-05  2.2355e-06  7.0748e-06  2.1515e-08  0:00:01    7
+  4601  2.6846e-06  9.8226e-06  8.4685e-06  1.6498e-06  4.4879e-06  1.9092e-08  0:00:01    6
+! 4601 solution is converged
+Flow time = 0.0039s, time step = 39
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4602  2.6894e-06  1.1734e-05  2.5256e-05  4.8474e-06  2.6525e-05  1.9460e-08  0:00:01    9
+  4603  2.6847e-06  1.0727e-05  1.6533e-05  3.1383e-06  1.2867e-05  2.2218e-08  0:00:01    8
+  4604  2.6966e-06  1.0163e-05  1.1508e-05  2.2011e-06  7.0445e-06  2.1473e-08  0:00:01    7
+  4605  2.6851e-06  9.8298e-06  8.3950e-06  1.6237e-06  4.4636e-06  1.9059e-08  0:00:01    6
+! 4605 solution is converged
+Flow time = 0.004s, time step = 40
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4606  2.6901e-06  1.1755e-05  2.5123e-05  4.7798e-06  2.6484e-05  1.9425e-08  0:00:01    9
+  4607  2.6852e-06  1.0743e-05  1.6423e-05  3.0911e-06  1.2845e-05  2.2187e-08  0:00:01    8
+  4608  2.6972e-06  1.0173e-05  1.1422e-05  2.1668e-06  7.0302e-06  2.1439e-08  0:00:01    7
+  4609  2.6856e-06  9.8368e-06  8.3286e-06  1.5979e-06  4.4507e-06  1.9033e-08  0:00:01    6
+! 4609 solution is converged
+Flow time = 0.0041s, time step = 41
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4610  2.6907e-06  1.1777e-05  2.5007e-05  4.7127e-06  2.6476e-05  1.9397e-08  0:00:01    9
+  4611  2.6857e-06  1.0759e-05  1.6327e-05  3.0442e-06  1.2845e-05  2.2161e-08  0:00:01    8
+  4612  2.6977e-06  1.0184e-05  1.1346e-05  2.1328e-06  7.0319e-06  2.1409e-08  0:00:01    7
+  4613  2.6861e-06  9.8436e-06  8.2698e-06  1.5725e-06  4.4483e-06  1.9011e-08  0:00:01    6
+! 4613 solution is converged
+Flow time = 0.0042s, time step = 42
+Done
+  4613  2.6861e-06  9.8436e-06  8.2698e-06  1.5725e-06  4.4483e-06  1.9011e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4614  2.6912e-06  1.1801e-05  2.4906e-05  4.6464e-06  2.6500e-05  1.9375e-08  0:00:02    9
+  4615  2.6861e-06  1.0776e-05  1.6243e-05  2.9979e-06  1.2870e-05  2.2140e-08  0:00:02    8
+  4616  2.6980e-06  1.0194e-05  1.1279e-05  2.0994e-06  7.0516e-06  2.1385e-08  0:00:02    7
+  4617  2.6864e-06  9.8501e-06  8.2188e-06  1.5476e-06  4.4593e-06  1.8991e-08  0:00:01    6
+! 4617 solution is converged
+Flow time = 0.0043s, time step = 43
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4618  2.6915e-06  1.1825e-05  2.4822e-05  4.5813e-06  2.6559e-05  1.9355e-08  0:00:01    9
+  4619  2.6863e-06  1.0793e-05  1.6172e-05  2.9525e-06  1.2925e-05  2.2122e-08  0:00:01    8
+  4620  2.6983e-06  1.0204e-05  1.1224e-05  2.0669e-06  7.0910e-06  2.1363e-08  0:00:01    7
+  4621  2.6866e-06  9.8563e-06  8.1758e-06  1.5235e-06  4.4823e-06  1.8973e-08  0:00:01    6
+! 4621 solution is converged
+Flow time = 0.0044s, time step = 44
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4622  2.6918e-06  1.1851e-05  2.4753e-05  4.5180e-06  2.6653e-05  1.9341e-08  0:00:01    9
+  4623  2.6865e-06  1.0810e-05  1.6114e-05  2.9085e-06  1.2998e-05  2.2109e-08  0:00:01    8
+  4624  2.6984e-06  1.0214e-05  1.1178e-05  2.0355e-06  7.1405e-06  2.1345e-08  0:00:01    7
+  4625  2.6867e-06  9.8622e-06  8.1410e-06  1.5005e-06  4.5124e-06  1.9236e-08  0:00:01    6
+! 4625 solution is converged
+Flow time = 0.0045s, time step = 45
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4626  2.6886e-06  1.1879e-05  2.4698e-05  4.4551e-06  2.6772e-05  1.9151e-08  0:00:01    9
+  4627  2.6841e-06  1.0824e-05  1.6068e-05  2.8670e-06  1.3088e-05  2.2132e-08  0:00:01    8
+  4628  2.6968e-06  1.0217e-05  1.1144e-05  2.0058e-06  7.2024e-06  2.1177e-08  0:00:01    7
+  4629  2.6867e-06  9.8688e-06  8.1145e-06  1.4787e-06  4.5507e-06  1.9161e-08  0:00:01    6
+! 4629 solution is converged
+Flow time = 0.0046s, time step = 46
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4630  2.6881e-06  1.1908e-05  2.4661e-05  4.3970e-06  2.6915e-05  1.9084e-08  0:00:01    9
+  4631  2.6839e-06  1.0841e-05  1.6037e-05  2.8267e-06  1.3194e-05  2.2082e-08  0:00:01    8
+  4632  2.6964e-06  1.0227e-05  1.1119e-05  1.9775e-06  7.2743e-06  2.1131e-08  0:00:01    7
+  4633  2.6864e-06  9.8744e-06  8.0961e-06  1.4582e-06  4.5956e-06  1.9132e-08  0:00:01    6
+! 4633 solution is converged
+Flow time = 0.0047s, time step = 47
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4634  2.6879e-06  1.1936e-05  2.4638e-05  4.3414e-06  2.7078e-05  1.9053e-08  0:00:01    9
+  4635  2.6838e-06  1.0858e-05  1.6019e-05  2.7888e-06  1.3314e-05  2.2061e-08  0:00:01    8
+  4636  2.6963e-06  1.0237e-05  1.1106e-05  1.9513e-06  7.3553e-06  2.1110e-08  0:00:01    7
+  4637  2.6862e-06  9.8799e-06  8.0860e-06  1.4394e-06  4.6467e-06  1.9114e-08  0:00:01    6
+! 4637 solution is converged
+Flow time = 0.0048s, time step = 48
+Done
+  4637  2.6862e-06  9.8799e-06  8.0860e-06  1.4394e-06  4.6467e-06  1.9114e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4638  2.6878e-06  1.1963e-05  2.4631e-05  4.2891e-06  2.7258e-05  1.9038e-08  0:00:02    9
+  4639  2.6836e-06  1.0875e-05  1.6013e-05  2.7536e-06  1.3447e-05  2.2050e-08  0:00:02    8
+  4640  2.6962e-06  1.0246e-05  1.1103e-05  1.9273e-06  7.4441e-06  2.1100e-08  0:00:01    7
+  4641  2.6860e-06  9.8848e-06  8.0840e-06  1.4224e-06  4.7035e-06  1.9104e-08  0:00:01    6
+! 4641 solution is converged
+Flow time = 0.0049s, time step = 49
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4642  2.6877e-06  1.1990e-05  2.4638e-05  4.2404e-06  2.7456e-05  1.9030e-08  0:00:01    9
+  4643  2.6835e-06  1.0891e-05  1.6021e-05  2.7213e-06  1.3591e-05  2.2045e-08  0:00:01    8
+  4644  2.6960e-06  1.0255e-05  1.1109e-05  1.9056e-06  7.5408e-06  2.0004e-08  0:00:01    7
+  4645  2.6804e-06  9.8907e-06  8.0860e-06  1.4045e-06  4.7637e-06  1.9696e-08  0:00:01    6
+! 4645 solution is converged
+Flow time = 0.005s, time step = 50
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4646  2.6837e-06  1.2005e-05  2.4658e-05  4.1965e-06  2.7668e-05  1.8811e-08  0:00:01    9
+  4647  2.6804e-06  1.0895e-05  1.6039e-05  2.6928e-06  1.3743e-05  2.1878e-08  0:00:01    8
+  4648  2.6940e-06  1.0261e-05  1.1125e-05  1.8865e-06  7.6413e-06  1.9908e-08  0:00:01    7
+  4649  2.6799e-06  9.8929e-06  8.0986e-06  1.3912e-06  4.8274e-06  1.9621e-08  0:00:01    6
+! 4649 solution is converged
+Flow time = 0.0051s, time step = 51
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4650  2.6830e-06  1.2034e-05  2.4692e-05  4.1563e-06  2.7890e-05  1.8766e-08  0:00:01    9
+  4651  2.6800e-06  1.0910e-05  1.6069e-05  2.6674e-06  1.3903e-05  2.1835e-08  0:00:01    8
+  4652  2.6936e-06  1.0270e-05  1.1151e-05  1.8702e-06  7.7454e-06  1.9869e-08  0:00:01    7
+  4653  2.6796e-06  9.8976e-06  8.1190e-06  1.3804e-06  4.8923e-06  1.9586e-08  0:00:01    6
+! 4653 solution is converged
+Flow time = 0.0052s, time step = 52
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4654  2.6827e-06  1.2061e-05  2.4739e-05  4.1207e-06  2.8119e-05  1.8746e-08  0:00:01    9
+  4655  2.6796e-06  1.0925e-05  1.6111e-05  2.6458e-06  1.4062e-05  2.1817e-08  0:00:01    8
+  4656  2.6934e-06  1.0278e-05  1.1185e-05  1.8570e-06  7.8479e-06  1.9851e-08  0:00:01    7
+  4657  2.6792e-06  9.9021e-06  8.1466e-06  1.3720e-06  4.9562e-06  1.9568e-08  0:00:01    6
+! 4657 solution is converged
+Flow time = 0.0053s, time step = 53
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4658  2.6826e-06  1.2086e-05  2.4797e-05  4.0903e-06  2.8351e-05  1.8736e-08  0:00:01    9
+  4659  2.6794e-06  1.0939e-05  1.6162e-05  2.6284e-06  1.4223e-05  2.1811e-08  0:00:01    8
+  4660  2.6932e-06  1.0286e-05  1.1228e-05  1.8469e-06  7.9516e-06  1.9845e-08  0:00:01    7
+  4661  2.6790e-06  9.9063e-06  8.1804e-06  1.3660e-06  5.0213e-06  1.9560e-08  0:00:01    6
+! 4661 solution is converged
+Flow time = 0.0054s, time step = 54
+Done
+  4661  2.6790e-06  9.9063e-06  8.1804e-06  1.3660e-06  5.0213e-06  1.9560e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4662  2.6824e-06  1.2111e-05  2.4867e-05  4.0652e-06  2.8585e-05  1.8735e-08  0:00:02    9
+  4663  2.6791e-06  1.0953e-05  1.6223e-05  2.6151e-06  1.4385e-05  2.1810e-08  0:00:02    8
+  4664  2.6931e-06  1.0293e-05  1.1278e-05  1.8400e-06  8.0556e-06  1.9842e-08  0:00:01    7
+  4665  2.6788e-06  9.9103e-06  8.2201e-06  1.3625e-06  5.0864e-06  1.9551e-08  0:00:01    6
+! 4665 solution is converged
+Flow time = 0.0055s, time step = 55
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4666  2.6823e-06  1.2134e-05  2.4946e-05  4.0456e-06  2.8819e-05  1.8732e-08  0:00:01    9
+  4667  2.6789e-06  1.0965e-05  1.6293e-05  2.6060e-06  1.4542e-05  2.1809e-08  0:00:01    8
+  4668  2.6930e-06  1.0300e-05  1.1338e-05  1.8362e-06  8.4634e-06  1.9823e-08  0:00:01    7
+  4669  2.6786e-06  9.9140e-06  8.2658e-06  1.3613e-06  5.3177e-06  1.9540e-08  0:00:01    6
+! 4669 solution is converged
+Flow time = 0.0056s, time step = 56
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4670  2.6822e-06  1.2156e-05  2.5035e-05  4.0315e-06  2.9057e-05  1.8740e-08  0:00:01    9
+  4671  2.6788e-06  1.0977e-05  1.6371e-05  2.6010e-06  1.4703e-05  2.1814e-08  0:00:01    8
+  4672  2.6929e-06  1.0307e-05  1.1401e-05  1.8354e-06  8.5698e-06  1.9829e-08  0:00:01    7
+  4673  2.6784e-06  9.9175e-06  8.3157e-06  1.3624e-06  5.3842e-06  1.9538e-08  0:00:01    6
+! 4673 solution is converged
+Flow time = 0.0057s, time step = 57
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4674  2.6821e-06  1.2177e-05  2.5132e-05  4.0226e-06  2.9291e-05  1.8745e-08  0:00:01    9
+  4675  2.6786e-06  1.0988e-05  1.6455e-05  2.5998e-06  1.4859e-05  2.1819e-08  0:00:01    8
+  4676  2.6928e-06  1.0313e-05  1.1470e-05  1.8375e-06  8.6728e-06  1.9830e-08  0:00:01    7
+  4677  2.6783e-06  9.9209e-06  8.3693e-06  1.3654e-06  5.4499e-06  1.9535e-08  0:00:01    6
+! 4677 solution is converged
+Flow time = 0.0058s, time step = 58
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4678  2.6820e-06  1.2197e-05  2.5234e-05  4.0188e-06  2.9519e-05  1.8747e-08  0:00:01    9
+  4679  2.6785e-06  1.0999e-05  1.6544e-05  2.6025e-06  1.5015e-05  2.1825e-08  0:00:01    8
+  4680  2.6927e-06  1.0318e-05  1.1543e-05  1.8423e-06  8.7762e-06  1.9833e-08  0:00:01    7
+  4681  2.6782e-06  9.9241e-06  8.4264e-06  1.3706e-06  5.5145e-06  1.9534e-08  0:00:01    6
+! 4681 solution is converged
+Flow time = 0.0059s, time step = 59
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4682  2.6819e-06  1.2216e-05  2.5341e-05  4.0199e-06  2.9746e-05  1.8754e-08  0:00:01    9
+  4683  2.6784e-06  1.1008e-05  1.6638e-05  2.6088e-06  1.5166e-05  2.1830e-08  0:00:01    8
+  4684  2.6926e-06  1.0324e-05  1.1619e-05  1.8497e-06  8.8736e-06  1.9833e-08  0:00:01    7
+  4685  2.6781e-06  9.9271e-06  8.4866e-06  1.3777e-06  5.5746e-06  1.9531e-08  0:00:01    6
+! 4685 solution is converged
+Flow time = 0.006s, time step = 60
+Done
+  4685  2.6781e-06  9.9271e-06  8.4866e-06  1.3777e-06  5.5746e-06  1.9531e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4686  2.6819e-06  1.2233e-05  2.5453e-05  4.0258e-06  2.9964e-05  1.8754e-08  0:00:02    9
+  4687  2.6783e-06  1.1017e-05  1.6736e-05  2.6185e-06  1.5309e-05  2.1833e-08  0:00:02    8
+  4688  2.6926e-06  1.0328e-05  1.1699e-05  1.8596e-06  8.9676e-06  1.9835e-08  0:00:02    7
+  4689  2.6780e-06  9.9297e-06  8.5489e-06  1.3864e-06  5.6340e-06  1.9531e-08  0:00:01    6
+! 4689 solution is converged
+Flow time = 0.0061s, time step = 61
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4690  2.6818e-06  1.2249e-05  2.5566e-05  4.0360e-06  3.0174e-05  1.8759e-08  0:00:01    9
+  4691  2.6783e-06  1.1024e-05  1.6836e-05  2.6313e-06  1.5446e-05  1.8657e-08  0:00:01    8
+  4692  2.6814e-06  1.0322e-05  1.1775e-05  1.8689e-06  9.0578e-06  1.8684e-08  0:00:01    7
+  4693  2.6776e-06  9.9237e-06  8.6074e-06  1.3981e-06  5.6909e-06  1.8908e-08  0:00:01    6
+! 4693 solution is converged
+Flow time = 0.0062s, time step = 62
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4694  2.6793e-06  1.2261e-05  2.5682e-05  4.0502e-06  3.0374e-05  1.8680e-08  0:00:01    9
+  4695  2.6792e-06  1.1033e-05  1.6938e-05  2.6468e-06  1.5579e-05  1.8583e-08  0:00:01    8
+  4696  2.6804e-06  1.0331e-05  1.1858e-05  1.8829e-06  9.1477e-06  1.8606e-08  0:00:01    7
+  4697  2.6776e-06  9.9266e-06  8.6725e-06  1.4095e-06  5.7484e-06  1.8879e-08  0:00:01    6
+! 4697 solution is converged
+Flow time = 0.0063s, time step = 63
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4698  2.6787e-06  1.2275e-05  2.5798e-05  4.0681e-06  3.0570e-05  1.8638e-08  0:00:01    9
+  4699  2.6790e-06  1.1039e-05  1.7041e-05  2.6650e-06  1.5713e-05  1.8561e-08  0:00:01    8
+  4700  2.6800e-06  1.0335e-05  1.1942e-05  1.8986e-06  9.2354e-06  1.8580e-08  0:00:01    7
+  4701  2.6774e-06  9.9287e-06  8.7383e-06  1.4223e-06  5.8039e-06  1.8869e-08  0:00:01    6
+! 4701 solution is converged
+Flow time = 0.0064s, time step = 64
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4702  2.6785e-06  1.2288e-05  2.5913e-05  4.0895e-06  3.0760e-05  1.8629e-08  0:00:02    9
+  4703  2.6790e-06  1.1045e-05  1.7144e-05  2.6855e-06  1.5836e-05  1.8556e-08  0:00:01    8
+  4704  2.6799e-06  1.0339e-05  1.2026e-05  1.9159e-06  9.3154e-06  1.8576e-08  0:00:01    7
+  4705  2.6774e-06  9.9307e-06  8.8043e-06  1.4361e-06  5.8549e-06  1.8867e-08  0:00:01    6
+! 4705 solution is converged
+Flow time = 0.0065s, time step = 65
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4706  2.6784e-06  1.2299e-05  2.6028e-05  4.1139e-06  3.0939e-05  1.8633e-08  0:00:01    9
+  4707  2.6790e-06  1.1049e-05  1.7246e-05  2.7081e-06  1.5950e-05  1.8559e-08  0:00:01    8
+  4708  2.6799e-06  1.0342e-05  1.2110e-05  1.9345e-06  9.3906e-06  1.8578e-08  0:00:01    7
+  4709  2.6774e-06  9.9325e-06  8.8705e-06  1.4510e-06  5.9036e-06  1.8868e-08  0:00:01    6
+! 4709 solution is converged
+Flow time = 0.0066s, time step = 66
+Done
+  4709  2.6774e-06  9.9325e-06  8.8705e-06  1.4510e-06  5.9036e-06  1.8868e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4710  2.6784e-06  1.2309e-05  2.6142e-05  4.1409e-06  3.1109e-05  1.8638e-08  0:00:02    9
+  4711  2.6791e-06  1.1054e-05  1.7348e-05  2.7323e-06  1.6061e-05  1.8563e-08  0:00:02    8
+  4712  2.6799e-06  1.0345e-05  1.2193e-05  1.9542e-06  9.4629e-06  1.8581e-08  0:00:02    7
+  4713  2.6773e-06  9.9342e-06  8.9359e-06  1.4664e-06  5.9497e-06  1.8872e-08  0:00:01    6
+! 4713 solution is converged
+Flow time = 0.0067s, time step = 67
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4714  2.6784e-06  1.2318e-05  2.6253e-05  4.1704e-06  3.1274e-05  1.8646e-08  0:00:01    9
+  4715  2.6791e-06  1.1057e-05  1.7448e-05  2.7581e-06  1.6162e-05  1.8568e-08  0:00:01    8
+  4716  2.6799e-06  1.0347e-05  1.2275e-05  1.9747e-06  9.5286e-06  1.8585e-08  0:00:01    7
+  4717  2.6773e-06  9.9355e-06  9.0003e-06  1.4825e-06  5.9921e-06  1.8874e-08  0:00:01    6
+! 4717 solution is converged
+Flow time = 0.0068s, time step = 68
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4718  2.6784e-06  1.2326e-05  2.6361e-05  4.2017e-06  3.1424e-05  1.8654e-08  0:00:01    9
+  4719  2.6791e-06  1.1060e-05  1.7545e-05  2.7849e-06  1.6259e-05  1.8573e-08  0:00:01    8
+  4720  2.6800e-06  1.0349e-05  1.2355e-05  1.9958e-06  9.5937e-06  1.8588e-08  0:00:01    7
+  4721  2.6773e-06  9.9365e-06  9.0631e-06  1.4988e-06  6.0350e-06  1.8877e-08  0:00:01    6
+! 4721 solution is converged
+Flow time = 0.0069s, time step = 69
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4722  2.6784e-06  1.2332e-05  2.6463e-05  4.2346e-06  3.1567e-05  1.8659e-08  0:00:01    9
+  4723  2.6792e-06  1.1062e-05  1.7639e-05  2.8127e-06  1.6349e-05  1.8579e-08  0:00:01    8
+  4724  2.6800e-06  1.0350e-05  1.2430e-05  2.0174e-06  9.2976e-06  1.8611e-08  0:00:01    7
+  4725  2.6772e-06  9.9371e-06  9.1233e-06  1.5152e-06  5.8713e-06  1.8886e-08  0:00:01    6
+! 4725 solution is converged
+Flow time = 0.007s, time step = 70
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4726  2.6785e-06  1.2337e-05  2.6560e-05  4.2687e-06  3.1687e-05  1.8660e-08  0:00:01    9
+  4727  2.6792e-06  1.1063e-05  1.7729e-05  2.8411e-06  1.6419e-05  1.8587e-08  0:00:01    8
+  4728  2.6800e-06  1.0351e-05  1.2503e-05  2.0392e-06  9.3425e-06  1.8612e-08  0:00:01    7
+  4729  2.6772e-06  9.9375e-06  9.1817e-06  1.5319e-06  5.9008e-06  1.8890e-08  0:00:01    6
+! 4729 solution is converged
+Flow time = 0.0071s, time step = 71
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4730  2.6785e-06  1.2341e-05  2.6651e-05  4.3040e-06  3.1798e-05  1.8664e-08  0:00:01    9
+  4731  2.6792e-06  1.1064e-05  1.7814e-05  2.8702e-06  1.6492e-05  1.8590e-08  0:00:01    8
+  4732  2.6801e-06  1.0351e-05  1.2575e-05  2.0615e-06  9.3902e-06  1.8613e-08  0:00:01    7
+  4733  2.6772e-06  9.9377e-06  9.2382e-06  1.5488e-06  5.9329e-06  1.8892e-08  0:00:01    6
+! 4733 solution is converged
+Flow time = 0.0072s, time step = 72
+Done
+  4733  2.6772e-06  9.9377e-06  9.2382e-06  1.5488e-06  5.9329e-06  1.8892e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4734  2.6785e-06  1.2344e-05  2.6737e-05  4.3405e-06  3.1908e-05  1.8670e-08  0:00:02    9
+  4735  2.6792e-06  1.1064e-05  1.7895e-05  2.8999e-06  1.6559e-05  1.8596e-08  0:00:02    8
+  4736  2.6801e-06  1.0351e-05  1.2643e-05  2.0839e-06  9.4324e-06  1.8616e-08  0:00:01    7
+  4737  2.6771e-06  9.9376e-06  9.2925e-06  1.5657e-06  5.9598e-06  1.8896e-08  0:00:01    6
+! 4737 solution is converged
+Flow time = 0.0073s, time step = 73
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4738  2.6785e-06  1.2346e-05  2.6816e-05  4.3776e-06  3.2011e-05  1.8678e-08  0:00:01    9
+  4739  2.6792e-06  1.1063e-05  1.7971e-05  2.9298e-06  1.6621e-05  1.8604e-08  0:00:01    8
+  4740  2.6801e-06  1.0350e-05  1.2707e-05  2.1063e-06  9.4725e-06  1.8621e-08  0:00:01    7
+  4741  2.6771e-06  9.9372e-06  9.3437e-06  1.5825e-06  5.9883e-06  1.8901e-08  0:00:01    6
+! 4741 solution is converged
+Flow time = 0.0074s, time step = 74
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4742  2.6785e-06  1.2347e-05  2.6888e-05  4.4152e-06  3.2109e-05  1.8687e-08  0:00:01    9
+  4743  2.6793e-06  1.1061e-05  1.8042e-05  2.9599e-06  1.6681e-05  1.8611e-08  0:00:01    8
+  4744  2.6802e-06  1.0349e-05  1.2768e-05  2.1287e-06  9.5078e-06  1.8627e-08  0:00:01    7
+  4745  2.6771e-06  9.9366e-06  9.3924e-06  1.5991e-06  6.0101e-06  1.8907e-08  0:00:01    6
+! 4745 solution is converged
+Flow time = 0.0075s, time step = 75
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4746  2.6786e-06  1.2347e-05  2.6953e-05  4.4532e-06  3.2192e-05  1.8696e-08  0:00:01    9
+  4747  2.6793e-06  1.1059e-05  1.8108e-05  2.9898e-06  1.6723e-05  1.8621e-08  0:00:01    8
+  4748  2.6802e-06  1.0347e-05  1.2824e-05  2.1506e-06  9.5325e-06  1.8632e-08  0:00:01    7
+  4749  2.6771e-06  9.9359e-06  9.4382e-06  1.6154e-06  6.0271e-06  1.8912e-08  0:00:01    6
+! 4749 solution is converged
+Flow time = 0.0076s, time step = 76
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4750  2.6786e-06  1.2346e-05  2.7010e-05  4.4909e-06  3.2258e-05  1.8706e-08  0:00:01    9
+  4751  2.6792e-06  1.1057e-05  1.8169e-05  3.0191e-06  1.6763e-05  1.8631e-08  0:00:01    8
+  4752  2.6802e-06  1.0346e-05  1.2877e-05  2.1721e-06  9.5605e-06  1.8636e-08  0:00:01    7
+  4753  2.6771e-06  9.9350e-06  9.4809e-06  1.6312e-06  6.0480e-06  1.8917e-08  0:00:01    6
+! 4753 solution is converged
+Flow time = 0.0077s, time step = 77
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4754  2.6785e-06  1.2344e-05  2.7060e-05  4.5278e-06  3.2321e-05  1.8713e-08  0:00:01    9
+  4755  2.6792e-06  1.1054e-05  1.8223e-05  3.0474e-06  1.6803e-05  1.8638e-08  0:00:01    8
+  4756  2.6802e-06  1.0344e-05  1.2925e-05  2.1926e-06  9.5858e-06  1.8640e-08  0:00:01    7
+  4757  2.6770e-06  9.9338e-06  9.5205e-06  1.6464e-06  6.0644e-06  1.8921e-08  0:00:01    6
+! 4757 solution is converged
+Flow time = 0.0078s, time step = 78
+Done
+  4757  2.6770e-06  9.9338e-06  9.5205e-06  1.6464e-06  6.0644e-06  1.8921e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4758  2.6785e-06  1.2341e-05  2.7103e-05  4.5629e-06  3.2372e-05  1.8718e-08  0:00:02    9
+  4759  2.6791e-06  1.1050e-05  1.8272e-05  3.0739e-06  1.6828e-05  1.8642e-08  0:00:02    8
+  4760  2.6801e-06  1.0341e-05  1.2970e-05  2.2119e-06  9.6001e-06  1.8641e-08  0:00:02    7
+  4761  2.6770e-06  9.9325e-06  9.5569e-06  1.6608e-06  6.0750e-06  1.8925e-08  0:00:01    6
+! 4761 solution is converged
+Flow time = 0.0079s, time step = 79
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4762  2.6785e-06  1.2338e-05  2.7138e-05  4.5957e-06  3.2406e-05  1.8723e-08  0:00:01    9
+  4763  2.6790e-06  1.1046e-05  1.8316e-05  3.0986e-06  1.6845e-05  1.8645e-08  0:00:01    8
+  4764  2.6801e-06  1.0338e-05  1.3009e-05  2.2300e-06  9.6129e-06  1.8642e-08  0:00:01    7
+  4765  2.6769e-06  9.9311e-06  9.5902e-06  1.6743e-06  6.0855e-06  1.8928e-08  0:00:01    6
+! 4765 solution is converged
+Flow time = 0.008s, time step = 80
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4766  2.6784e-06  1.2334e-05  2.7165e-05  4.6254e-06  3.2429e-05  1.8726e-08  0:00:01    9
+  4767  2.6789e-06  1.1042e-05  1.8353e-05  3.1207e-06  1.6863e-05  1.8650e-08  0:00:01    8
+  4768  2.6800e-06  1.0335e-05  1.3045e-05  2.2464e-06  9.6269e-06  1.8645e-08  0:00:01    7
+  4769  2.6769e-06  9.9296e-06  9.6200e-06  1.6868e-06  6.0982e-06  1.8932e-08  0:00:01    6
+! 4769 solution is converged
+Flow time = 0.0081s, time step = 81
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4770  2.6783e-06  1.2329e-05  2.7185e-05  4.6516e-06  3.2448e-05  1.8730e-08  0:00:01    9
+  4771  2.6788e-06  1.1037e-05  1.8384e-05  3.1403e-06  1.6879e-05  1.8655e-08  0:00:01    8
+  4772  2.6799e-06  1.0332e-05  1.3075e-05  2.2611e-06  9.6414e-06  1.8647e-08  0:00:01    7
+  4773  2.6768e-06  9.9280e-06  9.6458e-06  1.6982e-06  6.1104e-06  1.8936e-08  0:00:01    6
+! 4773 solution is converged
+Flow time = 0.0082s, time step = 82
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4774  2.6782e-06  1.2324e-05  2.7196e-05  4.6738e-06  3.2463e-05  1.8735e-08  0:00:01    9
+  4775  2.6786e-06  1.1032e-05  1.8408e-05  3.1571e-06  1.6891e-05  1.8658e-08  0:00:01    8
+  4776  2.6797e-06  1.0328e-05  1.3100e-05  2.2741e-06  9.6529e-06  1.8650e-08  0:00:01    7
+  4777  2.6767e-06  9.9260e-06  9.6675e-06  1.7085e-06  6.1209e-06  1.8942e-08  0:00:01    6
+! 4777 solution is converged
+Flow time = 0.0083s, time step = 83
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4778  2.6781e-06  1.2317e-05  2.7197e-05  4.6923e-06  3.2471e-05  1.8743e-08  0:00:01    9
+  4779  2.6784e-06  1.1026e-05  1.8425e-05  3.1714e-06  1.6898e-05  1.8665e-08  0:00:01    8
+  4780  2.6795e-06  1.0324e-05  1.3119e-05  2.2856e-06  9.6584e-06  1.8653e-08  0:00:01    7
+  4781  2.6766e-06  9.9240e-06  9.6852e-06  1.7180e-06  6.1255e-06  1.8946e-08  0:00:01    6
+! 4781 solution is converged
+Flow time = 0.0084s, time step = 84
+Done
+  4781  2.6766e-06  9.9240e-06  9.6852e-06  1.7180e-06  6.1255e-06  1.8946e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4782  2.6779e-06  1.2310e-05  2.7191e-05  4.7073e-06  3.2468e-05  1.8746e-08  0:00:02    9
+  4783  2.6782e-06  1.1020e-05  1.8434e-05  3.1836e-06  1.6891e-05  1.8669e-08  0:00:02    8
+  4784  2.6793e-06  1.0321e-05  1.3133e-05  2.2957e-06  9.6553e-06  1.8658e-08  0:00:02    7
+  4785  2.6765e-06  9.9218e-06  9.6992e-06  1.7265e-06  6.1248e-06  1.8954e-08  0:00:01    6
+! 4785 solution is converged
+Flow time = 0.0085s, time step = 85
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4786  2.6777e-06  1.2302e-05  2.7175e-05  4.7191e-06  3.2449e-05  1.8752e-08  0:00:01    9
+  4787  2.6780e-06  1.1014e-05  1.8438e-05  3.1940e-06  1.6884e-05  1.8670e-08  0:00:01    8
+  4788  2.6792e-06  1.0316e-05  1.3142e-05  2.3048e-06  9.6539e-06  1.8657e-08  0:00:01    7
+  4789  2.6763e-06  9.9195e-06  9.7095e-06  1.7343e-06  6.1265e-06  1.8957e-08  0:00:01    6
+! 4789 solution is converged
+Flow time = 0.0086s, time step = 86
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4790  2.6775e-06  1.2294e-05  2.7152e-05  4.7284e-06  3.2424e-05  1.8757e-08  0:00:01    9
+  4791  2.6778e-06  1.1007e-05  1.8435e-05  3.2030e-06  1.6876e-05  1.8674e-08  0:00:01    8
+  4792  2.6790e-06  1.0312e-05  1.3147e-05  2.3130e-06  9.6558e-06  1.8660e-08  0:00:01    7
+  4793  2.6762e-06  9.9169e-06  9.7159e-06  1.7414e-06  6.1333e-06  1.8962e-08  0:00:01    6
+! 4793 solution is converged
+Flow time = 0.0087s, time step = 87
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4794  2.6774e-06  1.2284e-05  2.7120e-05  4.7360e-06  3.2397e-05  1.8757e-08  0:00:01    9
+  4795  2.6777e-06  1.1000e-05  1.8425e-05  3.2113e-06  1.6872e-05  1.8672e-08  0:00:01    8
+  4796  2.6789e-06  1.0308e-05  1.3146e-05  2.3206e-06  9.6598e-06  1.8659e-08  0:00:01    7
+  4797  2.6760e-06  9.9142e-06  9.7182e-06  1.7480e-06  6.1386e-06  1.8965e-08  0:00:01    6
+! 4797 solution is converged
+Flow time = 0.0088s, time step = 88
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4798  2.6772e-06  1.2273e-05  2.7081e-05  4.7424e-06  3.2372e-05  1.8759e-08  0:00:01    9
+  4799  2.6776e-06  1.0993e-05  1.8408e-05  3.2191e-06  1.6865e-05  1.8675e-08  0:00:01    8
+  4800  2.6788e-06  1.0304e-05  1.3140e-05  2.3278e-06  9.6601e-06  1.8662e-08  0:00:01    7
+  4801  2.6759e-06  9.9116e-06  9.7154e-06  1.7542e-06  5.9472e-06  1.8991e-08  0:00:01    6
+! 4801 solution is converged
+Flow time = 0.0089s, time step = 89
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4802  2.6771e-06  1.2261e-05  2.7032e-05  4.7481e-06  3.2330e-05  1.8769e-08  0:00:01    9
+  4803  2.6775e-06  1.0985e-05  1.8386e-05  3.2264e-06  1.6846e-05  1.8674e-08  0:00:01    8
+  4804  2.6787e-06  1.0299e-05  1.3130e-05  2.3345e-06  9.6499e-06  1.8669e-08  0:00:01    7
+  4805  2.6757e-06  9.9089e-06  9.7111e-06  1.7598e-06  5.9413e-06  1.8996e-08  0:00:01    6
+! 4805 solution is converged
+Flow time = 0.009s, time step = 90
+Done
+  4805  2.6757e-06  9.9089e-06  9.7111e-06  1.7598e-06  5.9413e-06  1.8996e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4806  2.6769e-06  1.2249e-05  2.6978e-05  4.7537e-06  3.2280e-05  1.8774e-08  0:00:02    9
+  4807  2.6774e-06  1.0978e-05  1.8359e-05  3.2337e-06  1.6817e-05  1.8679e-08  0:00:02    8
+  4808  2.6787e-06  1.0295e-05  1.3115e-05  2.3408e-06  9.6313e-06  1.8674e-08  0:00:01    7
+  4809  2.6756e-06  9.9063e-06  9.7030e-06  1.7649e-06  5.9297e-06  1.9001e-08  0:00:01    6
+! 4809 solution is converged
+Flow time = 0.0091s, time step = 91
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4810  2.6768e-06  1.2236e-05  2.6917e-05  4.7588e-06  3.2211e-05  1.8798e-08  0:00:01    9
+  4811  2.6773e-06  1.0970e-05  1.8325e-05  3.2405e-06  1.6781e-05  1.8694e-08  0:00:01    8
+  4812  2.6786e-06  1.0291e-05  1.3096e-05  2.3466e-06  9.6115e-06  1.8677e-08  0:00:01    7
+  4813  2.6754e-06  9.9037e-06  9.6917e-06  1.7694e-06  5.9179e-06  1.9012e-08  0:00:01    6
+! 4813 solution is converged
+Flow time = 0.0092s, time step = 92
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4814  2.6766e-06  1.2222e-05  2.6850e-05  4.7635e-06  3.2141e-05  1.8800e-08  0:00:01    9
+  4815  2.6773e-06  1.0961e-05  1.8286e-05  3.2466e-06  1.6747e-05  1.8700e-08  0:00:01    8
+  4816  2.6786e-06  1.0286e-05  1.3072e-05  2.3516e-06  9.5955e-06  1.8680e-08  0:00:01    7
+  4817  2.6753e-06  9.9011e-06  9.6764e-06  1.7733e-06  5.9095e-06  1.9017e-08  0:00:01    6
+! 4817 solution is converged
+Flow time = 0.0093s, time step = 93
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4818  2.6766e-06  1.2207e-05  2.6775e-05  4.7673e-06  3.2073e-05  1.8806e-08  0:00:01    9
+  4819  2.6773e-06  1.0953e-05  1.8241e-05  3.2518e-06  1.6715e-05  1.8709e-08  0:00:01    8
+  4820  2.6786e-06  1.0281e-05  1.3043e-05  2.3557e-06  9.5754e-06  1.8687e-08  0:00:01    7
+  4821  2.6752e-06  9.8982e-06  9.6578e-06  1.7765e-06  5.8958e-06  1.9022e-08  0:00:01    6
+! 4821 solution is converged
+Flow time = 0.0094s, time step = 94
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4822  2.6764e-06  1.2191e-05  2.6694e-05  4.7701e-06  3.2000e-05  1.8805e-08  0:00:01    9
+  4823  2.6773e-06  1.0943e-05  1.8191e-05  3.2558e-06  1.6665e-05  1.8715e-08  0:00:01    8
+  4824  2.6785e-06  1.0276e-05  1.3011e-05  2.3589e-06  9.5422e-06  1.8692e-08  0:00:01    7
+  4825  2.6751e-06  9.8954e-06  9.6360e-06  1.7788e-06  5.8741e-06  1.9027e-08  0:00:01    6
+! 4825 solution is converged
+Flow time = 0.0095s, time step = 95
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4826  2.6763e-06  1.2174e-05  2.6606e-05  4.7714e-06  3.1915e-05  1.8806e-08  0:00:01    9
+  4827  2.6772e-06  1.0934e-05  1.8135e-05  3.2582e-06  1.6619e-05  1.8721e-08  0:00:01    8
+  4828  2.6784e-06  1.0271e-05  1.2974e-05  2.3606e-06  9.5147e-06  1.8697e-08  0:00:01    7
+  4829  2.6750e-06  9.8925e-06  9.6110e-06  1.7801e-06  5.8568e-06  1.9031e-08  0:00:01    6
+! 4829 solution is converged
+Flow time = 0.0096s, time step = 96
+Done
+  4829  2.6750e-06  9.8925e-06  9.6110e-06  1.7801e-06  5.8568e-06  1.9031e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4830  2.6762e-06  1.2157e-05  2.6513e-05  4.7705e-06  3.1831e-05  1.8809e-08  0:00:02    9
+  4831  2.6771e-06  1.0924e-05  1.8075e-05  3.2587e-06  1.6562e-05  1.8732e-08  0:00:02    8
+  4832  2.6784e-06  1.0265e-05  1.2934e-05  2.3612e-06  9.4740e-06  1.8704e-08  0:00:01    7
+  4833  2.6749e-06  9.8897e-06  9.5834e-06  1.7806e-06  5.8285e-06  1.9035e-08  0:00:01    6
+! 4833 solution is converged
+Flow time = 0.0097s, time step = 97
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4834  2.6760e-06  1.2140e-05  2.6415e-05  4.7675e-06  3.1728e-05  1.8810e-08  0:00:01    9
+  4835  2.6770e-06  1.0914e-05  1.8011e-05  3.2574e-06  1.6499e-05  1.8740e-08  0:00:01    8
+  4836  2.6783e-06  1.0260e-05  1.2890e-05  2.3605e-06  9.4364e-06  1.8710e-08  0:00:01    7
+  4837  2.6748e-06  9.8871e-06  9.5527e-06  1.7802e-06  5.8044e-06  1.9039e-08  0:00:01    6
+! 4837 solution is converged
+Flow time = 0.0098s, time step = 98
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4838  2.6759e-06  1.2123e-05  2.6312e-05  4.7621e-06  3.1620e-05  1.8813e-08  0:00:01    9
+  4839  2.6769e-06  1.0905e-05  1.7943e-05  3.2544e-06  1.6438e-05  1.8752e-08  0:00:01    8
+  4840  2.6781e-06  1.0254e-05  1.2842e-05  2.3584e-06  9.3933e-06  1.8717e-08  0:00:01    7
+  4841  2.6747e-06  9.8843e-06  9.5193e-06  1.7787e-06  5.7760e-06  1.9040e-08  0:00:01    6
+! 4841 solution is converged
+Flow time = 0.0099s, time step = 99
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4842  2.6758e-06  1.2104e-05  2.6204e-05  4.7541e-06  3.1508e-05  1.8811e-08  0:00:01    9
+  4843  2.6767e-06  1.0894e-05  1.7870e-05  3.2493e-06  1.6368e-05  1.8756e-08  0:00:01    8
+  4844  2.6779e-06  1.0248e-05  1.2792e-05  2.3551e-06  9.3507e-06  1.8717e-08  0:00:01    7
+  4845  2.6746e-06  9.8813e-06  9.4831e-06  1.7763e-06  5.7501e-06  1.9041e-08  0:00:01    6
+! 4845 solution is converged
+Flow time = 0.01s, time step = 100
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4846  2.6756e-06  1.2086e-05  2.6093e-05  4.7440e-06  3.1392e-05  1.8809e-08  0:00:01    9
+  4847  2.6765e-06  1.0884e-05  1.7793e-05  3.2428e-06  1.6300e-05  1.8762e-08  0:00:01    8
+  4848  2.6778e-06  1.0243e-05  1.2737e-05  2.3506e-06  9.3094e-06  1.8720e-08  0:00:01    7
+  4849  2.6745e-06  9.8784e-06  9.4441e-06  1.7731e-06  5.7245e-06  1.9043e-08  0:00:01    6
+! 4849 solution is converged
+Flow time = 0.0101s, time step = 101
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4850  2.6754e-06  1.2067e-05  2.5977e-05  4.7318e-06  3.1273e-05  1.8808e-08  0:00:01    9
+  4851  2.6763e-06  1.0873e-05  1.7712e-05  3.2349e-06  1.6234e-05  1.8769e-08  0:00:01    8
+  4852  2.6776e-06  1.0237e-05  1.2680e-05  2.3452e-06  9.2704e-06  1.8722e-08  0:00:01    7
+  4853  2.6744e-06  9.8756e-06  9.4023e-06  1.7692e-06  5.6997e-06  1.9042e-08  0:00:01    6
+! 4853 solution is converged
+Flow time = 0.0102s, time step = 102
+Done
+  4853  2.6744e-06  9.8756e-06  9.4023e-06  1.7692e-06  5.6997e-06  1.9042e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4854  2.6753e-06  1.2047e-05  2.5857e-05  4.7176e-06  3.1158e-05  1.8806e-08  0:00:02    9
+  4855  2.6762e-06  1.0862e-05  1.7627e-05  3.2255e-06  1.6165e-05  1.8773e-08  0:00:01    8
+  4856  2.6775e-06  1.0230e-05  1.2618e-05  2.3389e-06  9.2271e-06  1.8724e-08  0:00:01    7
+  4857  2.6743e-06  9.8724e-06  9.3581e-06  1.7647e-06  5.6719e-06  1.9044e-08  0:00:01    6
+! 4857 solution is converged
+Flow time = 0.0103s, time step = 103
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4858  2.6752e-06  1.2025e-05  2.5732e-05  4.7021e-06  3.1034e-05  1.8803e-08  0:00:01    9
+  4859  2.6761e-06  1.0851e-05  1.7539e-05  3.2155e-06  1.6089e-05  1.8777e-08  0:00:01    8
+  4860  2.6773e-06  1.0224e-05  1.2555e-05  2.3319e-06  9.1786e-06  1.8724e-08  0:00:01    7
+  4861  2.6742e-06  9.8691e-06  9.3118e-06  1.7596e-06  5.6390e-06  1.8397e-08  0:00:01    6
+! 4861 solution is converged
+Flow time = 0.0104s, time step = 104
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4862  2.6784e-06  1.2001e-05  2.5605e-05  4.6873e-06  3.0908e-05  1.9062e-08  0:00:01    9
+  4863  2.6786e-06  1.0843e-05  1.7448e-05  3.2035e-06  1.6010e-05  1.8897e-08  0:00:01    8
+  4864  2.6787e-06  1.0225e-05  1.2488e-05  2.3239e-06  9.1255e-06  1.8761e-08  0:00:01    7
+  4865  2.6741e-06  9.8648e-06  9.2629e-06  1.7539e-06  5.6040e-06  1.8448e-08  0:00:01    6
+! 4865 solution is converged
+Flow time = 0.0105s, time step = 105
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4866  2.6788e-06  1.1977e-05  2.5473e-05  4.6689e-06  3.0773e-05  1.9112e-08  0:00:01    9
+  4867  2.6786e-06  1.0830e-05  1.7353e-05  3.1917e-06  1.5923e-05  1.8928e-08  0:00:01    8
+  4868  2.6789e-06  1.0218e-05  1.2419e-05  2.3157e-06  9.0712e-06  1.8793e-08  0:00:01    7
+  4869  2.6740e-06  9.8609e-06  9.2121e-06  1.7478e-06  5.5688e-06  1.8462e-08  0:00:01    6
+! 4869 solution is converged
+Flow time = 0.0106s, time step = 106
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4870  2.6788e-06  1.1953e-05  2.5337e-05  4.6500e-06  3.0631e-05  1.9127e-08  0:00:01    9
+  4871  2.6785e-06  1.0818e-05  1.7254e-05  3.1792e-06  1.5836e-05  1.8940e-08  0:00:01    8
+  4872  2.6789e-06  1.0211e-05  1.2347e-05  2.3067e-06  9.0173e-06  1.8804e-08  0:00:01    7
+  4873  2.6740e-06  9.8572e-06  9.1592e-06  1.7410e-06  5.5354e-06  1.8469e-08  0:00:01    6
+! 4873 solution is converged
+Flow time = 0.0107s, time step = 107
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4874  2.6787e-06  1.1929e-05  2.5197e-05  4.6298e-06  3.0491e-05  1.9138e-08  0:00:01    9
+  4875  2.6784e-06  1.0805e-05  1.7152e-05  3.1657e-06  1.5756e-05  1.8952e-08  0:00:01    8
+  4876  2.6788e-06  1.0204e-05  1.2272e-05  2.2969e-06  8.9685e-06  1.8810e-08  0:00:01    7
+  4877  2.6738e-06  9.8536e-06  9.1039e-06  1.7335e-06  5.5050e-06  1.8471e-08  0:00:01    6
+! 4877 solution is converged
+Flow time = 0.0108s, time step = 108
+Done
+  4877  2.6738e-06  9.8536e-06  9.1039e-06  1.7335e-06  5.5050e-06  1.8471e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4878  2.6786e-06  1.1904e-05  2.5054e-05  4.6085e-06  3.0355e-05  1.9135e-08  0:00:02    9
+  4879  2.6783e-06  1.0792e-05  1.7047e-05  3.1511e-06  1.5672e-05  1.8951e-08  0:00:02    8
+  4880  2.6787e-06  1.0197e-05  1.2194e-05  2.2863e-06  8.9145e-06  1.8806e-08  0:00:02    7
+  4881  2.6737e-06  9.8500e-06  9.0473e-06  1.7255e-06  5.4685e-06  1.8468e-08  0:00:01    6
+! 4881 solution is converged
+Flow time = 0.0109s, time step = 109
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4882  2.6785e-06  1.1879e-05  2.4909e-05  4.5861e-06  3.0212e-05  1.9132e-08  0:00:01    9
+  4883  2.6782e-06  1.0779e-05  1.6940e-05  3.1358e-06  1.5583e-05  1.8950e-08  0:00:01    8
+  4884  2.6786e-06  1.0190e-05  1.2116e-05  2.2752e-06  8.8570e-06  1.8805e-08  0:00:01    7
+  4885  2.6736e-06  9.8463e-06  8.9897e-06  1.7170e-06  5.4306e-06  1.8466e-08  0:00:01    6
+! 4885 solution is converged
+Flow time = 0.011s, time step = 110
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4886  2.6784e-06  1.1854e-05  2.4762e-05  4.5626e-06  3.0062e-05  1.9128e-08  0:00:01    9
+  4887  2.6781e-06  1.0766e-05  1.6832e-05  3.1197e-06  1.5489e-05  1.8949e-08  0:00:01    8
+  4888  2.6786e-06  1.0183e-05  1.2036e-05  2.2635e-06  8.7939e-06  1.8800e-08  0:00:01    7
+  4889  2.6735e-06  9.8427e-06  8.9307e-06  1.7080e-06  5.3862e-06  1.8461e-08  0:00:01    6
+! 4889 solution is converged
+Flow time = 0.0111s, time step = 111
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4890  2.6783e-06  1.1828e-05  2.4614e-05  4.5381e-06  2.9900e-05  1.9121e-08  0:00:01    9
+  4891  2.6781e-06  1.0752e-05  1.6723e-05  3.1027e-06  1.5384e-05  1.8943e-08  0:00:01    8
+  4892  2.6785e-06  1.0176e-05  1.1955e-05  2.2509e-06  8.7241e-06  1.8794e-08  0:00:01    7
+  4893  2.6734e-06  9.8390e-06  8.8701e-06  1.6984e-06  5.3407e-06  1.8456e-08  0:00:01    6
+! 4893 solution is converged
+Flow time = 0.0112s, time step = 112
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4894  2.6782e-06  1.1801e-05  2.4464e-05  4.5124e-06  2.9732e-05  1.9113e-08  0:00:01    9
+  4895  2.6780e-06  1.0739e-05  1.6610e-05  3.0847e-06  1.5280e-05  1.8940e-08  0:00:01    8
+  4896  2.6784e-06  1.0169e-05  1.1871e-05  2.2377e-06  8.6585e-06  1.8791e-08  0:00:01    7
+  4897  2.6734e-06  9.8353e-06  8.8083e-06  1.6882e-06  5.2985e-06  1.8452e-08  0:00:01    6
+! 4897 solution is converged
+Flow time = 0.0113s, time step = 113
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4898  2.6781e-06  1.1774e-05  2.4312e-05  4.4855e-06  2.9567e-05  1.9106e-08  0:00:01    9
+  4899  2.6780e-06  1.0725e-05  1.6497e-05  3.0658e-06  1.5178e-05  1.8936e-08  0:00:01    8
+  4900  2.6784e-06  1.0162e-05  1.1787e-05  2.2239e-06  8.5935e-06  1.8786e-08  0:00:01    7
+  4901  2.6733e-06  9.8315e-06  8.7456e-06  1.6777e-06  5.2559e-06  1.8447e-08  0:00:01    6
+! 4901 solution is converged
+Flow time = 0.0114s, time step = 114
+Done
+  4901  2.6733e-06  9.8315e-06  8.7456e-06  1.6777e-06  5.2559e-06  1.8447e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4902  2.6780e-06  1.1747e-05  2.4159e-05  4.4576e-06  2.9403e-05  1.9099e-08  0:00:02    9
+  4903  2.6779e-06  1.0711e-05  1.6382e-05  3.0464e-06  1.5074e-05  1.8933e-08  0:00:02    8
+  4904  2.6783e-06  1.0154e-05  1.1701e-05  2.2096e-06  8.5258e-06  1.8783e-08  0:00:02    7
+  4905  2.6731e-06  9.8277e-06  8.6817e-06  1.6668e-06  5.2112e-06  1.8444e-08  0:00:01    6
+! 4905 solution is converged
+Flow time = 0.0115s, time step = 115
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4906  2.6779e-06  1.1720e-05  2.4005e-05  4.4288e-06  2.9239e-05  1.9095e-08  0:00:01    9
+  4907  2.6778e-06  1.0697e-05  1.6266e-05  3.0263e-06  1.4972e-05  1.8933e-08  0:00:01    8
+  4908  2.6782e-06  1.0147e-05  1.1614e-05  2.1949e-06  8.4594e-06  1.8783e-08  0:00:01    7
+  4909  2.6731e-06  9.8239e-06  8.6171e-06  1.6556e-06  5.1674e-06  1.8443e-08  0:00:01    6
+! 4909 solution is converged
+Flow time = 0.0116s, time step = 116
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4910  2.6778e-06  1.1692e-05  2.3849e-05  4.3994e-06  2.9072e-05  1.9096e-08  0:00:01    9
+  4911  2.6778e-06  1.0682e-05  1.6148e-05  3.0056e-06  1.4867e-05  1.8934e-08  0:00:01    8
+  4912  2.6781e-06  1.0139e-05  1.1526e-05  2.1796e-06  8.3928e-06  1.8781e-08  0:00:01    7
+  4913  2.6729e-06  9.8200e-06  8.5513e-06  1.6439e-06  5.1234e-06  1.8441e-08  0:00:01    6
+! 4913 solution is converged
+Flow time = 0.0117s, time step = 117
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4914  2.6777e-06  1.1665e-05  2.3692e-05  4.3691e-06  2.8909e-05  1.9090e-08  0:00:01    9
+  4915  2.6777e-06  1.0668e-05  1.6029e-05  2.9842e-06  1.4762e-05  1.8930e-08  0:00:01    8
+  4916  2.6780e-06  1.0132e-05  1.1437e-05  2.1638e-06  8.3217e-06  1.8776e-08  0:00:01    7
+  4917  2.6728e-06  9.8161e-06  8.4852e-06  1.6319e-06  5.0754e-06  1.8435e-08  0:00:01    6
+! 4917 solution is converged
+Flow time = 0.0118s, time step = 118
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4918  2.6776e-06  1.1638e-05  2.3533e-05  4.3382e-06  2.8736e-05  1.9080e-08  0:00:01    9
+  4919  2.6777e-06  1.0654e-05  1.5910e-05  2.9623e-06  1.4652e-05  1.8921e-08  0:00:01    8
+  4920  2.6780e-06  1.0125e-05  1.1348e-05  2.1478e-06  8.2507e-06  1.8763e-08  0:00:01    7
+  4921  2.6728e-06  9.8123e-06  8.4186e-06  1.6197e-06  5.0285e-06  1.8423e-08  0:00:01    6
+! 4921 solution is converged
+Flow time = 0.0119s, time step = 119
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4922  2.6775e-06  1.1611e-05  2.3375e-05  4.3067e-06  2.8558e-05  1.9063e-08  0:00:01    9
+  4923  2.6777e-06  1.0640e-05  1.5790e-05  2.9400e-06  1.4539e-05  1.8908e-08  0:00:01    8
+  4924  2.6780e-06  1.0117e-05  1.1258e-05  2.1314e-06  8.1749e-06  1.8753e-08  0:00:01    7
+  4925  2.6727e-06  9.8084e-06  8.3517e-06  1.6073e-06  4.9777e-06  1.8416e-08  0:00:01    6
+! 4925 solution is converged
+Flow time = 0.012s, time step = 120
+Done
+  4925  2.6727e-06  9.8084e-06  8.3517e-06  1.6073e-06  4.9777e-06  1.8416e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4926  2.6774e-06  1.1584e-05  2.3217e-05  4.2747e-06  2.8377e-05  1.9051e-08  0:00:02    9
+  4927  2.6776e-06  1.0626e-05  1.5670e-05  2.9173e-06  1.4422e-05  1.8897e-08  0:00:02    8
+  4928  2.6779e-06  1.0110e-05  1.1168e-05  2.1147e-06  8.0980e-06  1.8744e-08  0:00:02    7
+  4929  2.6726e-06  9.8046e-06  8.2847e-06  1.5945e-06  4.9263e-06  1.8409e-08  0:00:01    6
+! 4929 solution is converged
+Flow time = 0.0121s, time step = 121
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4930  2.6773e-06  1.1558e-05  2.3060e-05  4.2420e-06  2.8193e-05  1.9043e-08  0:00:01    9
+  4931  2.6775e-06  1.0613e-05  1.5551e-05  2.8940e-06  1.4307e-05  1.8893e-08  0:00:01    8
+  4932  2.6778e-06  1.0103e-05  1.1078e-05  2.0974e-06  8.0250e-06  1.8739e-08  0:00:01    7
+  4933  2.6725e-06  9.8007e-06  8.2174e-06  1.5814e-06  4.8794e-06  1.8403e-08  0:00:01    6
+! 4933 solution is converged
+Flow time = 0.0122s, time step = 122
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4934  2.6772e-06  1.1531e-05  2.2904e-05  4.2084e-06  2.8013e-05  1.9033e-08  0:00:01    9
+  4935  2.6775e-06  1.0599e-05  1.5432e-05  2.8700e-06  1.4194e-05  1.8882e-08  0:00:01    8
+  4936  2.6777e-06  1.0096e-05  1.0989e-05  2.0798e-06  7.9494e-06  1.8726e-08  0:00:01    7
+  4937  2.6724e-06  9.7968e-06  8.1501e-06  1.5681e-06  4.8284e-06  1.8393e-08  0:00:01    6
+! 4937 solution is converged
+Flow time = 0.0123s, time step = 123
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4938  2.6771e-06  1.1505e-05  2.2749e-05  4.1743e-06  2.7831e-05  2.2586e-08  0:00:01    9
+  4939  2.7016e-06  1.0611e-05  1.5314e-05  2.8447e-06  1.4079e-05  2.1557e-08  0:00:01    8
+  4940  2.6852e-06  1.0142e-05  1.0906e-05  2.0634e-06  7.8783e-06  1.9106e-08  0:00:01    7
+  4941  2.6765e-06  9.8128e-06  8.0856e-06  1.5558e-06  4.7827e-06  1.8508e-08  0:00:01    6
+! 4941 solution is converged
+Flow time = 0.0124s, time step = 124
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4942  2.6795e-06  1.1481e-05  2.2596e-05  4.1400e-06  2.7652e-05  2.2681e-08  0:00:01    9
+  4943  2.7017e-06  1.0601e-05  1.5197e-05  2.8202e-06  1.3964e-05  2.1655e-08  0:00:01    8
+  4944  2.6858e-06  1.0130e-05  1.0817e-05  2.0454e-06  7.7983e-06  1.8914e-08  0:00:01    7
+  4945  2.6829e-06  9.8081e-06  8.0223e-06  1.5442e-06  4.7306e-06  1.8751e-08  0:00:01    6
+! 4945 solution is converged
+Flow time = 0.0125s, time step = 125
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4946  2.6798e-06  1.1469e-05  2.2445e-05  4.1020e-06  2.7468e-05  1.8991e-08  0:00:01    9
+  4947  2.6777e-06  1.0569e-05  1.5079e-05  2.7964e-06  1.3846e-05  1.8972e-08  0:00:01    8
+  4948  2.6783e-06  1.0063e-05  1.0722e-05  2.0260e-06  7.7242e-06  1.8813e-08  0:00:01    7
+  4949  2.6727e-06  9.7874e-06  7.9511e-06  1.5275e-06  4.6815e-06  1.8462e-08  0:00:01    6
+! 4949 solution is converged
+Flow time = 0.0126s, time step = 126
+Done
+  4949  2.6727e-06  9.7874e-06  7.9511e-06  1.5275e-06  4.6815e-06  1.8462e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4950  2.6771e-06  1.1428e-05  2.2295e-05  4.0691e-06  2.7294e-05  2.2609e-08  0:00:02    9
+  4951  2.7015e-06  1.0572e-05  1.4965e-05  2.7694e-06  1.3736e-05  2.1559e-08  0:00:02    8
+  4952  2.6847e-06  1.0119e-05  1.0641e-05  2.0082e-06  7.6541e-06  1.9096e-08  0:00:02    7
+  4953  2.6767e-06  9.8001e-06  7.8865e-06  1.5143e-06  4.6376e-06  1.8529e-08  0:00:01    6
+! 4953 solution is converged
+Flow time = 0.0127s, time step = 127
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4954  2.6790e-06  1.1407e-05  2.2146e-05  4.0326e-06  2.7124e-05  1.9111e-08  0:00:01    9
+  4955  2.6779e-06  1.0537e-05  1.4849e-05  2.7447e-06  1.3634e-05  1.8962e-08  0:00:01    8
+  4956  2.6781e-06  1.0057e-05  1.0546e-05  1.9882e-06  7.5880e-06  1.8763e-08  0:00:01    7
+  4957  2.6724e-06  9.7771e-06  7.8181e-06  1.4993e-06  4.5934e-06  1.8440e-08  0:00:01    6
+! 4957 solution is converged
+Flow time = 0.0128s, time step = 128
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4958  2.6769e-06  1.1380e-05  2.1998e-05  3.9955e-06  2.6961e-05  1.9029e-08  0:00:01    9
+  4959  2.6777e-06  1.0521e-05  1.4734e-05  2.7186e-06  1.3533e-05  1.8882e-08  0:00:01    8
+  4960  2.6774e-06  1.0054e-05  1.0459e-05  1.9692e-06  7.5246e-06  1.8716e-08  0:00:01    7
+  4961  2.6722e-06  9.7730e-06  7.7522e-06  1.4852e-06  4.5526e-06  1.8390e-08  0:00:01    6
+! 4961 solution is converged
+Flow time = 0.0129s, time step = 129
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4962  2.6765e-06  1.1358e-05  2.1853e-05  3.9587e-06  2.6806e-05  1.8990e-08  0:00:01    9
+  4963  2.6774e-06  1.0509e-05  1.4621e-05  2.6927e-06  1.3433e-05  1.8844e-08  0:00:01    8
+  4964  2.6772e-06  1.0048e-05  1.0373e-05  1.9504e-06  7.4587e-06  1.8688e-08  0:00:01    7
+  4965  2.6719e-06  9.7695e-06  7.6873e-06  1.4711e-06  4.5110e-06  1.8365e-08  0:00:01    6
+! 4965 solution is converged
+Flow time = 0.013s, time step = 130
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4966  2.6763e-06  1.1335e-05  2.1710e-05  3.9219e-06  2.6652e-05  1.8961e-08  0:00:01    9
+  4967  2.6771e-06  1.0497e-05  1.4510e-05  2.6669e-06  1.3334e-05  1.8821e-08  0:00:01    8
+  4968  2.6770e-06  1.0041e-05  1.0288e-05  1.9316e-06  7.3940e-06  1.8670e-08  0:00:01    7
+  4969  2.6715e-06  9.7658e-06  7.6233e-06  1.4572e-06  4.4695e-06  1.8351e-08  0:00:01    6
+! 4969 solution is converged
+Flow time = 0.0131s, time step = 131
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4970  2.6762e-06  1.1311e-05  2.1569e-05  3.8853e-06  2.6499e-05  1.8944e-08  0:00:01    9
+  4971  2.6769e-06  1.0485e-05  1.4401e-05  2.6413e-06  1.3235e-05  1.8808e-08  0:00:01    8
+  4972  2.6770e-06  1.0034e-05  1.0205e-05  1.9130e-06  7.3327e-06  1.8658e-08  0:00:01    7
+  4973  2.6714e-06  9.7620e-06  7.5604e-06  1.4434e-06  4.4317e-06  1.8342e-08  0:00:01    6
+! 4973 solution is converged
+Flow time = 0.0132s, time step = 132
+Done
+  4973  2.6714e-06  9.7620e-06  7.5604e-06  1.4434e-06  4.4317e-06  1.8342e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4974  2.6762e-06  1.1287e-05  2.1432e-05  3.8490e-06  2.6352e-05  1.8930e-08  0:00:02    9
+  4975  2.6767e-06  1.0473e-05  1.4293e-05  2.6159e-06  1.3143e-05  1.8798e-08  0:00:02    8
+  4976  2.6769e-06  1.0027e-05  1.0122e-05  1.8945e-06  7.2731e-06  1.8652e-08  0:00:02    7
+  4977  2.6712e-06  9.7582e-06  7.4979e-06  1.4297e-06  4.3950e-06  1.8954e-08  0:00:01    6
+! 4977 solution is converged
+Flow time = 0.0133s, time step = 133
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4978  2.6722e-06  1.1266e-05  2.1296e-05  3.8109e-06  2.6212e-05  1.8557e-08  0:00:01    9
+  4979  2.6738e-06  1.0456e-05  1.4186e-05  2.5914e-06  1.3052e-05  1.8676e-08  0:00:01    8
+  4980  2.6750e-06  1.0012e-05  1.0041e-05  1.8764e-06  7.2155e-06  1.8596e-08  0:00:01    7
+  4981  2.6712e-06  9.7555e-06  7.4361e-06  1.4159e-06  4.3591e-06  1.8888e-08  0:00:01    6
+! 4981 solution is converged
+Flow time = 0.0134s, time step = 134
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4982  2.6715e-06  1.1245e-05  2.1164e-05  3.7759e-06  2.6075e-05  1.8486e-08  0:00:01    9
+  4983  2.6738e-06  1.0445e-05  1.4082e-05  2.5667e-06  1.2964e-05  1.8629e-08  0:00:01    8
+  4984  2.6747e-06  1.0007e-05  9.9607e-06  1.8583e-06  7.1598e-06  1.8550e-08  0:00:01    7
+  4985  2.6711e-06  9.7527e-06  7.3757e-06  1.4024e-06  4.3240e-06  1.8863e-08  0:00:01    6
+! 4985 solution is converged
+Flow time = 0.0135s, time step = 135
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4986  2.6713e-06  1.1224e-05  2.1035e-05  3.7409e-06  2.5943e-05  1.8451e-08  0:00:01    9
+  4987  2.6737e-06  1.0434e-05  1.3980e-05  2.5423e-06  1.2880e-05  1.8603e-08  0:00:01    8
+  4988  2.6745e-06  1.0001e-05  9.8823e-06  1.8405e-06  7.1067e-06  1.8527e-08  0:00:01    7
+  4989  2.6710e-06  9.7493e-06  7.3162e-06  1.3891e-06  4.2914e-06  1.8847e-08  0:00:01    6
+! 4989 solution is converged
+Flow time = 0.0136s, time step = 136
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4990  2.6711e-06  1.1202e-05  2.0909e-05  3.7063e-06  2.5816e-05  1.8430e-08  0:00:01    9
+  4991  2.6735e-06  1.0422e-05  1.3881e-05  2.5181e-06  1.2800e-05  1.8589e-08  0:00:01    8
+  4992  2.6744e-06  9.9943e-06  9.8055e-06  1.8229e-06  7.0548e-06  1.8515e-08  0:00:01    7
+! 4992 solution is converged
+Flow time = 0.0137s, time step = 137
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4993  2.6681e-06  1.1097e-05  2.0782e-05  3.6748e-06  2.5612e-05  2.0712e-08  0:00:01    9
+  4994  2.6833e-06  1.0438e-05  1.3798e-05  2.4990e-06  1.2695e-05  2.1461e-08  0:00:01    8
+  4995  2.6976e-06  1.0014e-05  9.7460e-06  1.8114e-06  6.9907e-06  1.8964e-08  0:00:01    7
+  4996  2.6819e-06  9.8236e-06  7.2189e-06  1.3694e-06  4.2204e-06  1.8942e-08  0:00:01    6
+! 4996 solution is converged
+Flow time = 0.0138s, time step = 138
+Done
+  4996  2.6819e-06  9.8236e-06  7.2189e-06  1.3694e-06  4.2204e-06  1.8942e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  4997  2.6841e-06  1.1191e-05  2.0657e-05  3.6429e-06  2.5491e-05  1.8544e-08  0:00:02    9
+  4998  2.6820e-06  1.0441e-05  1.3695e-05  2.4754e-06  1.2612e-05  2.2057e-08  0:00:02    8
+  4999  2.7099e-06  1.0039e-05  9.6731e-06  1.7945e-06  6.9383e-06  1.9907e-08  0:00:01    7
+  5000  2.6881e-06  9.8353e-06  7.1661e-06  1.3541e-06  4.1893e-06  1.9493e-08  0:00:01    6
+! 5000 solution is converged
+Flow time = 0.0139s, time step = 139
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5001  2.6845e-06  1.1193e-05  2.0543e-05  3.6100e-06  2.5380e-05  1.8583e-08  0:00:01    9
+  5002  2.6839e-06  1.0423e-05  1.3602e-05  2.4520e-06  1.2538e-05  2.2081e-08  0:00:01    8
+  5003  2.7087e-06  1.0038e-05  9.6014e-06  1.7775e-06  6.8902e-06  1.9948e-08  0:00:01    7
+  5004  2.6887e-06  9.8242e-06  7.1098e-06  1.3415e-06  4.1587e-06  1.9496e-08  0:00:01    6
+! 5004 solution is converged
+Flow time = 0.014s, time step = 140
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5005  2.6841e-06  1.1173e-05  2.0432e-05  3.5771e-06  2.5275e-05  1.8602e-08  0:00:01    9
+  5006  2.6840e-06  1.0409e-05  1.3512e-05  2.4288e-06  1.2468e-05  2.2102e-08  0:00:01    8
+  5007  2.7088e-06  1.0032e-05  9.5307e-06  1.7608e-06  6.8429e-06  1.9959e-08  0:00:01    7
+  5008  2.6887e-06  9.8198e-06  7.0553e-06  1.3291e-06  4.1285e-06  1.9497e-08  0:00:01    6
+! 5008 solution is converged
+Flow time = 0.0141s, time step = 141
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5009  2.6842e-06  1.1153e-05  2.0323e-05  3.5445e-06  2.5173e-05  1.8601e-08  0:00:01    9
+  5010  2.6840e-06  1.0397e-05  1.3423e-05  2.4061e-06  1.2402e-05  2.2109e-08  0:00:01    8
+  5011  2.7089e-06  1.0026e-05  9.4613e-06  1.7443e-06  6.8006e-06  1.9959e-08  0:00:01    7
+  5012  2.6886e-06  9.8163e-06  7.0019e-06  1.3169e-06  4.1016e-06  1.9497e-08  0:00:01    6
+! 5012 solution is converged
+Flow time = 0.0142s, time step = 142
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5013  2.6842e-06  1.1131e-05  2.0215e-05  3.5123e-06  2.5078e-05  1.8596e-08  0:00:01    9
+  5014  2.6838e-06  1.0385e-05  1.3336e-05  2.3836e-06  1.2337e-05  2.2111e-08  0:00:01    8
+  5015  2.7090e-06  1.0019e-05  9.3933e-06  1.7280e-06  6.7572e-06  1.9959e-08  0:00:01    7
+  5016  2.6885e-06  9.8128e-06  6.9498e-06  1.3048e-06  4.0731e-06  1.9493e-08  0:00:01    6
+! 5016 solution is converged
+Flow time = 0.0143s, time step = 143
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5017  2.6842e-06  1.1110e-05  2.0111e-05  3.4807e-06  2.4985e-05  1.8587e-08  0:00:01    9
+  5018  2.6837e-06  1.0374e-05  1.3253e-05  2.3618e-06  1.2274e-05  2.2109e-08  0:00:01    8
+  5019  2.7090e-06  1.0013e-05  9.3275e-06  1.7122e-06  6.7142e-06  1.9957e-08  0:00:01    7
+  5020  2.6884e-06  9.8094e-06  6.8992e-06  1.2932e-06  4.0442e-06  1.8606e-08  0:00:01    6
+! 5020 solution is converged
+Flow time = 0.0144s, time step = 144
+Done
+  5020  2.6884e-06  9.8094e-06  6.8992e-06  1.2932e-06  4.0442e-06  1.8606e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5021  2.6919e-06  1.1091e-05  2.0010e-05  3.4521e-06  2.4898e-05  1.9040e-08  0:00:02    9
+  5022  2.6880e-06  1.0380e-05  1.3174e-05  2.3400e-06  1.2212e-05  1.8832e-08  0:00:02    8
+  5023  2.6891e-06  9.9946e-06  9.2575e-06  1.6950e-06  6.6723e-06  1.8693e-08  0:00:01    7
+! 5023 solution is converged
+Flow time = 0.0145s, time step = 145
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5024  2.6806e-06  1.0968e-05  1.9901e-05  3.4221e-06  2.4751e-05  1.8670e-08  0:00:01    9
+  5025  2.6638e-06  1.0361e-05  1.3101e-05  2.3249e-06  1.2136e-05  2.2245e-08  0:00:01    8
+  5026  2.6902e-06  9.9195e-06  9.2062e-06  1.6859e-06  6.6224e-06  1.9875e-08  0:00:01    7
+! 5026 solution is converged
+Flow time = 0.0146s, time step = 146
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5027  2.6618e-06  1.0937e-05  1.9794e-05  3.3948e-06  2.4610e-05  2.0539e-08  0:00:01    9
+  5028  2.6871e-06  1.0325e-05  1.3024e-05  2.3066e-06  1.2051e-05  2.1876e-08  0:00:01    8
+  5029  2.6945e-06  9.9630e-06  9.1530e-06  1.6737e-06  6.5697e-06  1.8766e-08  0:00:01    7
+! 5029 solution is converged
+Flow time = 0.0147s, time step = 147
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5030  2.6836e-06  1.0961e-05  1.9690e-05  3.3745e-06  2.4468e-05  2.2629e-08  0:00:01    9
+  5031  2.6930e-06  1.0367e-05  1.2955e-05  2.2911e-06  1.1963e-05  2.1659e-08  0:00:01    8
+  5032  2.6871e-06  9.9670e-06  9.1022e-06  1.6614e-06  6.5129e-06  1.9061e-08  0:00:01    7
+! 5032 solution is converged
+Flow time = 0.0148s, time step = 148
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5033  2.6666e-06  1.0911e-05  1.9587e-05  3.3460e-06  2.4326e-05  2.1080e-08  0:00:01    9
+  5034  2.6872e-06  1.0312e-05  1.2880e-05  2.2739e-06  1.1876e-05  2.1715e-08  0:00:01    8
+  5035  2.6960e-06  9.9586e-06  9.0490e-06  1.6508e-06  6.4627e-06  1.8811e-08  0:00:01    7
+! 5035 solution is converged
+Flow time = 0.0149s, time step = 149
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5036  2.6837e-06  1.0934e-05  1.9493e-05  3.3244e-06  2.4191e-05  2.2654e-08  0:00:01    9
+  5037  2.6933e-06  1.0354e-05  1.2815e-05  2.2579e-06  1.1803e-05  2.1699e-08  0:00:01    8
+  5038  2.6872e-06  9.9600e-06  9.0003e-06  1.6381e-06  6.4168e-06  1.8831e-08  0:00:01    7
+! 5038 solution is converged
+Flow time = 0.015s, time step = 150
+Done
+  5038  2.6872e-06  9.9600e-06  9.0003e-06  1.6381e-06  6.4168e-06  1.8831e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5039  2.6727e-06  1.0883e-05  1.9399e-05  3.2982e-06  2.4067e-05  2.2688e-08  0:00:02    9
+  5040  2.6911e-06  1.0312e-05  1.2747e-05  2.2406e-06  1.1732e-05  2.1737e-08  0:00:02    8
+  5041  2.6982e-06  9.9623e-06  8.9502e-06  1.6271e-06  6.3737e-06  1.8896e-08  0:00:02    7
+! 5041 solution is converged
+Flow time = 0.0151s, time step = 151
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5042  2.6851e-06  1.0910e-05  1.9310e-05  3.2733e-06  2.3950e-05  2.2736e-08  0:00:01    9
+  5043  2.6935e-06  1.0343e-05  1.2683e-05  2.2246e-06  1.1662e-05  2.1768e-08  0:00:01    8
+  5044  2.6877e-06  9.9511e-06  8.9028e-06  1.6154e-06  6.3304e-06  1.8870e-08  0:00:01    7
+! 5044 solution is converged
+Flow time = 0.0152s, time step = 152
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5045  2.6729e-06  1.0857e-05  1.9222e-05  3.2483e-06  2.3838e-05  2.2732e-08  0:00:01    9
+  5046  2.6913e-06  1.0298e-05  1.2618e-05  2.2079e-06  1.1595e-05  2.1777e-08  0:00:01    8
+  5047  2.6985e-06  9.9551e-06  8.8552e-06  1.6043e-06  6.2893e-06  1.8918e-08  0:00:01    7
+! 5047 solution is converged
+Flow time = 0.0153s, time step = 153
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5048  2.6852e-06  1.0883e-05  1.9139e-05  3.2235e-06  2.3731e-05  2.2761e-08  0:00:01    9
+  5049  2.6938e-06  1.0329e-05  1.2558e-05  2.1920e-06  1.1529e-05  2.1786e-08  0:00:01    8
+  5050  2.6877e-06  9.9443e-06  8.8102e-06  1.5927e-06  6.2489e-06  1.8879e-08  0:00:01    7
+! 5050 solution is converged
+Flow time = 0.0154s, time step = 154
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5051  2.6731e-06  1.0831e-05  1.9056e-05  3.1987e-06  2.3627e-05  2.2744e-08  0:00:01    9
+  5052  2.6912e-06  1.0284e-05  1.2496e-05  2.1756e-06  1.1466e-05  2.1789e-08  0:00:01    8
+  5053  2.6986e-06  9.9474e-06  8.7648e-06  1.5819e-06  6.2098e-06  1.8919e-08  0:00:01    7
+! 5053 solution is converged
+Flow time = 0.0155s, time step = 155
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5054  2.6851e-06  1.0857e-05  1.8978e-05  3.1745e-06  2.3526e-05  2.2768e-08  0:00:01    9
+  5055  2.6939e-06  1.0315e-05  1.2439e-05  2.1602e-06  1.1406e-05  2.1793e-08  0:00:01    8
+  5056  2.6877e-06  9.9367e-06  8.7220e-06  1.5708e-06  6.1734e-06  1.8878e-08  0:00:01    7
+! 5056 solution is converged
+Flow time = 0.0156s, time step = 156
+Done
+  5056  2.6877e-06  9.9367e-06  8.7220e-06  1.5708e-06  6.1734e-06  1.8878e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5057  2.6731e-06  1.0803e-05  1.8899e-05  3.1503e-06  2.3431e-05  2.2749e-08  0:00:02    9
+  5058  2.6912e-06  1.0270e-05  1.2381e-05  2.1443e-06  1.1351e-05  2.1795e-08  0:00:02    8
+  5059  2.6986e-06  9.9392e-06  8.6788e-06  1.5603e-06  6.1409e-06  1.8918e-08  0:00:02    7
+! 5059 solution is converged
+Flow time = 0.0157s, time step = 157
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5060  2.6851e-06  1.0828e-05  1.8825e-05  3.1268e-06  2.3342e-05  2.2774e-08  0:00:01    9
+  5061  2.6939e-06  1.0300e-05  1.2327e-05  2.1294e-06  1.1297e-05  2.1800e-08  0:00:01    8
+  5062  2.6877e-06  9.9283e-06  8.6382e-06  1.5496e-06  6.1050e-06  1.8878e-08  0:00:01    7
+! 5062 solution is converged
+Flow time = 0.0158s, time step = 158
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5063  2.6731e-06  1.0774e-05  1.8752e-05  3.1033e-06  2.3253e-05  2.2756e-08  0:00:01    9
+  5064  2.6911e-06  1.0254e-05  1.2272e-05  2.1141e-06  1.1242e-05  2.1803e-08  0:00:01    8
+  5065  2.6985e-06  9.9303e-06  8.5976e-06  1.5395e-06  6.0702e-06  1.8918e-08  0:00:01    7
+! 5065 solution is converged
+Flow time = 0.0159s, time step = 159
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5066  2.6850e-06  1.0799e-05  1.8683e-05  3.0805e-06  2.3165e-05  2.2782e-08  0:00:01    9
+  5067  2.6939e-06  1.0284e-05  1.2222e-05  2.0997e-06  1.1187e-05  2.1808e-08  0:00:01    8
+  5068  2.6877e-06  9.9190e-06  8.5598e-06  1.5291e-06  6.0347e-06  1.8877e-08  0:00:01    7
+! 5068 solution is converged
+Flow time = 0.016s, time step = 160
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5069  2.6731e-06  1.0744e-05  1.8614e-05  3.0579e-06  2.3076e-05  2.2762e-08  0:00:01    9
+  5070  2.6911e-06  1.0237e-05  1.2170e-05  2.0849e-06  1.1132e-05  2.1810e-08  0:00:01    8
+  5071  2.6985e-06  9.9205e-06  8.5218e-06  1.5195e-06  6.0014e-06  1.8916e-08  0:00:01    7
+! 5071 solution is converged
+Flow time = 0.0161s, time step = 161
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5072  2.6850e-06  1.0767e-05  1.8549e-05  3.0361e-06  2.2989e-05  2.2787e-08  0:00:01    9
+  5073  2.6939e-06  1.0266e-05  1.2124e-05  2.0712e-06  1.1082e-05  2.1813e-08  0:00:01    8
+  5074  2.6877e-06  9.9090e-06  8.4864e-06  1.5096e-06  5.9695e-06  1.8876e-08  0:00:01    7
+! 5074 solution is converged
+Flow time = 0.0162s, time step = 162
+Done
+  5074  2.6877e-06  9.9090e-06  8.4864e-06  1.5096e-06  5.9695e-06  1.8876e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5075  2.6730e-06  1.0712e-05  1.8485e-05  3.0145e-06  2.2904e-05  2.2768e-08  0:00:02    9
+  5076  2.6911e-06  1.0219e-05  1.2075e-05  2.0571e-06  1.1031e-05  2.1816e-08  0:00:02    8
+  5077  2.6985e-06  9.9100e-06  8.4507e-06  1.5003e-06  5.9387e-06  1.8915e-08  0:00:01    7
+! 5077 solution is converged
+Flow time = 0.0163s, time step = 163
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5078  2.6849e-06  1.0735e-05  1.8425e-05  2.9937e-06  2.2821e-05  2.2793e-08  0:00:01    9
+  5079  2.6939e-06  1.0248e-05  1.2032e-05  2.0440e-06  1.0983e-05  2.1819e-08  0:00:01    8
+  5080  2.6877e-06  9.8984e-06  8.4177e-06  1.4908e-06  5.9087e-06  1.8875e-08  0:00:01    7
+! 5080 solution is converged
+Flow time = 0.0164s, time step = 164
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5081  2.6730e-06  1.0679e-05  1.8365e-05  2.9731e-06  2.2741e-05  2.2774e-08  0:00:01    9
+  5082  2.6911e-06  1.0201e-05  1.1987e-05  2.0305e-06  1.0932e-05  2.1822e-08  0:00:01    8
+  5083  2.6985e-06  9.8990e-06  8.3842e-06  1.4820e-06  5.8756e-06  1.8914e-08  0:00:01    7
+! 5083 solution is converged
+Flow time = 0.0165s, time step = 165
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5084  2.6849e-06  1.0701e-05  1.8309e-05  2.9534e-06  2.2660e-05  2.2800e-08  0:00:01    9
+  5085  2.6940e-06  1.0229e-05  1.1947e-05  2.0181e-06  1.0882e-05  2.1825e-08  0:00:01    8
+  5086  2.6878e-06  9.8871e-06  8.3534e-06  1.4729e-06  5.8450e-06  1.8874e-08  0:00:01    7
+! 5086 solution is converged
+Flow time = 0.0166s, time step = 166
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5087  2.6730e-06  1.0644e-05  1.8253e-05  2.9338e-06  2.2583e-05  2.2781e-08  0:00:01    9
+  5088  2.6911e-06  1.0181e-05  1.1904e-05  2.0052e-06  1.0838e-05  2.1829e-08  0:00:01    8
+  5089  2.6985e-06  9.8871e-06  8.3220e-06  1.4645e-06  5.8174e-06  1.8913e-08  0:00:01    7
+! 5089 solution is converged
+Flow time = 0.0167s, time step = 167
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5090  2.6849e-06  1.0666e-05  1.8201e-05  2.9150e-06  2.2509e-05  2.2807e-08  0:00:01    9
+  5091  2.6940e-06  1.0209e-05  1.1867e-05  1.9934e-06  1.0791e-05  2.1832e-08  0:00:01    8
+  5092  2.6878e-06  9.8750e-06  8.2929e-06  1.4558e-06  5.7874e-06  1.8873e-08  0:00:01    7
+! 5092 solution is converged
+Flow time = 0.0168s, time step = 168
+Done
+  5092  2.6878e-06  9.8750e-06  8.2929e-06  1.4558e-06  5.7874e-06  1.8873e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5093  2.6730e-06  1.0609e-05  1.8147e-05  2.8964e-06  2.2432e-05  2.2787e-08  0:00:02    9
+  5094  2.6910e-06  1.0160e-05  1.1827e-05  1.9811e-06  1.0746e-05  2.1836e-08  0:00:02    8
+  5095  2.6985e-06  9.8748e-06  8.2632e-06  1.4477e-06  5.7598e-06  1.8911e-08  0:00:02    7
+! 5095 solution is converged
+Flow time = 0.0169s, time step = 169
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5096  2.6849e-06  1.0631e-05  1.8098e-05  2.8785e-06  2.2359e-05  2.2813e-08  0:00:01    9
+  5097  2.6940e-06  1.0188e-05  1.1791e-05  1.9698e-06  1.0702e-05  2.1836e-08  0:00:01    8
+  5098  2.6878e-06  9.8626e-06  8.2358e-06  1.4393e-06  5.7321e-06  1.8872e-08  0:00:01    7
+! 5098 solution is converged
+Flow time = 0.017s, time step = 170
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5099  2.6730e-06  1.0573e-05  1.8047e-05  2.8609e-06  2.2285e-05  2.2793e-08  0:00:01    9
+  5100  2.6910e-06  1.0139e-05  1.1753e-05  1.9581e-06  1.0660e-05  2.1841e-08  0:00:01    8
+  5101  2.6985e-06  9.8623e-06  8.2079e-06  1.4316e-06  5.7066e-06  1.8910e-08  0:00:01    7
+! 5101 solution is converged
+Flow time = 0.0171s, time step = 171
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5102  2.6849e-06  1.0595e-05  1.8001e-05  2.8440e-06  2.2214e-05  2.2819e-08  0:00:01    9
+  5103  2.6941e-06  1.0167e-05  1.1720e-05  1.9473e-06  1.0618e-05  2.1842e-08  0:00:01    8
+  5104  2.6879e-06  9.8501e-06  8.1822e-06  1.4236e-06  5.6796e-06  1.8871e-08  0:00:01    7
+! 5104 solution is converged
+Flow time = 0.0172s, time step = 172
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5105  2.6730e-06  1.0537e-05  1.7953e-05  2.8272e-06  2.2142e-05  2.2799e-08  0:00:01    9
+  5106  2.6910e-06  1.0118e-05  1.1684e-05  1.9361e-06  1.0574e-05  2.1847e-08  0:00:01    8
+  5107  2.6985e-06  9.8495e-06  8.1559e-06  1.4163e-06  5.6522e-06  1.8907e-08  0:00:01    7
+! 5107 solution is converged
+Flow time = 0.0173s, time step = 173
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5108  2.6849e-06  1.0559e-05  1.7909e-05  2.8111e-06  2.2068e-05  2.2824e-08  0:00:01    9
+  5109  2.6941e-06  1.0146e-05  1.1653e-05  1.9259e-06  1.0529e-05  2.1846e-08  0:00:01    8
+  5110  2.6879e-06  9.8372e-06  8.1315e-06  1.4085e-06  5.6232e-06  1.8870e-08  0:00:01    7
+! 5110 solution is converged
+Flow time = 0.0174s, time step = 174
+Done
+  5110  2.6879e-06  9.8372e-06  8.1315e-06  1.4085e-06  5.6232e-06  1.8870e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5111  2.6730e-06  1.0502e-05  1.7863e-05  2.7950e-06  2.1993e-05  2.2803e-08  0:00:02    9
+  5112  2.6910e-06  1.0097e-05  1.1618e-05  1.9150e-06  1.0486e-05  2.1852e-08  0:00:02    8
+  5113  2.6986e-06  9.8365e-06  8.1064e-06  1.4015e-06  5.5966e-06  1.8906e-08  0:00:02    7
+! 5113 solution is converged
+Flow time = 0.0175s, time step = 175
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5114  2.6849e-06  1.0523e-05  1.7820e-05  2.7796e-06  2.1919e-05  2.2830e-08  0:00:01    9
+  5115  2.6941e-06  1.0125e-05  1.1588e-05  1.9052e-06  1.0443e-05  2.1851e-08  0:00:01    8
+  5116  2.6880e-06  9.8242e-06  8.0833e-06  1.3940e-06  5.5697e-06  1.8869e-08  0:00:01    7
+! 5116 solution is converged
+Flow time = 0.0176s, time step = 176
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5117  2.6730e-06  1.0466e-05  1.7776e-05  2.7641e-06  2.1846e-05  2.2810e-08  0:00:01    9
+  5118  2.6911e-06  1.0076e-05  1.1555e-05  1.8948e-06  1.0401e-05  2.1858e-08  0:00:01    8
+  5119  2.6986e-06  9.8234e-06  8.0592e-06  1.3872e-06  5.5429e-06  1.8906e-08  0:00:01    7
+! 5119 solution is converged
+Flow time = 0.0177s, time step = 177
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5120  2.6849e-06  1.0488e-05  1.7735e-05  2.7493e-06  2.1774e-05  2.2836e-08  0:00:01    9
+  5121  2.6942e-06  1.0104e-05  1.1527e-05  1.8853e-06  1.0360e-05  2.1856e-08  0:00:01    8
+  5122  2.6881e-06  9.8113e-06  8.0373e-06  1.3801e-06  5.5163e-06  1.8869e-08  0:00:01    7
+! 5122 solution is converged
+Flow time = 0.0178s, time step = 178
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5123  2.6731e-06  1.0431e-05  1.7692e-05  2.7344e-06  2.1703e-05  2.2816e-08  0:00:01    9
+  5124  2.6911e-06  1.0055e-05  1.1495e-05  1.8753e-06  1.0318e-05  2.1865e-08  0:00:01    8
+  5125  2.6987e-06  9.8105e-06  8.0142e-06  1.3736e-06  5.4904e-06  1.8906e-08  0:00:01    7
+! 5125 solution is converged
+Flow time = 0.0179s, time step = 179
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5126  2.6850e-06  1.0453e-05  1.7652e-05  2.7202e-06  2.1632e-05  2.2843e-08  0:00:01    9
+  5127  2.6943e-06  1.0083e-05  1.1467e-05  1.8662e-06  1.0278e-05  2.1861e-08  0:00:01    8
+  5128  2.6882e-06  9.7984e-06  7.9932e-06  1.3667e-06  5.4634e-06  1.8870e-08  0:00:01    7
+! 5128 solution is converged
+Flow time = 0.018s, time step = 180
+Done
+  5128  2.6882e-06  9.7984e-06  7.9932e-06  1.3667e-06  5.4634e-06  1.8870e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5129  2.6731e-06  1.0396e-05  1.7610e-05  2.7058e-06  2.1559e-05  2.2823e-08  0:00:02    9
+  5130  2.6912e-06  1.0034e-05  1.1437e-05  1.8566e-06  1.0234e-05  2.1871e-08  0:00:02    8
+  5131  2.6988e-06  9.7976e-06  7.9711e-06  1.3604e-06  5.4351e-06  1.8905e-08  0:00:02    7
+! 5131 solution is converged
+Flow time = 0.0181s, time step = 181
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5132  2.6850e-06  1.0419e-05  1.7571e-05  2.6921e-06  2.1484e-05  2.2848e-08  0:00:01    9
+  5133  2.6943e-06  1.0063e-05  1.1410e-05  1.8478e-06  1.0190e-05  2.1865e-08  0:00:01    8
+  5134  2.6882e-06  9.7857e-06  7.9510e-06  1.3537e-06  5.4069e-06  1.8869e-08  0:00:01    7
+! 5134 solution is converged
+Flow time = 0.0182s, time step = 182
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5135  2.6731e-06  1.0363e-05  1.7530e-05  2.6782e-06  2.1408e-05  2.2826e-08  0:00:01    9
+  5136  2.6911e-06  1.0013e-05  1.1380e-05  1.8385e-06  1.0147e-05  2.1874e-08  0:00:01    8
+  5137  2.6987e-06  9.7850e-06  7.9297e-06  1.3476e-06  5.3809e-06  1.8904e-08  0:00:01    7
+! 5137 solution is converged
+Flow time = 0.0183s, time step = 183
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5138  2.6850e-06  1.0386e-05  1.7492e-05  2.6647e-06  2.1333e-05  2.2851e-08  0:00:01    9
+  5139  2.6943e-06  1.0042e-05  1.1355e-05  1.8299e-06  1.0105e-05  2.1866e-08  0:00:01    8
+  5140  2.6881e-06  9.7730e-06  7.9103e-06  1.3411e-06  5.3544e-06  1.9053e-08  0:00:01    7
+! 5140 solution is converged
+Flow time = 0.0184s, time step = 184
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5141  2.6653e-06  1.0328e-05  1.7450e-05  2.6481e-06  2.1258e-05  2.1101e-08  0:00:01    9
+  5142  2.6863e-06  9.9741e-06  1.1323e-05  1.8204e-06  1.0064e-05  2.1855e-08  0:00:01    8
+  5143  2.6961e-06  9.7595e-06  7.8886e-06  1.3355e-06  5.3281e-06  1.8808e-08  0:00:01    7
+! 5143 solution is converged
+Flow time = 0.0185s, time step = 185
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5144  2.6831e-06  1.0352e-05  1.7415e-05  2.6393e-06  2.1184e-05  2.2767e-08  0:00:01    9
+  5145  2.6940e-06  1.0021e-05  1.1301e-05  1.8128e-06  1.0022e-05  2.1796e-08  0:00:01    8
+  5146  2.6875e-06  9.7634e-06  7.8710e-06  1.3286e-06  5.3008e-06  1.9009e-08  0:00:01    7
+! 5146 solution is converged
+Flow time = 0.0186s, time step = 186
+Done
+  5146  2.6875e-06  9.7634e-06  7.8710e-06  1.3286e-06  5.3008e-06  1.9009e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5147  2.6652e-06  1.0296e-05  1.7374e-05  2.6217e-06  2.1109e-05  2.1057e-08  0:00:02    9
+  5148  2.6860e-06  9.9563e-06  1.1269e-05  1.8031e-06  9.9792e-06  2.1818e-08  0:00:02    8
+  5149  2.6959e-06  9.7476e-06  7.8496e-06  1.3234e-06  5.2744e-06  1.9001e-08  0:00:01    7
+! 5149 solution is converged
+Flow time = 0.0187s, time step = 187
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5150  2.6790e-06  1.0322e-05  1.7337e-05  2.6102e-06  2.1035e-05  1.8622e-08  0:00:01    9
+  5151  2.6653e-06  9.9658e-06  1.1243e-05  1.7963e-06  9.9380e-06  2.2241e-08  0:00:01    8
+  5152  2.6895e-06  9.6987e-06  7.8297e-06  1.3179e-06  5.2474e-06  1.9926e-08  0:00:01    7
+! 5152 solution is converged
+Flow time = 0.0188s, time step = 188
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5153  2.6612e-06  1.0258e-05  1.7299e-05  2.5945e-06  2.0961e-05  1.8726e-08  0:00:01    9
+  5154  2.6728e-06  9.9221e-06  1.1215e-05  1.7862e-06  9.8980e-06  2.2398e-08  0:00:01    8
+  5155  2.7159e-06  9.7432e-06  7.8125e-06  1.3118e-06  5.2246e-06  1.9958e-08  0:00:01    7
+! 5155 solution is converged
+Flow time = 0.0189s, time step = 189
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5156  2.6820e-06  1.0338e-05  1.7265e-05  2.5821e-06  2.0889e-05  1.8780e-08  0:00:01    9
+  5157  2.6697e-06  9.9659e-06  1.1193e-05  1.7784e-06  9.8569e-06  2.2407e-08  0:00:01    8
+  5158  2.6902e-06  9.6951e-06  7.7936e-06  1.3052e-06  5.1978e-06  1.9904e-08  0:00:01    7
+! 5158 solution is converged
+Flow time = 0.019s, time step = 190
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5159  2.6611e-06  1.0233e-05  1.7226e-05  2.5690e-06  2.0817e-05  1.8730e-08  0:00:01    9
+  5160  2.6727e-06  9.9023e-06  1.1165e-05  1.7696e-06  9.8181e-06  2.2391e-08  0:00:01    8
+  5161  2.7157e-06  9.7329e-06  7.7768e-06  1.3002e-06  5.1746e-06  1.9956e-08  0:00:01    7
+! 5161 solution is converged
+Flow time = 0.0191s, time step = 191
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5162  2.6820e-06  1.0309e-05  1.7192e-05  2.5572e-06  2.0747e-05  1.8766e-08  0:00:01    9
+  5163  2.6695e-06  9.9486e-06  1.1143e-05  1.7622e-06  9.7798e-06  2.2399e-08  0:00:01    8
+  5164  2.6901e-06  9.6835e-06  7.7582e-06  1.2939e-06  5.1498e-06  1.9903e-08  0:00:01    7
+! 5164 solution is converged
+Flow time = 0.0192s, time step = 192
+Done
+  5164  2.6901e-06  9.6835e-06  7.7582e-06  1.2939e-06  5.1498e-06  1.9903e-08  0:00:01    6
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5165  2.6610e-06  1.0206e-05  1.7153e-05  2.5445e-06  2.0678e-05  1.8728e-08  0:00:02    9
+  5166  2.6727e-06  9.8854e-06  1.1116e-05  1.7537e-06  9.7422e-06  2.2387e-08  0:00:02    8
+  5167  2.7157e-06  9.7221e-06  7.7421e-06  1.2892e-06  5.1278e-06  1.9954e-08  0:00:02    7
+! 5167 solution is converged
+Flow time = 0.0193s, time step = 193
+5 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5168  2.6819e-06  1.0283e-05  1.7120e-05  2.5332e-06  2.0610e-05  1.8761e-08  0:00:01    9
+  5169  2.6695e-06  9.9324e-06  1.1095e-05  1.7465e-06  9.7046e-06  2.2394e-08  0:00:01    8
+  5170  2.6900e-06  9.6732e-06  7.7243e-06  1.2831e-06  5.1037e-06  1.9902e-08  0:00:01    7
+! 5170 solution is converged
+Flow time = 0.0194s, time step = 194
+4 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5171  2.6610e-06  1.0181e-05  1.7082e-05  2.5209e-06  2.0542e-05  1.8724e-08  0:00:01    9
+  5172  2.6726e-06  9.8697e-06  1.1069e-05  1.7384e-06  9.6696e-06  2.2383e-08  0:00:01    8
+  5173  2.7157e-06  9.7119e-06  7.7089e-06  1.2785e-06  5.0841e-06  1.9950e-08  0:00:01    7
+! 5173 solution is converged
+Flow time = 0.0195s, time step = 195
+3 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5174  2.6818e-06  1.0259e-05  1.7050e-05  2.5099e-06  2.0476e-05  1.8756e-08  0:00:01    9
+  5175  2.6695e-06  9.9172e-06  1.1049e-05  1.7314e-06  9.6350e-06  2.2387e-08  0:00:01    8
+  5176  2.6900e-06  9.6634e-06  7.6917e-06  1.2727e-06  5.0622e-06  1.9900e-08  0:00:01    7
+! 5176 solution is converged
+Flow time = 0.0196s, time step = 196
+2 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5177  2.6610e-06  1.0157e-05  1.7013e-05  2.4980e-06  2.0411e-05  1.8719e-08  0:00:02    9
+  5178  2.6725e-06  9.8550e-06  1.1023e-05  1.7236e-06  9.6022e-06  2.2378e-08  0:00:01    8
+  5179  2.7158e-06  9.7025e-06  7.6771e-06  1.2683e-06  5.0438e-06  1.9948e-08  0:00:01    7
+! 5179 solution is converged
+Flow time = 0.0197s, time step = 197
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5180  2.6818e-06  1.0237e-05  1.6981e-05  2.4875e-06  2.0347e-05  1.8752e-08  0:00:01    9
+  5181  2.6695e-06  9.9032e-06  1.1004e-05  1.7170e-06  9.5690e-06  2.2381e-08  0:00:01    8
+  5182  2.6900e-06  9.6542e-06  7.6606e-06  1.2627e-06  5.0230e-06  1.9897e-08  0:00:01    7
+! 5182 solution is converged
+Flow time = 0.0198s, time step = 198
+Done
+A newer syntax is available to perform the last operation:
+solver.settings.solution.run_calculation.parameters.time_step_count = 2
+  5182  2.6900e-06  9.6542e-06  7.6606e-06  1.2627e-06  5.0230e-06  1.9897e-08  0:00:00    2
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5183  2.6610e-06  1.0136e-05  1.6945e-05  2.4760e-06  2.0284e-05  1.8713e-08  0:00:02    9
+  5184  2.6725e-06  9.8416e-06  1.0979e-05  1.7094e-06  9.5391e-06  2.2372e-08  0:00:02    8
+  5185  2.7158e-06  9.6938e-06  7.6466e-06  1.2585e-06  5.0067e-06  1.9944e-08  0:00:02    7
+! 5185 solution is converged
+Flow time = 0.0199s, time step = 199
+1 more time steps
+
+  iter  continuity  x-velocity  y-velocity  z-velocity           k       omega     time/iter
+  5186  2.6818e-06  1.0216e-05  1.6915e-05  2.4658e-06  2.0223e-05  1.8747e-08  0:00:01    9
+  5187  2.6696e-06  9.8905e-06  1.0961e-05  1.7030e-06  9.5079e-06  2.2376e-08  0:00:01    8
+  5188  2.6900e-06  9.6458e-06  7.6308e-06  1.2531e-06  4.9872e-06  1.9895e-08  0:00:01    7
+! 5188 solution is converged
+Flow time = 0.02s, time step = 200
+Done
+
+Writing to LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_casec\optiona_kw-sst-gpu_urans_U25_A16_CaseC_Med.cas.h5" in NODE0 mode and compression level 1 ...
+Grouping cells for Laplace smoothing ...
+      451184 cells,     1 zone  ...
+     2271690 faces,    37 zones ...
+     1548650 nodes,     1 zone  ...
+  Done.
+
+  Writing boundary layer flags ...
+  Done.
+Done.
+
+Writing to LAPTOP-8Q569I9J:"D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase3_PassiveControl\results_casec\optiona_kw-sst-gpu_urans_U25_A16_CaseC_Med.dat.h5" in NODE0 mode and compression level 1 ...
+  Writing results.
+Done.
+D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\services\field_data.py:223: 
+PyFluentDeprecationWarning: This usage is deprecated and will be removed in a future release. Please use 
+'field_data.scalar_fields()' instead
+  warnings.warn(
+[3D Done] optiona_kw-sst-gpu_urans_U25_A16_CaseC_Med: CL=1.6872 CD=0.0917 y+max=2.10 (n=11520)

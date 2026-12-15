@@ -1,0 +1,82 @@
+﻿python.exe : pyfluent.launcher ERROR: Exception caught - RuntimeError: IOCP/Socket: Connection reset (An existing 
+connection was forcibly closed by the remote host.
+At D:\MANSOOR ALAM\Vortex_Generator_NACA4412 
+final\CFD_Runs\Phase3_PassiveControl\scripts\run_p3_step5_trans_urans.ps1:16 char:5
++     & $py -u $drv @ArgsList 2>&1 | Out-File "$ldir\$LogName" -Encodin ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (pyfluent.launch...he remote host.:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+ -- 10054)
+Traceback (most recent call last):
+  File "D:\ANSYS\ANSYS Inc\ANSYS Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\c
+ore\launcher\standalone_launcher.py", line 278, in __call__
+    session = self.new_session._create_from_server_info_file(
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\session.py", line 349, in 
+_create_from_server_info_file
+    fluent_connection = FluentConnection(
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\fluent_connection.py", line 
+553, in __init__
+    self._health_check.check_health()
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\services\health_check.py", 
+line 82, in check_health
+    response = self._stub.Check(
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\python\lib\site-packages\grpc\_interceptor.py", line 277, in 
+__call__
+    response, ignored_call = self._with_call(
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\python\lib\site-packages\grpc\_interceptor.py", line 329, in 
+_with_call
+    call = self._interceptor.intercept_unary_unary(
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\services\interceptors.py", 
+line 174, in intercept_unary_unary
+    return self._intercept_call(continuation, client_call_details, request)
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\services\interceptors.py", 
+line 164, in _intercept_call
+    raise new_ex from None
+RuntimeError: IOCP/Socket: Connection reset (An existing connection was forcibly closed by the remote host.
+
+ -- 10054)
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Prep\fluent_3d_driver.py", line 493, in <module>
+    run_3d_sweep(
+  File "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Prep\fluent_3d_driver.py", line 308, in run_3d_sweep
+    solver = launch_fluent_safe(
+  File "D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Prep\fluent_post_utils.py", line 66, in launch_fluent_safe
+    return pyfluent.launch_fluent(**kwargs)
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\utils\deprecate.py", line 
+136, in wrapper
+    return deprecated_func(*args, **kwargs)
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\deprecated\classic.py", line 199, in 
+wrapper_function
+    return wrapped_(*args_, **kwargs_)
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\utils\deprecate.py", line 
+136, in wrapper
+    return deprecated_func(*args, **kwargs)
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\deprecated\classic.py", line 199, in 
+wrapper_function
+    return wrapped_(*args_, **kwargs_)
+  File "D:\ANSYS\ANSYS Inc\ANSYS 
+Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\core\launcher\launcher.py", line 
+393, in launch_fluent
+    return launcher()
+  File "D:\ANSYS\ANSYS Inc\ANSYS Student\v261\commonfiles\CPython\3_10\winx64\Release\Ansys\PyFluentCore\ansys\fluent\c
+ore\launcher\standalone_launcher.py", line 322, in __call__
+    raise LaunchFluentError(self._launch_cmd) from ex
+ansys.fluent.core.launcher.error_handler.LaunchFluentError: 
+Fluent Launch command: "D:\ANSYS\ANSYS Inc\ANSYS Student\v261\fluent\ntbin\win64\fluent.exe" 3ddp -py -t4 -hidden 
+-sifile="D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\_tmp\serverinfo-al530pkz.txt" -nm

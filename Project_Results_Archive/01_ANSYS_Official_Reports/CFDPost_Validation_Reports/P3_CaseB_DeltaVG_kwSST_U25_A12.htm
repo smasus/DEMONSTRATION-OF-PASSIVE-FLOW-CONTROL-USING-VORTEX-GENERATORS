@@ -1,0 +1,553 @@
+<html>
+<head>
+<meta charset="UTF-8">
+<title>ANSYS Official Final Validation Report - P3_CaseB_DeltaVG_kwSST_U25_A12</title>
+<style>
+/* Copyright 2026 ANSYS, Inc. Unauthorized use, distribution, or duplication is prohibited. */
+BODY, P, TABLE, DIV.CAPTION {
+  font-family: verdana, arial, helvetica, sans-serif;
+  font-size: 95%;
+}
+H1 {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #3b577d;
+}
+H2 {
+  font-size: 1.6em;
+  font-weight: bold;
+  color: #3b577d;
+}
+H3 {
+  font-size: 1.4em;
+  font-weight: bold;
+  color: #3b577d;
+}
+H4 {
+  font-size: 1.2em;
+  font-weight: normal;
+  color: #3b577d;
+}
+H5 {
+  font-size: 1.1em;
+  font-weight: normal;
+  color: #3b577d;
+}
+H6 {
+  font-size: 1.05em;
+  font-weight: normal;
+  color: #3b577d;
+}
+P {
+  font-weight: normal;
+}
+P.Subject {
+  font-size: 1.2em;
+  font-weight: normal;
+  color: #000099;
+  text-align: center;
+}
+P.Heading {
+  font-size: 1.2em;
+  font-weight: bold;
+  color: #000000;
+  text-align: center;
+}
+P.Title {
+  font-size: 1.0em;
+  text-align: center;
+  margin-top: 0pt;
+}
+P.Bold {
+  font-weight: bold;
+}
+TABLE{
+  border-collapse: collapse;
+  border: solid 1px #A5BAD5;
+}
+TD {
+  border: solid 1px #A5BAD5;
+  padding: 3px 5px 3px 5px;
+  font-weight: normal;
+  vertical-align:top
+}
+DIV.CAPTION {
+  font-weight: normal;
+  text-align: left;
+}
+TABLE.FigureTable { 
+  border-collapse: collapse;
+  border: 0px;
+  margin: 0px 0px 0px 0px;
+  page-break-inside: avoid;
+}
+TD.FigureTitle {
+  border: 0px;
+  padding: 3px 5px 3px 5px;
+  font-weight: normal;
+  text-align: left;
+}
+TD.FigurePicture {
+  border: 0px;
+  padding: 0px 0px 0px 0px;
+  font-weight: normal;
+  text-align: left;
+}
+TD.Figure3D {
+  border: 1px solid black;
+  padding: 0px 0px 0px 0px;
+  font-weight: normal;
+  text-align: left;
+  vertical-align: top;
+}
+TD.FigureClose3D {
+  border: 0px;
+  padding: 0px 0px 0px 0px;
+  font-weight: normal;
+  text-align: left;
+  vertical-align: top;
+}
+
+
+TD.TDStyle1 {
+  font-size: 1.0em;
+  font-weight: bold;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #d1dcea
+}
+
+TD.TDStyle2 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: left;
+  color: #000000;
+  background-color: #ffffff
+}
+
+TD.TDStyle3 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #e8eef5
+}
+
+TD.TDStyle4 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: right;
+  color: #000000;
+  background-color: #ffffff
+}
+
+TD.TDStyle5 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: left;
+  color: #000000;
+  background-color: #e8eef5
+}
+
+TD.TDStyle6 {
+  font-size: 1.0em;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #ffffff
+}
+
+TD.TDStyle7 {
+  font-size: 1.0em;
+  font-weight: bold;
+  font-style: normal;
+  text-decoration: none;
+  text-align: center;
+  color: #000000;
+  background-color: #e8eef5
+}
+
+
+</style>
+
+</head>
+<body>
+<p class='Title'><img src='P3_CaseB_DeltaVG_kwSST_U25_A12/ansys-part-of-synopsys-238x80.jpg' alt='ANSYS Logo'></p>
+<p class='Heading'>Title</p>
+<p class='Title'>ANSYS Official Final Validation Report - P3_CaseB_DeltaVG_kwSST_U25_A12</p>
+<p class='Heading'>Date</p>
+<p class='Title'> 2026/12/08 12:40:09</p>
+<hr>
+<h1>Contents</h1>
+<p><a href="#SECTION1.">1.&nbsp;File Report</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE1">Table 1</a>&nbsp;&nbsp;File Information for optiona_kw sst gpu_U25_A12_CaseB_Med.cas<br>
+<a href="#SECTION2.">2.&nbsp;Mesh Report</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE2">Table 2</a>&nbsp;&nbsp;Mesh Information for optiona_kw sst gpu_U25_A12_CaseB_Med.cas<br>
+<a href="#SECTION3.">3.&nbsp;Physics Report</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE3">Table 3</a>&nbsp;&nbsp;Domain Physics for optiona_kw sst gpu_U25_A12_CaseB_Med.cas<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE4">Table 4</a>&nbsp;&nbsp;Boundary Physics for optiona_kw sst gpu_U25_A12_CaseB_Med.cas<br>
+<a href="#SECTION4.">4.&nbsp;Post-Solve Results Summary</a><br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#TABLE5">Table 5</a>&nbsp;&nbsp;CFD-Post Live-Evaluated Aerodynamic Forces, Mass Conservation and y+<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#FIGURE1">Figure 1</a>&nbsp;&nbsp;Midspan YZ Velocity Contour<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#FIGURE2">Figure 2</a>&nbsp;&nbsp;Airfoil and VG Static Pressure Contour (Isometric)<br>
+&nbsp;&nbsp;&nbsp;&nbsp;<a href="#FIGURE3">Figure 3</a>&nbsp;&nbsp;Near-Wall Yplus Verification Contour (Isometric)<br>
+<a href="#SECTION5.">5.&nbsp;User Data</a><br>
+</p>
+<hr>
+
+<h1 style='page-break-before:always'><a id=SECTION1.></a>1.&nbsp;File Report</h1>
+
+<a id=TABLE1></a><DIV CLASS=CAPTION><b>Table 1.</b>&nbsp;&nbsp;File Information for optiona_kw sst gpu_U25_A12_CaseB_Med.cas</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle1>Case</TD>
+    <TD CLASS=TDStyle2>optiona_kw sst gpu_U25_A12_CaseB_Med.cas</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Path</TD>
+    <TD CLASS=TDStyle2>D:/MANSOOR ALAM/Vortex_Generator_NACA4412 final/CFD_Runs/Phase3_PassiveControl/results_caseb/optiona_kw-sst-gpu_U25_A12_CaseB_Med.cas.h5</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Date</TD>
+    <TD CLASS=TDStyle2>07 December 2026</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Time</TD>
+    <TD CLASS=TDStyle2>04:51:40 PM</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Type</TD>
+    <TD CLASS=TDStyle2>CFF</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1>File Version</TD>
+    <TD CLASS=TDStyle2>--</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<h1 style='page-break-before:always'><a id=SECTION2.></a>2.&nbsp;Mesh Report</h1>
+
+<a id=TABLE2></a><DIV CLASS=CAPTION><b>Table 2.</b>&nbsp;&nbsp;Mesh Information for optiona_kw sst gpu_U25_A12_CaseB_Med.cas</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle1>Domain</TD>
+    <TD CLASS=TDStyle1>Nodes</TD>
+    <TD CLASS=TDStyle1>Elements</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle3>region55</TD>
+    <TD CLASS=TDStyle4>1533375</TD>
+    <TD CLASS=TDStyle4>447617</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<h1 style='page-break-before:always'><a id=SECTION3.></a>3.&nbsp;Physics Report</h1>
+
+<a id=TABLE3></a><DIV CLASS=CAPTION><b>Table 3.</b>&nbsp;&nbsp;Domain Physics for optiona_kw sst gpu_U25_A12_CaseB_Med.cas</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Domain - region55</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>FLUID</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>region55</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<a id=TABLE4></a><DIV CLASS=CAPTION><b>Table 4.</b>&nbsp;&nbsp;Boundary Physics for optiona_kw sst gpu_U25_A12_CaseB_Med.cas</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle7>Domain</TD>
+    <TD CLASS=TDStyle7 colspan="2" >Boundaries</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2 rowspan="54" >region55</TD>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - bottom</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>VELOCITY-INLET</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>bottom</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - inlet</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>VELOCITY-INLET</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>inlet</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - outlet</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>PRESSURE-OUTLET</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>outlet</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - sym_left</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>SYMMETRY</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>sym_left</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - sym_right</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>SYMMETRY</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>sym_right</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - top</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>PRESSURE-OUTLET</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>top</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_airfoil</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_airfoil</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_airfoil_2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_airfoil_2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_10</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_10</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_2</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_3</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_3</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_4</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_4</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_5</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_5</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_6</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_6</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_7</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_7</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_8</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_8</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle1 colspan="2" >Boundary - wall_vg_9</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Type</TD>
+    <TD CLASS=TDStyle6>WALL</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle5>Location</TD>
+    <TD CLASS=TDStyle6>wall_vg_9</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<h1 style='page-break-before:always'><a id=SECTION4.></a>4.&nbsp;Post-Solve Results Summary</h1>
+<p><b>Phase / Configuration:</b> Phase 3 (Case B Delta VGs) &mdash; Case B - Delta VGs (Med)<br><b>Turbulence Model:</b> k-omega SST (Steady RANS) | <b>Conditions:</b> U_inf = 25 m/s, AoA = 12 deg<br><b>Fluent Converged Aerodynamic Coefficients:</b> CL = 1.522963, CD = 0.059348, L/D = 25.6617, CM = 0.070138<br><b>Converged Force Totals (All Mapped Zones):</b> Lift = 0.839533 N, Drag = 0.032715 N | <b>Net Mass Imbalance:</b> 2.5179e-08 kg/s | <b>Final Iteration:</b> 1293</p>
+<a id=TABLE5></a><DIV CLASS=CAPTION><b>Table 5.</b>&nbsp;&nbsp;CFD-Post Live-Evaluated Aerodynamic Forces, Mass Conservation and y+</DIV>
+<TABLE>
+  <TR>
+    <TD CLASS=TDStyle2>Post-Solve Metric</TD>
+    <TD CLASS=TDStyle2>CFD-Post Live Value</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Main Airfoil Lift Force</TD>
+    <TD CLASS=TDStyle4>    0.8326 [N]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Main Airfoil Drag Force</TD>
+    <TD CLASS=TDStyle4>   0.02805 [N]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Inlet Mass Flow Rate</TD>
+    <TD CLASS=TDStyle4>8.6273e-01 [kg s^-1]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Outlet Mass Flow Rate</TD>
+    <TD CLASS=TDStyle4>-8.7708e-01 [kg s^-1]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Domain Net Mass Imbalance</TD>
+    <TD CLASS=TDStyle4> 4.470e-07 [kg s^-1]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Main Airfoil Area-Avg y+</TD>
+    <TD CLASS=TDStyle4>     0.456</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Main Airfoil Max y+</TD>
+    <TD CLASS=TDStyle4>     2.220</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Main Airfoil Area-Avg Wall Shear</TD>
+    <TD CLASS=TDStyle4>     2.711 [Pa]</TD>
+  </TR>
+  <TR>
+    <TD CLASS=TDStyle2>Main Airfoil Wetted Area</TD>
+    <TD CLASS=TDStyle4>2.9394e-03 [m^2]</TD>
+  </TR>
+</TABLE>
+&nbsp;<br>
+
+<a id=FIGURE1></a>
+<TABLE class='FigureTable'>
+<TR><TD class='FigureTitle'><b>Figure 1.</b>&nbsp;&nbsp;Midspan YZ Velocity Contour</TD></TR>
+<TR><TD class='FigurePicture'><img src='P3_CaseB_DeltaVG_kwSST_U25_A12/Figure001.png' alt='Figure 1 - P3_CaseB_DeltaVG_kwSST_U25_A12/Figure001.png'></TD></TR>
+</TABLE>
+
+<a id=FIGURE2></a>
+<TABLE class='FigureTable'>
+<TR><TD class='FigureTitle'><b>Figure 2.</b>&nbsp;&nbsp;Airfoil and VG Static Pressure Contour (Isometric)</TD></TR>
+<TR><TD class='FigurePicture'><img src='P3_CaseB_DeltaVG_kwSST_U25_A12/Figure002.png' alt='Figure 2 - P3_CaseB_DeltaVG_kwSST_U25_A12/Figure002.png'></TD></TR>
+</TABLE>
+
+<a id=FIGURE3></a>
+<TABLE class='FigureTable'>
+<TR><TD class='FigureTitle'><b>Figure 3.</b>&nbsp;&nbsp;Near-Wall Yplus Verification Contour (Isometric)</TD></TR>
+<TR><TD class='FigurePicture'><img src='P3_CaseB_DeltaVG_kwSST_U25_A12/Figure003.png' alt='Figure 3 - P3_CaseB_DeltaVG_kwSST_U25_A12/Figure003.png'></TD></TR>
+</TABLE>
+
+<h1 style='page-break-before:always'><a id=SECTION5.></a>5.&nbsp;User Data</h1>
+
+
+</body>
+</html>

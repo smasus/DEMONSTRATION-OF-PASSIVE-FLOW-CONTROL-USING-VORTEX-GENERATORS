@@ -1,0 +1,46 @@
+{
+  "case_tag": "optionb_transition-sst-t4_U25_A14_OptBTrans",
+  "mesh": "D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase4_WindTunnel\\meshes\\OptionB_CaseA_A14.msh.h5",
+  "config": "option-b",
+  "u_inf": 25.0,
+  "alpha_deg": 14.0,
+  "mode": "transition-sst-t4",
+  "unsteady": false,
+  "wall_faces": 18107,
+  "yplus": {
+    "field": "y-plus",
+    "min": 0.018670830875635147,
+    "mean": 0.4748997433028674,
+    "max": 3.860755205154419,
+    "n_faces": 18107
+  },
+  "forces": {
+    "samples": 181,
+    "final": {
+      "Iteration": 1280.0,
+      "cl-mon": 1.303575630941275,
+      "cd-mon": 0.1673133150292356,
+      "cm-mon": 0.1169001561172253,
+      "cl-total-mon": 1.312687486728409,
+      "cd-total-mon": 0.2096372797087633,
+      "cm-total-mon": 0.1199201145170095
+    },
+    "tail_mean": {
+      "Iteration": 1190.0,
+      "cl-mon": 1.307451149063999,
+      "cd-mon": 0.14583725362647815,
+      "cm-mon": 0.0872337816307369,
+      "cl-total-mon": 1.3162409333410103,
+      "cd-total-mon": 0.18845594473403196,
+      "cm-total-mon": 0.09017327639542254
+    },
+    "tail_band_pct": {
+      "cl-mon": 29.56624635334744,
+      "cd-mon": 55.956822605517495,
+      "cm-mon": 123.11490131998937,
+      "cl-total-mon": 29.687812163080217,
+      "cd-total-mon": 42.13825261123283,
+      "cm-total-mon": 119.19696560946764
+    }
+  }
+}

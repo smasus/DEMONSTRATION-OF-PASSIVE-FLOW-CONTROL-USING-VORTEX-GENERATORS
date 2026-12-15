@@ -1,0 +1,280 @@
+{
+  "case": "D:\\MANSOOR ALAM\\Vortex_Generator_NACA4412 final\\CFD_Runs\\Phase2_Baseline\\results_3d_gci\\optiona_kw-sst-gpu_U25_A14_Fine.cas.h5",
+  "u_inf": 25.0,
+  "dim": 3,
+  "bl_profiles": {
+    "x/c=0.15": {
+      "wall_mm": [
+        17.204,
+        9.29
+      ],
+      "u_edge_ms": 41.8452,
+      "u_at_0p5mm_over_uedge": 0.8114,
+      "delta_99_mm": 0.8601,
+      "theta_mm": 0.1294,
+      "shape_factor_H": 1.99,
+      "h_vg_over_delta": 2.79
+    },
+    "x/c=0.20": {
+      "wall_mm": [
+        23.315,
+        10.451
+      ],
+      "u_edge_ms": 40.0162,
+      "u_at_0p5mm_over_uedge": 0.7224,
+      "delta_99_mm": 1.1348,
+      "theta_mm": 0.1693,
+      "shape_factor_H": 1.931,
+      "h_vg_over_delta": 2.115
+    },
+    "x/c=0.30": {
+      "wall_mm": [
+        35.64,
+        11.693
+      ],
+      "u_edge_ms": 36.7537,
+      "u_at_0p5mm_over_uedge": 0.5889,
+      "delta_99_mm": 1.6931,
+      "theta_mm": 0.2645,
+      "shape_factor_H": 1.936,
+      "h_vg_over_delta": 1.417
+    },
+    "x/c=0.50": {
+      "wall_mm": [
+        60.141,
+        11.018
+      ],
+      "u_edge_ms": 31.1215,
+      "u_at_0p5mm_over_uedge": 0.1661,
+      "delta_99_mm": 5.1103,
+      "theta_mm": 0.6488,
+      "shape_factor_H": 2.786,
+      "h_vg_over_delta": 0.47
+    },
+    "x/c=0.80": {
+      "wall_mm": [
+        96.279,
+        5.802
+      ],
+      "u_edge_ms": 25.3555,
+      "u_at_0p5mm_over_uedge": 0.1008,
+      "delta_99_mm": 11.9283,
+      "theta_mm": 1.5179,
+      "shape_factor_H": 5.178,
+      "h_vg_over_delta": 0.201
+    }
+  },
+  "bl_by_span": {
+    "x=0.00mm": {
+      "x/c=0.15": {
+        "wall_mm": [
+          17.204,
+          9.29
+        ],
+        "u_edge_ms": 41.8452,
+        "u_at_0p5mm_over_uedge": 0.8114,
+        "delta_99_mm": 0.8601,
+        "theta_mm": 0.1294,
+        "shape_factor_H": 1.99,
+        "h_vg_over_delta": 2.79
+      },
+      "x/c=0.20": {
+        "wall_mm": [
+          23.315,
+          10.451
+        ],
+        "u_edge_ms": 40.0162,
+        "u_at_0p5mm_over_uedge": 0.7224,
+        "delta_99_mm": 1.1348,
+        "theta_mm": 0.1693,
+        "shape_factor_H": 1.931,
+        "h_vg_over_delta": 2.115
+      },
+      "x/c=0.30": {
+        "wall_mm": [
+          35.64,
+          11.693
+        ],
+        "u_edge_ms": 36.7537,
+        "u_at_0p5mm_over_uedge": 0.5889,
+        "delta_99_mm": 1.6931,
+        "theta_mm": 0.2645,
+        "shape_factor_H": 1.936,
+        "h_vg_over_delta": 1.417
+      },
+      "x/c=0.50": {
+        "wall_mm": [
+          60.141,
+          11.018
+        ],
+        "u_edge_ms": 31.1215,
+        "u_at_0p5mm_over_uedge": 0.1661,
+        "delta_99_mm": 5.1103,
+        "theta_mm": 0.6488,
+        "shape_factor_H": 2.786,
+        "h_vg_over_delta": 0.47
+      },
+      "x/c=0.80": {
+        "wall_mm": [
+          96.279,
+          5.802
+        ],
+        "u_edge_ms": 25.3555,
+        "u_at_0p5mm_over_uedge": 0.1008,
+        "delta_99_mm": 11.9283,
+        "theta_mm": 1.5179,
+        "shape_factor_H": 5.178,
+        "h_vg_over_delta": 0.201
+      }
+    },
+    "x=5.50mm": {
+      "x/c=0.15": {
+        "wall_mm": [
+          17.204,
+          9.29
+        ],
+        "u_edge_ms": 41.9509,
+        "u_at_0p5mm_over_uedge": 0.803,
+        "delta_99_mm": 0.8764,
+        "theta_mm": 0.1326,
+        "shape_factor_H": 1.986,
+        "h_vg_over_delta": 2.739
+      },
+      "x/c=0.20": {
+        "wall_mm": [
+          23.315,
+          10.451
+        ],
+        "u_edge_ms": 40.1059,
+        "u_at_0p5mm_over_uedge": 0.7156,
+        "delta_99_mm": 1.1548,
+        "theta_mm": 0.1728,
+        "shape_factor_H": 1.93,
+        "h_vg_over_delta": 2.078
+      },
+      "x/c=0.30": {
+        "wall_mm": [
+          35.64,
+          11.693
+        ],
+        "u_edge_ms": 36.8137,
+        "u_at_0p5mm_over_uedge": 0.5838,
+        "delta_99_mm": 1.7092,
+        "theta_mm": 0.2699,
+        "shape_factor_H": 1.937,
+        "h_vg_over_delta": 1.404
+      },
+      "x/c=0.50": {
+        "wall_mm": [
+          60.141,
+          11.018
+        ],
+        "u_edge_ms": 31.17,
+        "u_at_0p5mm_over_uedge": 0.1602,
+        "delta_99_mm": 4.7521,
+        "theta_mm": 0.6517,
+        "shape_factor_H": 2.822,
+        "h_vg_over_delta": 0.505
+      },
+      "x/c=0.80": {
+        "wall_mm": [
+          96.279,
+          5.802
+        ],
+        "u_edge_ms": 26.3471,
+        "u_at_0p5mm_over_uedge": 0.0982,
+        "delta_99_mm": 11.8608,
+        "theta_mm": 1.4472,
+        "shape_factor_H": 5.417,
+        "h_vg_over_delta": 0.202
+      }
+    }
+  },
+  "taps_cp": [
+    {
+      "tap": "U1",
+      "surface": "upper",
+      "x/c": 0.025,
+      "cp": -3.6931
+    },
+    {
+      "tap": "U2",
+      "surface": "upper",
+      "x/c": 0.06,
+      "cp": -2.6666
+    },
+    {
+      "tap": "U3",
+      "surface": "upper",
+      "x/c": 0.1,
+      "cp": -2.211
+    },
+    {
+      "tap": "U4",
+      "surface": "upper",
+      "x/c": 0.15,
+      "cp": -1.8657
+    },
+    {
+      "tap": "U5",
+      "surface": "upper",
+      "x/c": 0.25,
+      "cp": -1.3998
+    },
+    {
+      "tap": "U6",
+      "surface": "upper",
+      "x/c": 0.35,
+      "cp": -0.9961
+    },
+    {
+      "tap": "U7",
+      "surface": "upper",
+      "x/c": 0.5,
+      "cp": -0.5264
+    },
+    {
+      "tap": "U8",
+      "surface": "upper",
+      "x/c": 0.65,
+      "cp": -0.3597
+    },
+    {
+      "tap": "U9",
+      "surface": "upper",
+      "x/c": 0.8,
+      "cp": -0.2907
+    },
+    {
+      "tap": "U10",
+      "surface": "upper",
+      "x/c": 0.92,
+      "cp": -0.2622
+    },
+    {
+      "tap": "L1",
+      "surface": "lower",
+      "x/c": 0.05,
+      "cp": 0.9082
+    },
+    {
+      "tap": "L2",
+      "surface": "lower",
+      "x/c": 0.2,
+      "cp": 0.5474
+    },
+    {
+      "tap": "L3",
+      "surface": "lower",
+      "x/c": 0.45,
+      "cp": 0.3719
+    },
+    {
+      "tap": "L4",
+      "surface": "lower",
+      "x/c": 0.75,
+      "cp": 0.2123
+    }
+  ],
+  "taps_cp_channels": {}
+}

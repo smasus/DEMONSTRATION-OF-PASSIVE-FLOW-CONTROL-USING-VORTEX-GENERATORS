@@ -1,0 +1,431 @@
+================================================================================================
+ANSYS FLUENT 2026 R1 - OFFICIAL END-OF-SIMULATION POST-SOLVE REPORT
+================================================================================================
+Report ID          : P4_OptB_Tunnel_kwSST_U25_A14_Fine
+Phase / Study      : Phase 4 (Option B 300x300 Wind Tunnel)
+Configuration      : Option B Wind Tunnel + Ø160 Endplate (Fine)
+Turbulence Model   : k-omega SST (Steady RANS)
+Flow Conditions    : U_inf = 25 m/s | AoA = 14 deg | Dimension = 3D
+Case File (.cas.h5): D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\results_gci\optionb_kw-sst-gpu_U25_A14_Fine.cas.h5
+Data File (.dat.h5): D:\MANSOOR ALAM\Vortex_Generator_NACA4412 final\CFD_Runs\Phase4_WindTunnel\results_gci\optionb_kw-sst-gpu_U25_A14_Fine.dat.h5
+Generated At       : 2026-12-08 11:40:36
+================================================================================================
+EXECUTIVE CONVERGED RESULTS SUMMARY
+================================================================================================
+  Lift Coefficient (CL)             : +1.148387   (Total Lift Force = +5.275402 N)
+  Drag Coefficient (CD)             : +0.131828   (Total Drag Force = +0.605584 N)
+  Aerodynamic Efficiency (L/D)      : +8.7113
+  Pitching Moment Coeff (CM)        : +0.064740
+  Wing+Endplate CL_total            : +1.155006
+  Wing+Endplate CD_total            : +0.178192
+  Wing+Endplate CM_total            : 0.067722
+  Net Mass Flow Imbalance           : +6.608271e-07 kg/s
+  Boundary Layer Wall y+ (Avg/Max)  : 0.4914 / 4.5918
+  Area-Avg Wall Shear Stress        : 2.2041 Pa   (Wetted Area = 2.459510e-02 m^2)
+  Domain Velocity Max               : 50.632 m/s
+  Domain Static Pressure [Min, Max] : [-1277.00, 494.98] Pa
+  Final Solver Iteration / Step     : 1100
+
+================================================================================================
+SECTION 1: POST-SOLVE AERODYNAMIC FORCES REPORT (LIFT DIRECTION)
+================================================================================================
+"Force Report"
+
+Forces
+                          Forces [N]                                                                                                                                Coefficients                                                                                                                             
+Zone                      Pressure                                      Viscous                                       Total                                         Pressure                                      Viscous                                       Total                                        
+wall_airfoil              (-4.6975761e-05 0.56085422 5.2744566)         (-0.0025844224 0.041993974 0.0020739003)      (-0.0026313982 0.6028482 5.2765305)           (-1.0226016e-05 0.12209071 1.148181)          (-0.00056259535 0.0091415454 0.0004514613)    (-0.00057282137 0.13123226 1.1486325)        
+wall_airfoil_2            (1.1160556e-12 0.0027472374 -0.001087445)     (2.5940287e-05 -1.1135255e-05 -4.1227364e-05) (2.5940288e-05 0.0027361021 -0.0011286724)    (2.4295088e-13 0.00059803806 -0.00023672273)  (5.6468652e-06 -2.4240011e-06 -8.9746643e-06) (5.6468655e-06 0.00059561406 -0.00024569739) 
+------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- ---------------------------------------------
+Net                       (-4.697576e-05 0.56360146 5.2733692)          (-0.0025584821 0.041982839 0.002032673)       (-0.0026054579 0.6055843 5.2754018)           (-1.0226016e-05 0.12268875 1.1479443)         (-0.00055694848 0.0091391214 0.00044248663)   (-0.0005671745 0.13182787 1.1483868)         
+
+Forces - Direction Vector (0 0 1)
+                          Forces [N]                                      Coefficients                                   
+Zone                      Pressure        Viscous         Total           Pressure        Viscous         Total          
+wall_airfoil              5.2744566       0.0020739003    5.2765305       1.148181        0.0004514613    1.1486325      
+wall_airfoil_2            -0.001087445    -4.1227364e-05  -0.0011286724   -0.00023672273  -8.9746643e-06  -0.00024569739 
+------------------------- --------------- --------------- --------------- --------------- --------------- ---------------
+Net                       5.2733692       0.002032673     5.2754018       1.1479443       0.00044248663   1.1483868
+
+================================================================================================
+SECTION 2: POST-SOLVE AERODYNAMIC FORCES REPORT (DRAG DIRECTION)
+================================================================================================
+"Force Report"
+
+Forces
+                          Forces [N]                                                                                                                                Coefficients                                                                                                                             
+Zone                      Pressure                                      Viscous                                       Total                                         Pressure                                      Viscous                                       Total                                        
+wall_airfoil              (-4.6975761e-05 0.56085422 5.2744566)         (-0.0025844224 0.041993974 0.0020739003)      (-0.0026313982 0.6028482 5.2765305)           (-1.0226016e-05 0.12209071 1.148181)          (-0.00056259535 0.0091415454 0.0004514613)    (-0.00057282137 0.13123226 1.1486325)        
+wall_airfoil_2            (1.1160556e-12 0.0027472374 -0.001087445)     (2.5940287e-05 -1.1135255e-05 -4.1227364e-05) (2.5940288e-05 0.0027361021 -0.0011286724)    (2.4295088e-13 0.00059803806 -0.00023672273)  (5.6468652e-06 -2.4240011e-06 -8.9746643e-06) (5.6468655e-06 0.00059561406 -0.00024569739) 
+------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- ---------------------------------------------
+Net                       (-4.697576e-05 0.56360146 5.2733692)          (-0.0025584821 0.041982839 0.002032673)       (-0.0026054579 0.6055843 5.2754018)           (-1.0226016e-05 0.12268875 1.1479443)         (-0.00055694848 0.0091391214 0.00044248663)   (-0.0005671745 0.13182787 1.1483868)         
+
+Forces - Direction Vector (0 1 0)
+                          Forces [N]                                      Coefficients                                   
+Zone                      Pressure        Viscous         Total           Pressure        Viscous         Total          
+wall_airfoil              0.56085422      0.041993974     0.6028482       0.12209071      0.0091415454    0.13123226     
+wall_airfoil_2            0.0027472374    -1.1135255e-05  0.0027361021    0.00059803806   -2.4240011e-06  0.00059561406  
+------------------------- --------------- --------------- --------------- --------------- --------------- ---------------
+Net                       0.56360146      0.041982839     0.6055843       0.12268875      0.0091391214    0.13182787
+
+================================================================================================
+SECTION 3: POST-SOLVE PITCHING MOMENT REPORT
+================================================================================================
+"Force Report"
+
+Moments - Moment Center (0 0.03 0.004125)
+                          Moments [N m]                                                                                                                             Coefficients                                                                                                                             
+Zone                      Pressure                                      Viscous                                       Total                                         Pressure                                      Viscous                                       Total                                        
+wall_airfoil              (0.035950426 -0.25249202 0.027580002)         (-0.00023574734 -0.00015471594 0.0019927047)  (0.035714678 -0.25264674 0.029572707)         (0.065216191 -0.45803542 0.05003175)          (-0.00042765958 -0.00028066383 0.0036148839)  (0.064788532 -0.45831608 0.053646634)        
+wall_airfoil_2            (-2.3041787e-05 7.1872047e-05 0.000181572)    (-3.8457687e-06 1.6095058e-06 -2.8397605e-06) (-2.6887555e-05 7.3481553e-05 0.00017873224)  (-4.179916e-05 0.00013038013 0.00032938232)   (-6.9764511e-06 2.9197384e-06 -5.151493e-06)  (-4.8775611e-05 0.00013329987 0.00032423083) 
+------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- ---------------------------------------------
+Net                       (0.035927384 -0.25242015 0.027761574)         (-0.00023959311 -0.00015310643 0.001989865)   (0.035687791 -0.25257326 0.029751439)         (0.065174392 -0.45790504 0.050361133)         (-0.00043463603 -0.00027774409 0.0036097324)  (0.064739756 -0.45818278 0.053970865)        
+
+Moments - Moment Center (0 0.03 0.004125) Moment Axis (1 0 0)
+                          Moments [N m]                                   Coefficients                                   
+Zone                      Pressure        Viscous         Total           Pressure        Viscous         Total          
+wall_airfoil              0.035950426     -0.00023574734  0.035714678     0.065216191     -0.00042765958  0.064788532    
+wall_airfoil_2            -2.3041787e-05  -3.8457687e-06  -2.6887555e-05  -4.179916e-05   -6.9764511e-06  -4.8775611e-05 
+------------------------- --------------- --------------- --------------- --------------- --------------- ---------------
+Net                       0.035927384     -0.00023959311  0.035687791     0.065174392     -0.00043463603  0.064739756
+
+--- Wing + Endplate Total Moment Report ---
+"Force Report"
+
+Moments - Moment Center (0 0.03 0.004125)
+                          Moments [N m]                                                                                                                             Coefficients                                                                                                                             
+Zone                      Pressure                                      Viscous                                       Total                                         Pressure                                      Viscous                                       Total                                        
+wall_airfoil              (0.035950426 -0.25249202 0.027580002)         (-0.00023574734 -0.00015471594 0.0019927047)  (0.035714678 -0.25264674 0.029572707)         (0.065216191 -0.45803542 0.05003175)          (-0.00042765958 -0.00028066383 0.0036148839)  (0.064788532 -0.45831608 0.053646634)        
+wall_airfoil_2            (-2.3041787e-05 7.1872047e-05 0.000181572)    (-3.8457687e-06 1.6095058e-06 -2.8397605e-06) (-2.6887555e-05 7.3481553e-05 0.00017873224)  (-4.179916e-05 0.00013038013 0.00032938232)   (-6.9764511e-06 2.9197384e-06 -5.151493e-06)  (-4.8775611e-05 0.00013329987 0.00032423083) 
+wall_endplate             (-3.8477868e-18 -0.071580346 0.037327678)     (-0.00011403137 6.2084307e-05 0.0030581699)   (-0.00011403137 -0.071518261 0.040385848)     (-6.9801121e-18 -0.12985097 0.067714609)      (-0.00020685963 0.00011262459 0.0055477005)   (-0.00020685963 -0.12973834 0.073262309)     
+wall_endplate_2           (0.0015812232 -0.0028335428 0.014759577)      (-3.5282731e-06 -9.5984366e-05 0.00042710837) (0.0015776949 -0.0029295272 0.015186685)      (0.0028684321 -0.0051402138 0.026774743)      (-6.4004954e-06 -0.0001741213 0.00077479977)  (0.0028620316 -0.0053143351 0.027549543)     
+wall_endplate_3           (-1.4723672e-18 0.0026954604 -0.0036912637)   (0.00018048836 -0.00033495943 0.0033114343)   (0.00018048836 0.002360501 -0.00037982943)    (-2.670961e-18 0.0048897241 -0.00669617)      (0.00032741652 -0.00060763616 0.006007137)    (0.00032741652 0.0042820879 -0.00068903298)  
+------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- --------------------------------------------- ---------------------------------------------
+Net                       (0.037508607 -0.32413858 0.076157566)         (-0.0001766644 -0.00052196592 0.0087865775)   (0.037331943 -0.32466055 0.084944143)         (0.068042824 -0.58800649 0.13815431)          (-0.00032047964 -0.00094687696 0.01593937)    (0.067722345 -0.58895337 0.15409368)         
+
+Moments - Moment Center (0 0.03 0.004125) Moment Axis (1 0 0)
+                          Moments [N m]                                   Coefficients                                   
+Zone                      Pressure        Viscous         Total           Pressure        Viscous         Total          
+wall_airfoil              0.035950426     -0.00023574734  0.035714678     0.065216191     -0.00042765958  0.064788532    
+wall_airfoil_2            -2.3041787e-05  -3.8457687e-06  -2.6887555e-05  -4.179916e-05   -6.9764511e-06  -4.8775611e-05 
+wall_endplate             -3.8477868e-18  -0.00011403137  -0.00011403137  -6.9801121e-18  -0.00020685963  -0.00020685963 
+wall_endplate_2           0.0015812232    -3.5282731e-06  0.0015776949    0.0028684321    -6.4004954e-06  0.0028620316   
+wall_endplate_3           -1.4723672e-18  0.00018048836   0.00018048836   -2.670961e-18   0.00032741652   0.00032741652  
+------------------------- --------------- --------------- --------------- --------------- --------------- ---------------
+Net                       0.037508607     -0.0001766644   0.037331943     0.068042824     -0.00032047964  0.067722345
+
+================================================================================================
+SECTION 4: POST-SOLVE MASS CONSERVATION FLUX REPORT
+================================================================================================
+"Flux Report"
+
+                  Mass Flow Rate               [kg/s]
+-------------------------------- --------------------
+                           inlet             1.378125
+                          outlet           -1.3781243
+                ---------------- --------------------
+                             Net        6.6082713e-07
+
+================================================================================================
+SECTION 5: POST-SOLVE BOUNDARY LAYER y+, WALL SHEAR & WETTED AREA
+================================================================================================
+"Surface Integral Report"
+
+           Area-Weighted Average
+                      Wall Yplus                     
+-------------------------------- --------------------
+                  wall_airfoil_2           0.27723577
+                    wall_airfoil           0.49165871
+                ---------------- --------------------
+                             Net           0.49139507
+
+"Surface Integral Report"
+
+         Maximum of Facet Values
+                      Wall Yplus                     
+-------------------------------- --------------------
+                  wall_airfoil_2            1.3019667
+                    wall_airfoil            4.5917635
+                ---------------- --------------------
+                             Net            4.5917635
+
+"Surface Integral Report"
+
+           Area-Weighted Average
+               Wall Shear Stress                 [Pa]
+-------------------------------- --------------------
+                  wall_airfoil_2            2.2701991
+                    wall_airfoil            2.2040248
+                ---------------- --------------------
+                             Net            2.2041061
+
+"Surface Integral Report"
+
+                            Area                [m^2]
+-------------------------------- --------------------
+                  wall_airfoil_2        3.0240008e-05
+                    wall_airfoil          0.024564857
+                ---------------- --------------------
+                             Net          0.024595097
+
+================================================================================================
+SECTION 6: REFERENCE VALUES, CONVERGENCE CRITERIA & FINAL MONITOR HISTORY
+================================================================================================
+Reference Values: Area=0.012 m^2 | Length=0.12 m | Velocity=25.0 m/s | Density=1.225 kg/m^3 | Viscosity=1.7894e-05 Pa-s
+Residual Convergence Targets:
+  - continuity      : criteria = 1e-05 (monitor=True, check=True)
+  - k               : criteria = 1e-05 (monitor=True, check=True)
+  - omega           : criteria = 1e-05 (monitor=True, check=True)
+  - x-velocity      : criteria = 1e-05 (monitor=True, check=True)
+  - y-velocity      : criteria = 1e-05 (monitor=True, check=True)
+  - z-velocity      : criteria = 1e-05 (monitor=True, check=True)
+
+Force Monitor Tail (optionb_kw-sst-gpu_U25_A14_Fine_forces.out):
+  ("Iteration" "cl-mon" "cd-mon" "cm-mon" "cl-total-mon" "cd-total-mon" "cm-total-mon")
+  1093 1.146533148429793 0.1311769092718875 0.06402360233923916 1.153174772168905 0.1777838680770964 0.06702499624231963
+  1094 1.146698847769565 0.1312461837627779 0.06409967956803586 1.153335903884458 0.1778196914218622 0.06709877497850454
+  1095 1.146906743888723 0.1313267263298816 0.06418819961873132 1.153539610810498 0.1778653134444382 0.06718480036611973
+  1096 1.147151066156455 0.1314164501890529 0.06428686340742933 1.153780091488156 0.1779192391202303 0.06728077985553588
+  1097 1.147427785661072 0.1315137107633031 0.06439388663820583 1.154053509979953 0.1779805751031787 0.0673850217629615
+  1098 1.147729713025466 0.1316159965973421 0.06450650379417529 1.154352648502827 0.1780473314273001 0.06749477181779757
+  1099 1.148051882689089 0.1317215091805212 0.0646226847560659 1.154672721813893 0.1781184815821831 0.06760809804925602
+  1100 1.148386797148828 0.1318278743065378 0.06473975627352832 1.155006196064273 0.1781921948477117 0.06772234471964365
+
+================================================================================================
+SECTION 7: OFFICIAL FLUENT CASE & SOLVER SETUP SUMMARY
+================================================================================================
+Fluent
+Version: 3d, dp, pbns, sstkw (3d, double precision, pressure-based, SST k-omega)
+Release: 26.1.0
+Title: 
+
+Models
+------
+
+   Model                        Settings                       
+   ---------------------------------------------------------
+   Space                        3D                             
+   Time                         Steady                         
+   Viscous                      SST k-omega turbulence model   
+   Heat Transfer                Disabled                       
+   Solidification and Melting   Disabled                       
+   Species                      Disabled                       
+   Coupled Dispersed Phase      Disabled                       
+   NOx Pollutants               Disabled                       
+   SOx Pollutants               Disabled                       
+   Soot                         Disabled                       
+   Mercury Pollutants           Disabled                       
+   Structure                    Disabled                       
+   Acoustics                    Disabled                       
+   Eulerian Wall Film           Disabled                       
+   Potential/Electrochemistry   Disabled                       
+   Multiphase                   Disabled                       
+
+Material Properties
+-------------------
+
+   Material: air (fluid)
+
+      Property    Units      Method     Value(s)     
+      --------------------------------------------
+      Density     kg/m^3     constant   1.225        
+      Viscosity   kg/(m s)   constant   1.7894e-05   
+
+   Material: aluminum (solid)
+
+      Property   Units    Method     Value(s)   
+      ---------------------------------------
+      Density    kg/m^3   constant   2719       
+
+Cell Zone Conditions
+--------------------
+
+   Zones
+
+      name       id    type    material   
+      ---------------------------------
+      region55   733   fluid   air        
+
+   Setup Conditions
+
+      region55
+
+         Condition       Value   
+         ---------------------
+         Material Name   air     
+         Frame Motion?   no      
+         Mesh Motion?    no      
+
+Boundary Conditions
+-------------------
+
+   Zones
+
+      name              id    type              
+      ---------------------------------------
+      sym_midspan       90    symmetry          
+      inlet             91    velocity-inlet    
+      wall_tunnel       92    wall              
+      outlet            93    pressure-outlet   
+      wall_tunnel_2     94    wall              
+      wall_tunnel_3     95    wall              
+      wall_endplate_2   99    wall              
+      wall_airfoil_2    97    wall              
+      wall_endplate     98    wall              
+      wall_endplate_3   100   wall              
+      wall_airfoil      96    wall              
+
+   Setup Conditions
+
+      sym_midspan
+
+         Condition   Value   
+         -----------------
+
+      inlet
+
+         Condition                         Value                              
+         ------------------------------------------------------------------
+         Velocity Specification Method     Components                         
+         Y-Velocity [m/s]                  25                                 
+         Turbulence Specification Method   Intensity and Hydraulic Diameter   
+         Turbulent Intensity [%]           0.5                                
+         Hydraulic Diameter [m]            0.3                                
+
+      wall_tunnel
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      outlet
+
+         Condition                          Value                              
+         -------------------------------------------------------------------
+         Turbulence Specification Method    Intensity and Hydraulic Diameter   
+         Backflow Turbulent Intensity [%]   0.5                                
+         Backflow Hydraulic Diameter [m]    0.3                                
+
+      wall_tunnel_2
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall_tunnel_3
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall_endplate_2
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall_airfoil_2
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall_endplate
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall_endplate_3
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+      wall_airfoil
+
+         Condition                  Value             
+         ------------------------------------------
+         Wall Motion                Stationary Wall   
+         Shear Boundary Condition   No Slip           
+         Wall Surface Roughness     Standard          
+
+Solver Settings
+---------------
+
+   Equations
+
+      Equation     Solved   
+      -------------------
+      Flow         yes      
+      Turbulence   yes      
+
+   Numerics
+
+      Numeric                         Enabled   
+      ---------------------------------------
+      Absolute Velocity Formulation   yes       
+
+   Under-Relaxation Factors
+
+      Variable                    Relaxation Factor   
+      ---------------------------------------------
+      Pressure                    0.3                 
+      Density                     1                   
+      Body Forces                 1                   
+      Momentum                    0.7                 
+      Turbulent Kinetic Energy    0.8                 
+      Specific Dissipation Rate   0.8                 
+      Turbulent Viscosity         1                   
+
+   Linear Solver
+
+      Variable                    Solver Type   Termination Criterion   Residual Reduction Tolerance   
+      ----------------------------------------------------------------------------------------------
+      Pressure                    V-Cycle       0.1                                                    
+      X-Momentum                  Flexible      0.1                     0.7                            
+      Y-Momentum                  Flexible      0.1                     0.7                            
+      Z-Momentum                  Flexible      0.1                     0.7                            
+      Turbulent Kinetic Energy    Flexible      0.1                     0.7                            
+      Specific Dissipation Rate   Flexible      0.1                     0.7                            
+
+   Pressure-Velocity Coupling
+
+      Parameter   Value    
+      ------------------
+      Type        SIMPLE   
+
+   Discretization Scheme
+
+      Variable                    Scheme                
+      -----------------------------------------------
+      Pressure                    Second Order          
+      Momentum                    Second Order Upwind   
+      Turbulent Kinetic Energy    Second Order Upwind   
+      Specific Dissipation Rate   Second Order Upwind   
+
+   Solution Limits
+
+      Quantity                                 Limit    
+      -----------------------------------------------
+      Minimum Absolute Pressure [Pa]           1        
+      Maximum Absolute Pressure [Pa]           5e+10    
+      Minimum Static Temperature [K]           1        
+      Maximum Static Temperature [K]           5000     
+      Minimum Turb. Kinetic Energy [m^2/s^2]   1e-14    
+      Minimum Spec. Dissipation Rate [s^-1]    1e-20    
+      Maximum Turb. Viscosity Ratio            100000
